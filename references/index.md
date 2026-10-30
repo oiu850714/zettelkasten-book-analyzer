@@ -79,7 +79,7 @@
   - `[SANDEL-P04]` 生命的「恩賜意識 (Sense of Giftedness)」與謙卑基石
   - `[SANDEL-P05]` 對「不請自來的意外 (Openness to the Unbidden)」之敞開 (William F. May)
   - `[SANDEL-P06]` 雙親之愛的失衡：接受的愛 vs. 改造的愛 (Accepting Love vs. Transforming Love & Hyper-Parenting)
-  - `[SANDEL-P07]` 舊優生學 vs. 自由市場優生學 (Old State Eugenics vs. Free-Market / Consumer Eugenics)
+  - `[SANDEL-P07]` 舊優生學 vs. 自由市場與自由主義優生學 (Old vs. Free-Market & Liberal Eugenics)
   - `[SANDEL-P08]` 消滅偶然性的三大道德災難：謙卑喪失、責任爆炸與社會連帶瓦解
 * **1.4 衍生應用書 C：《成功的反思》(The Tyranny of Merit，看一半)**
   - `[SANDEL-T01]` 神學救贖論向世俗績優主義的轉化 (From Providentialism to Secular Meritocracy)
