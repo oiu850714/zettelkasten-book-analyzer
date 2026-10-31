@@ -1,29 +1,30 @@
 # Personal Knowledge Graph: Master Index & Routing Table (卡片盒全局路由索引)
 
 本檔案為 `zettelkasten-book-analyzer` 的**第一階段必載路由中心 (Stage-1 Routing Index)**。
-全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「11 個領域原子卡片檔 (`cards/*.md`)」分離儲存。
+全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「12 個領域原子卡片檔 (`cards/*.md`)」分離儲存。
 
 ---
 
 ## 一、 三層繼承拓撲與全局卡片盒檔案總覽
 
 1. **底層基石書 (Foundational Base Layer)**：提供跨領域公理、形式邏輯、數學結構、理性決策或元方法論的著作。
-2. **衍生與領域應用書 (Derived / Applied Layer)**：繼承底層基石書的推論框架，在特定現象（如市場邊界、基因工程、資訊網路、青少年心理、通俗哲學）進行實例化與壓力測試。
+2. **衍生與領域應用書／作品 (Derived / Applied Layer & Narrative Works)**：繼承底層基石書的推論框架，在特定現象（如市場邊界、基因工程、資訊網路、青少年心理、通俗哲學）或敘事作品（文學、動畫／電影）進行實例化與極端邊界壓力測試。
 3. **上游源頭與待讀延伸指標 (Upstream & Future Pointers)**：標記更深層的理論源頭或未來計畫推進的進階領域。
 
-| 編號 | 卡片盒檔案路徑 (`references/cards/...`) | 書籍／叢集名稱 | 圖譜層級定位 | 節點數 | 核心跨域角色 |
+| 編號 | 卡片盒檔案路徑 (`references/cards/...`) | 書籍／作品叢集名稱 | 圖譜層級定位 | 節點數 | 核心跨域角色 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **01** | `references/cards/01_sandel_ethics.md` | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 37 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
 | **02** | `references/cards/02_harari_history_nexus.md` | **Yuval Noah Harari 歷史與資訊網路系列**（《人類大歷史》、《人類大命運》、《21堂課》、《連結》） | 底層基石 + 衍生演進 | 27 | 互為主體虛構故事、官僚分類抽屜、資訊網路秩序 vs. 真相、自我修正機制 |
 | **03** | `references/cards/03_haidt_anxious_generation.md` | **Jonathan Haidt《失控的焦慮世代》** | 衍生應用層 | 8 | 演化心理學、反脆性、防禦模式與多代理人集體行動陷阱 |
 | **04** | `references/cards/04_adler_how_to_read.md` | **Mortimer Adler《如何閱讀一本書》** | 元方法論層 (Meta-Methodology) | 12 | 字義共識 (Coming to Terms)、分析閱讀三階段與 AI 時代主題閱讀重構 |
 | **05** | `references/cards/05_munger_mental_models.md` | **Charlie Munger《窮查理的普通常識》** | 跨學科決策與心理基石 | 34 | 多元思維模型格柵、逆向思考、底層金融機制與誤判心理學 25 傾向 |
-| **06** | `references/cards/06_rowling_harry_potter.md` | **J.K. Rowling《哈利波特》本傳系列** | 文學倫理與權力病理模型 | 8 | 主體選擇高於天賦、死亡接納 vs. 分靈體異化、官僚體制傲慢與盲視 |
+| **06** | `references/cards/06_rowling_harry_potter.md` | **J.K. Rowling《哈利波特》本傳系列** | 衍生應用／文學倫理與權力病理模型 | 8 | 主體選擇高於天賦、死亡接納 vs. 分靈體異化、官僚體制傲慢與盲視 |
 | **07A** | `references/cards/07a_epp_discrete_math.md` | **Susanna S. Epp《Discrete Mathematics》** | 形式邏輯與證明底層基石 | 12 | 逆否等價、量詞邏輯、反證法、迴圈不變量、商集抽象、偏序集、不可判定性 |
 | **07B** | `references/cards/07b_friedberg_linear_algebra.md` | **Friedberg et al.《Linear Algebra》** | 線性結構與高維空間底層基石 | 14 | 基底與維度、Rank-Nullity 降維失真、結構同構、基底轉換不變量（含禁用限制） |
 | **08** | `references/cards/08_aima_rational_agents.md` | **Russell & Norvig《AIMA》(前 3 章)** | 智慧體與計算搜尋底層基石 | 10 | 理性代理人、環境正交分類、控制論同構、組合爆炸與 $A^*$ 普適序列決策 |
-| **09** | `references/cards/09_manson_subtle_art.md` | **Mark Manson《The Subtle Art...》** | 存在主義與斯多葛通俗轉譯 | 11 | 四大上游哲學還原、有限存在頻寬、後設情緒正回饋、Fault vs. Responsibility |
+| **09** | `references/cards/09_manson_subtle_art.md` | **Mark Manson《The Subtle Art...》** | 衍生應用／存在主義與斯多葛通俗轉譯 | 11 | 四大上游哲學還原、有限存在頻寬、後設情緒正回饋、Fault vs. Responsibility |
 | **10** | `references/cards/10_cpp_abstraction.md` | **C++ 經典系列 (Meyers / Josuttis / Vandevoorde)** | 形式抽象與系統工程底層基石 | 10 | `Zero-Cost Abstractions`、`RAII`、`Class Invariants & UB`、`Reference Aliasing`、`Happens-Before` Poset |
+| **11** | `references/cards/11_ikuhara_penguindrum.md` | **幾原邦彥《迴轉企鵝罐》(Mawaru Penguindrum)** | 衍生應用／敘事作品哲學社會學模型 | 10 | 優績羞辱與無用階級抹除、高壓育兒、教條劇本崇拜、跨世代原罪連帶、負面效益主義 vs. 休戚與共 |
 
 * **跨書同構與辯證連線庫**：`references/network_synthesis.md`（收錄已驗證之跨學科結構同構與正交視角辯證審查，作為 Step 3 合成標竿）。
 
@@ -34,17 +35,19 @@
 在進行第二階段選取卡片與第三階段合成（Step 3: Zettelkasten Network Synthesis）時，**必須嚴格遵守以下邊界限制**：
 
 1. **`07b_friedberg_linear_algebra.md` 禁用與輕量限制**：
-   - **`[FRIEDBERG-01]` ~ `[FRIEDBERG-06]`**：可完全自由調用作為核心結構同構基石。
+   - **`[FRIEDBERG-01]` ~ `[FRIEDBERG-06]`**：可調用作為結構同構基石，但須通過嚴格的形式映射審查，嚴禁對純人文敘事進行牽強附會的「詩意數學比喻」。
    - **`[FRIEDBERG-07]`（特徵值/對角化解耦）與 `[FRIEDBERG-08]`（內積空間/正交投影）**：使用者記憶已淡化，**僅可輕量點到為止引用**，不可展開繁瑣代數細節。
    - **`[FRIEDBERG-09]` ~ `[FRIEDBERG-14]`（Riesz 表示定理、伴隨算子、譜定理、SVD、二次型）**：屬於 AI 預先整理的存檔，使用者目前已遺忘，**嚴格禁止在卡片盒脈絡合成中主動調用**（除非使用者未來在對話中明確要求複習線性代數後半部）。
 2. **`08_aima_rational_agents.md` 內部證明深度限制**：
    - **`[AIMA-08]`、`[AIMA-09]`、`[AIMA-10]`** 節點的高層概念（如 $f(n)=g(n)+h(n)$ 前瞻與回顧雙重視角、問題鬆弛超圖、偏序格支配、記憶體受限剪枝 `SMA*`、元層級狀態空間）可正常調用；但**其內部細部數學證明為 AI 補齊之鷹架，使用者已淡忘，合成時請聚焦於高階演算法結構洞見，勿強行展開底層形式證明細節**。
+3. **拒絕無實質解釋力的「跳太遠」硬湊比喻**：
+   - 嚴禁將線性代數、離散數學或 C++ 語法（如 `Move Semantics`、`Rank-Nullity`）強行套用在純文學／動畫的情感救贖或倫理象徵上。跨領域連結必須具備真實的解釋增益（Explanatory Gain），若人文社科、心理學與文學模型（如 Sandel, Harari, Manson, Munger, Harry Potter）已能精準且自洽地解釋，優先使用同域或鄰近領域模型。
 
 ---
 
-## 三、 全局原子節點輕量路由表 (Compact Node Directory — 183 Nodes)
+## 三、 全局原子節點輕量路由表 (Compact Node Directory — 193 Nodes)
 
-分析新書時，請先掃描下方全庫節點標題，挑選出 **3 至 5 個**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的卡片盒檔案，再透過 `skills:get_skill_resources` 批次載入該檔案讀取完整定義。
+分析新書或新作品時，請先掃描下方全庫節點標題，挑選出 **3 至 5 個**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的卡片盒檔案，再透過 `skills:get_skill_resources` 批次載入該檔案讀取完整定義。
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 (`references/cards/01_sandel_ethics.md`)
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
@@ -257,3 +260,17 @@
 - `[CPP-08]` Exception Safety Guarantees (`Basic`, `Strong`, `noexcept`) & Transactional Semantics
 - `[CPP-09]` Abstract Machine Memory Model, `std::atomic` & `Happens-Before` Poset
 - `[CPP-10]` Meyers' Interface Contract Design Principle ("Make interfaces easy to use correctly and hard to use incorrectly")
+
+### 11. 幾原邦彥《迴轉企鵝罐》(`references/cards/11_ikuhara_penguindrum.md`)
+* **11.0 上游文學與歷史源頭指標**
+  - `[PENGUIN-UP01]` 宮澤賢治《銀河鐵道之夜》(Kenji Miyazawa's *Night on the Galactic Railroad*) 與「天蠍之火 (The Scorpion's Fire)」
+  - `[PENGUIN-UP02]` 1995 東京地鐵沙林毒氣事件與村上春樹《地下鐵事件》／《1Q84》(1995 Sarin Attack & Murakami's *Underground* / *1Q84*)
+* **11.1 敘事哲學與社會學核心原子節點（去劇情化標題 API）**
+  - `[PENGUIN-01]` 優績篩選體制下的自我羞辱內化與「無用階級」的社會性抹除 (Internalized Meritocratic Humiliation & Social Erasure of the Useless Class)
+  - `[PENGUIN-02]` 高壓育兒（Hyper-Parenting）與過度主宰欲對「無條件接納之愛」的吞噬 (Hyper-Parenting & Hyper-Agency Destroying Unconditional Accepting Love)
+  - `[PENGUIN-03]` 教條劇本崇拜與自我修正機制的喪失：當「秩序神話」凌駕於「血肉現實」 (Infallible Script Worship & Loss of Self-Correction: Order Overriding Biological Reality)
+  - `[PENGUIN-04]` 跨世代歷史原罪的道德連帶悖論：在「原子化切割」與「部落式護短」之間 (The Paradox of Intergenerational Moral Liability: Between Atomistic Disavowal and Tribalism)
+  - `[PENGUIN-05]` 救贖與生命延續的市場化腐蝕效應，以及贏家與輸家的「社會包廂化」 (Market Corruption of Redemption & Skyboxification of Class Space)
+  - `[PENGUIN-06]` 解構虛構神話後的「負面效益主義」虛無死局：為何看穿一切的冷血理性會導向毀滅世界？ (Post-Deconstruction Nihilism & Negative Utilitarian World-Formatting)
+  - `[PENGUIN-07]` 苦難的本體論真實性作為反擊虛無的支點：從解構舊神話到以血肉重寫互為主體敘事 (Ontological Realness of Suffering as the Fulcrum Against Nihilism: Rewriting Intersubjective Myth)
+  - `[PENGUIN-08]` 道德任意性下的「休戚與共（Solidarity）」與跨世代自我犧牲贖罪 (Solidarity under Moral Arbitrariness & Intergenerational Atonement)
