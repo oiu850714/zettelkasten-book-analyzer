@@ -1,7 +1,7 @@
 # Personal Knowledge Graph: Master Index & Routing Table (卡片盒全局路由索引)
 
 本檔案為 `zettelkasten-book-analyzer` 的**第一階段必載路由中心 (Stage-1 Routing Index)**。
-全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「12 個領域原子卡片檔 (`cards/*.md`)」分離儲存。
+全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「13 個領域原子卡片檔 (`cards/*.md`)」分離儲存。
 
 ---
 
@@ -25,6 +25,7 @@
 | **09** | `references/cards/09_manson_subtle_art.md` | **Mark Manson《The Subtle Art...》** | 衍生應用／存在主義與斯多葛通俗轉譯 | 11 | 四大上游哲學還原、有限存在頻寬、後設情緒正回饋、Fault vs. Responsibility |
 | **10** | `references/cards/10_cpp_abstraction.md` | **C++ 經典系列 (Meyers / Josuttis / Vandevoorde)** | 形式抽象與系統工程底層基石 | 10 | `Zero-Cost Abstractions`、`RAII`、`Class Invariants & UB`、`Reference Aliasing`、`Happens-Before` Poset |
 | **11** | `references/cards/11_ikuhara_penguindrum.md` | **幾原邦彥《迴轉企鵝罐》(Mawaru Penguindrum)** | 衍生應用／敘事作品哲學社會學模型 | 10 | 優績羞辱與無用階級抹除、高壓育兒、教條劇本崇拜、跨世代原罪連帶、負面效益主義 vs. 休戚與共 |
+| **12** | `references/cards/12_chazelle_whiplash_lalaland.md` | **Damien Chazelle《進擊的鼓手》&《樂來越愛你》** | 衍生應用／敘事作品哲學與美學模型 | 2 | 藝術目的論 (*Telos*)、自我工具化 vs. 構成性敘事自我、機會成本與跨時空關係印記 |
 
 * **跨書同構與辯證連線庫**：`references/network_synthesis.md`（收錄已驗證之跨學科結構同構與正交視角辯證審查，作為 Step 3 合成標竿）。
 
@@ -45,7 +46,7 @@
 
 ---
 
-## 三、 全局原子節點輕量路由表 (Compact Node Directory — 193 Nodes)
+## 三、 全局原子節點輕量路由表 (Compact Node Directory — 195 Nodes)
 
 分析新書或新作品時，請先掃描下方全庫節點標題，挑選出 **3 至 5 個**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的卡片盒檔案，再透過 `skills:get_skill_resources` 批次載入該檔案讀取完整定義。
 
@@ -274,3 +275,7 @@
   - `[PENGUIN-06]` 解構虛構神話後的「負面效益主義」虛無死局：為何看穿一切的冷血理性會導向毀滅世界？ (Post-Deconstruction Nihilism & Negative Utilitarian World-Formatting)
   - `[PENGUIN-07]` 苦難的本體論真實性作為反擊虛無的支點：從解構舊神話到以血肉重寫互為主體敘事 (Ontological Realness of Suffering as the Fulcrum Against Nihilism: Rewriting Intersubjective Myth)
   - `[PENGUIN-08]` 道德任意性下的「休戚與共（Solidarity）」與跨世代自我犧牲贖罪 (Solidarity under Moral Arbitrariness & Intergenerational Atonement)
+
+### 12. Damien Chazelle《進擊的鼓手》&《樂來越愛你》(`references/cards/12_chazelle_whiplash_lalaland.md`)
+- `[CHAZELLE-01]` 美學原教旨主義的「自我工具化與標本死局」vs. 作為互為主體動態對話的藝術目的論 (*Telos*) (Aesthetic Fundamentalism & Self-Instrumentalization vs. Art's *Telos* as Generative Intersubjective Dialogue)
+- `[CHAZELLE-02]` 「無負荷／工具化自我」對決「構成性敘事自我」：藝術追夢中的機會成本與跨時空關係印記 (Unencumbered/Instrumentalized Self vs. Constitutive Narrative Self: Opportunity Cost & Enduring Relational Imprints in Artistic Pursuit)

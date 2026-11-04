@@ -23,8 +23,8 @@ Analyze new books, chapters, concepts, or narrative works by cross-referencing t
       - For all C++ engineering concepts, use pure English terms (e.g., `RAII`, `value semantics`, `reference aliasing`, `class invariants`, `move semantics`, `undefined behavior (UB)`).
       - Use Modern C++ conventions (e.g., `noexcept` instead of legacy `nothrow`, `concepts`, smart pointers). Never translate C++ technical keywords into Chinese.
 3.  **Rigorous and Conservative Cross-Domain Isomorphisms (結構同構的高標準審查，拒絕跳太遠的無用比喻)**:
-      - When drawing an analogy or structural isomorphism between distant domains (such as pure mathematics, CS, or C++ and ethics, law, sociology, or narrative symbolism), DO NOT use technical jargon as superficial poetry or forced metaphor (e.g., do NOT map narrative sacrifice to C++ `move semantics` or social exclusion to linear algebra `null space` when humanities/psychology models already explain the mechanism directly).
-      - Only invoke formal math/CS/C++ nodes when there is genuine structural explanatory gain. When Humanities, Social Sciences, Psychology, and Literary Ethics nodes (e.g., Sandel, Harari, Manson, Munger, Harry Potter) naturally and directly capture the mechanism, prioritize them.
+      - When drawing an analogy or structural isomorphism between distant domains (such as pure mathematics, CS, or C++ and ethics, law, sociology, or narrative symbolism), DO NOT use technical jargon as superficial poetry or forced metaphor (e.g., do NOT map narrative sacrifice to C++ `move semantics` or social exclusion to linear algebra `null space` or romantic trade-offs to discrete math Posets / `AIMA` state-space search when humanities/psychology models already explain the mechanism directly).
+      - Only invoke formal math/CS/C++ nodes when there is genuine structural explanatory gain. When Humanities, Social Sciences, Psychology, and Literary Ethics nodes (e.g., Sandel, Harari, Manson, Munger, Harry Potter, Penguindrum, Chazelle) naturally and directly capture the mechanism, prioritize them.
 4.  **Atomic Note Encapsulation & De-Plotified API Titles (原子化封裝與去劇情化標題 API)**:
       - Every atomic card must encapsulate a single, self-contained mechanism or argument using the **C-M-I (Context - Mechanism - Instantiation/Implications)** architecture.
       - **Title as Function Signature (標題即通用 API 簽章)**: For narrative or applied works, card titles MUST be phrased as universal philosophical, sociological, or psychological mechanisms (e.g., `高壓育兒（Hyper-Parenting）與過度主宰欲對「無條件接納之愛」的吞噬`), NOT obscure character names or plot jargon (e.g., avoid `渡瀨真悧的盒子理論` or `空之穴圖書館` in the primary title), so the user can immediately grasp the concept a year later without recalling plot specifics. Concrete plot details and characters belong inside the **Narrative Instantiation** body of the card.
@@ -42,7 +42,7 @@ To prevent context window bloat while preserving cross-disciplinary serendipity,
 
 1.  **Stage 1 — Load Global Routing Index & Synthesis Benchmark (必載全局路由與同構標竿)**:
       - Call `skills:get_skill_resources` with `filenames=["references/index.md", "references/network_synthesis.md"]`.
-      - Inspect `references/index.md` to review the 3-tier DAG topology, mandatory usage constraints, and the complete 193-node compact directory (`[Node-ID]` + titles across all 12 card clusters).
+      - Inspect `references/index.md` to review the 3-tier DAG topology, mandatory usage constraints, and the complete 195-node compact directory (`[Node-ID]` + titles across all 13 card clusters).
       - Inspect `references/network_synthesis.md` to review verified cross-book structural isomorphisms (`[SYN-ISO-*]`) and dialectic tensions (`[SYN-DIA-*]`).
 2.  **Stage 2 — Batch-Load Target Card Clusters (精準批次載入目標卡片檔)** (Concurrently with Step 2 Google Search):
       - Based on the target work's subject, foundational lineage, and relevant cross-disciplinary hooks spotted in `index.md`, select **3 to 5 most relevant card files** from `references/cards/`:
@@ -58,6 +58,7 @@ To prevent context window bloat while preserving cross-disciplinary serendipity,
           - `references/cards/09_manson_subtle_art.md` (Mark Manson: *The Subtle Art...* — Existentialism & Stoic Reduction)
           - `references/cards/10_cpp_abstraction.md` (Meyers/Josuttis/Vandevoorde: Modern C++ Formal Abstractions)
           - `references/cards/11_ikuhara_penguindrum.md` (Kunihiko Ikuhara: *Mawaru Penguindrum* — Narrative Applied Model of Sandel & Harari)
+          - `references/cards/12_chazelle_whiplash_lalaland.md` (Damien Chazelle: *Whiplash* & *La La Land* — Narrative Applied Model of Sandel's Narrative Self, Artistic *Telos* & Munger's Opportunity Cost)
       - Call `skills:get_skill_resources` in a single batched call to fetch those 3–5 card files before composing the synthesis.
 
 ### Step 2: Gather External Context on the Target Book or Work
@@ -79,14 +80,14 @@ Organize the analysis into four rigorous layers:
 
 2.  **Base-Layer Reduction and Inheritance Mapping (底層溯源與繼承歸約)**
     
-      - If the new book or narrative work deals with applied fields or symbolic allegories (e.g., bioethics, market expansion, platform design, self-help, literary/anime symbolism), trace its claims down to their philosophical, psychological, or computational base layer (e.g., tracing market boundaries down to Sandel's teleology in *Justice* or Rawlsian moral arbitrariness, or tracing coordination failures down to multi-agent game theory in *AIMA*).
-      - Point out upstream theoretical or literary lineages where applicable (e.g., Sandel's deeper critique of the unencumbered self in *Liberalism and the Limits of Justice*, Stoic/Existentialist roots behind popular psychology, or Miyazawa/Murakami behind *Mawaru Penguindrum*).
+      - If the new book or narrative work deals with applied fields or symbolic allegories (e.g., bioethics, market expansion, platform design, self-help, literary/anime/film symbolism), trace its claims down to their philosophical, psychological, or computational base layer (e.g., tracing market boundaries or artistic obsession down to Sandel's teleology and constitutive narrative self in *Justice*, or Rawlsian moral arbitrariness).
+      - Point out upstream theoretical or literary lineages where applicable (e.g., Sandel's deeper critique of the unencumbered self in *Liberalism and the Limits of Justice*, Stoic/Existentialist roots behind popular psychology, Miyazawa/Murakami behind *Mawaru Penguindrum*, or MacIntyre's narrative self behind *La La Land*).
 
 3.  **Zettelkasten Network Synthesis (卡片盒脈絡連結)**
     
       - Select the 3 to 6 sharpest atomic nodes from the loaded `references/cards/*.md` files and classify links:
           - **Resonance and Isomorphism (共鳴與結構同構):** Where the same generative mechanism operates across works. Prioritize genuine explanatory gain over distant forced metaphors.
-          - **Dialectic Tension and Collision (辯證張力與衝突):** Where the work's premises directly clash with established nodes (e.g., utilitarian optimization vs. Sandel's value incommensurability; first-person agency vs. third-person moral arbitrariness; post-deconstruction nihilistic formatting vs. the ontological realness of suffering).
+          - **Dialectic Tension and Collision (辯證張力與衝突):** Where the work's premises directly clash with established nodes (e.g., utilitarian optimization vs. Sandel's value incommensurability; unencumbered self-instrumentalization vs. constitutive narrative self; first-person agency vs. third-person moral arbitrariness).
           - **Cognitive Extension and Scaffolding (認知鷹架延伸):** How the work fills an open question or builds upon user foundations.
 
 4.  **Critical Audit and Candidate Atomic Nodes (邊界審查與候選原子節點)**
