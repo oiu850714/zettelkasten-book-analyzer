@@ -87,12 +87,21 @@
   - `[SANDEL-P08]` 消滅偶然性的三大道德災難：謙卑喪失、責任爆炸與社會連帶瓦解
 * **1.4 衍生應用書 C：《成功的反思》(The Tyranny of Merit，看一半)**
   - `[SANDEL-T01]` 神學救贖論向世俗績優主義的轉化 (From Providentialism to Secular Meritocracy)
+  - `[SANDEL-T01a]` 神義論三難推理（Theodicy Trilemma）的「自由意志甩鍋機制」與中西宇宙觀之義命分流
   - `[SANDEL-T02]` 「向上流動修辭 (The Rhetoric of Rising)」的意識形態陷阱
+  - `[SANDEL-T02a]` 相對流動率（Relative Mobility）vs. 共同繁榮（Shared Prosperity）的階梯橫檔悖論與語用學偷換
   - `[SANDEL-T03]` 績優主義對靈魂的雙重腐蝕：贏家的傲慢與輸家的屈辱 (Hubris of Winners & Humiliation of Losers)
   - `[SANDEL-T04]` 文憑主義作為最後一個合法的社會偏見 (Credentialism as the Last Acceptable Prejudice)
+  - `[SANDEL-T04a]` 代議制「目的 vs. 手段」的切分紅線與「價值框架決定事實感知（Opinion Shapes Perception）」的認識論閉環
   - `[SANDEL-T05]` 技術官僚治國對公共道德辯論的掏空 (Technocratic Governance vs. Moral Judgement)
   - `[SANDEL-T06]` 市場價值與社會貢獻價值的徹底脫鉤 (Market Value != Moral Worth or Social Contribution)
+  - `[SANDEL-T06a]` 衍生性金融對賭（Naked CDS / 高頻交易）脫離實體投資的「賭場零和性」與表現性稅制（Expressive Taxation）改革
   - `[SANDEL-T07]` 從分配正義轉向「貢獻正義 (Contributive Justice)」與工作尊嚴 (Dignity of Work)
+  - `[SANDEL-T07a]` 「經濟利益 vs. 文化地位」的假二分法、絕望死（Deaths of Despair）與「公民彼此虧欠什麼」的三層構成性論證
+  - `[SANDEL-T08]` 「努力（Effort）」作為超驗自由意志構成性要素的武器化迷思與神經／制度解構
+  - `[SANDEL-T09]` 羅爾斯「法定資格（Entitlement）vs. 道德應得（Moral Desert）」及「正當優先於善」的心理防禦破產與「過度吹捧才能（Valorizing Talent）」謬誤
+  - `[SANDEL-T10]` 優績篩選機器（The Sorting Machine）的「只分流不審判」矛盾、「受傷的贏家」之自動機順從與門檻抽籤制（Lottery of the Qualified
+  - `[SANDEL-T11]` 打破高等教育高塔壟斷的「平民人文與公民思辨傳統」及 AI 時代的認知大分野（Cognitive Bifurcation）
 
 ### 02. Yuval Noah Harari 歷史與資訊網路體系 (`references/cards/02_harari_history_nexus.md`)
 * **2.1 底層基石書：《人類大歷史》(Sapiens)**
