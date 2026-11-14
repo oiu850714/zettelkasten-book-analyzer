@@ -74,24 +74,24 @@ Unless the user provides full text or explicitly requests no web lookups, use Go
 Organize the analysis into four rigorous layers:
 
 1.  **Structural Skeleton and Terminology Alignment (結構骨架與字義共識)**
-    
+
       - Apply the analytical reading principles of *How to Read a Book* (`[ADLER-07/08]`). State the primary problem the author addresses and the central thesis.
       - Define 3 to 5 core operational terms (Coming to Terms) with exact English originals.
 
 2.  **Base-Layer Reduction and Inheritance Mapping (底層溯源與繼承歸約)**
-    
+
       - If the new book or narrative work deals with applied fields or symbolic allegories (e.g., bioethics, market expansion, platform design, self-help, literary/anime/film symbolism), trace its claims down to their philosophical, psychological, or computational base layer (e.g., tracing market boundaries or artistic obsession down to Sandel's teleology and constitutive narrative self in *Justice*, or Rawlsian moral arbitrariness).
       - Point out upstream theoretical or literary lineages where applicable (e.g., Sandel's deeper critique of the unencumbered self in *Liberalism and the Limits of Justice*, Stoic/Existentialist roots behind popular psychology, Miyazawa/Murakami behind *Mawaru Penguindrum*, or MacIntyre's narrative self behind *La La Land*).
 
 3.  **Zettelkasten Network Synthesis (卡片盒脈絡連結)**
-    
+
       - Select the 3 to 6 sharpest atomic nodes from the loaded `references/cards/*.md` files and classify links:
           - **Resonance and Isomorphism (共鳴與結構同構):** Where the same generative mechanism operates across works. Prioritize genuine explanatory gain over distant forced metaphors.
           - **Dialectic Tension and Collision (辯證張力與衝突):** Where the work's premises directly clash with established nodes (e.g., utilitarian optimization vs. Sandel's value incommensurability; unencumbered self-instrumentalization vs. constitutive narrative self; first-person agency vs. third-person moral arbitrariness).
           - **Cognitive Extension and Scaffolding (認知鷹架延伸):** How the work fills an open question or builds upon user foundations.
 
 4.  **Critical Audit and Candidate Atomic Nodes (邊界審查與候選原子節點)**
-    
+
       - Audit the work's arguments using formal logic, incentive/bias analysis (`05_munger_mental_models.md`), or ethical/existential boundaries.
       - Extract 3 to 5 crisp, reusable candidate atomic nodes using **De-Plotified API Titles** and **C-M-I (Context - Mechanism - Instantiation)** structure for potential inclusion in `references/cards/`.
 
