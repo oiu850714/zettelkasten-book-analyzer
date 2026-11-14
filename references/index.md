@@ -13,7 +13,7 @@
 
 | 編號 | 卡片盒檔案路徑 (`references/cards/...`) | 書籍／作品叢集名稱 | 圖譜層級定位 | 節點數 | 核心跨域角色 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | `references/cards/01_sandel_ethics.md` | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 37 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
+| **01** | `references/cards/01_sandel_ethics.md` | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 45 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
 | **02** | `references/cards/02_harari_history_nexus.md` | **Yuval Noah Harari 歷史與資訊網路系列**（《人類大歷史》、《人類大命運》、《21堂課》、《連結》） | 底層基石 + 衍生演進 | 27 | 互為主體虛構故事、官僚分類抽屜、資訊網路秩序 vs. 真相、自我修正機制 |
 | **03** | `references/cards/03_haidt_anxious_generation.md` | **Jonathan Haidt《失控的焦慮世代》** | 衍生應用層 | 8 | 演化心理學、反脆性、防禦模式與多代理人集體行動陷阱 |
 | **04** | `references/cards/04_adler_how_to_read.md` | **Mortimer Adler《如何閱讀一本書》** | 元方法論層 (Meta-Methodology) | 12 | 字義共識 (Coming to Terms)、分析閱讀三階段與 AI 時代主題閱讀重構 |
@@ -46,7 +46,7 @@
 
 ---
 
-## 三、 全局原子節點輕量路由表 (Compact Node Directory — 195 Nodes)
+## 三、 全局原子節點輕量路由表 (Compact Node Directory — 203 Nodes)
 
 分析新書或新作品時，請先掃描下方全庫節點標題，挑選出 **3 至 5 個**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的卡片盒檔案，再透過 `skills:get_skill_resources` 批次載入該檔案讀取完整定義。
 

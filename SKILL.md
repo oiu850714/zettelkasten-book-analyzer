@@ -42,7 +42,7 @@ To prevent context window bloat while preserving cross-disciplinary serendipity,
 
 1.  **Stage 1 — Load Global Routing Index & Synthesis Benchmark (必載全局路由與同構標竿)**:
       - Call `skills:get_skill_resources` with `filenames=["references/index.md", "references/network_synthesis.md"]`.
-      - Inspect `references/index.md` to review the 3-tier DAG topology, mandatory usage constraints, and the complete 195-node compact directory (`[Node-ID]` + titles across all 13 card clusters).
+      - Inspect `references/index.md` to review the 3-tier DAG topology, mandatory usage constraints, and the complete 203-node compact directory (`[Node-ID]` + titles across all 13 card clusters).
       - Inspect `references/network_synthesis.md` to review verified cross-book structural isomorphisms (`[SYN-ISO-*]`) and dialectic tensions (`[SYN-DIA-*]`).
 2.  **Stage 2 — Batch-Load Target Card Clusters (精準批次載入目標卡片檔)** (Concurrently with Step 2 Google Search):
       - Based on the target work's subject, foundational lineage, and relevant cross-disciplinary hooks spotted in `index.md`, select **3 to 5 most relevant card files** from `references/cards/`:
