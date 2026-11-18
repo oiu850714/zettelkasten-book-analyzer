@@ -21,7 +21,7 @@
 
 ---
 
-### 11.1 核心原子節點 (`[PENGUIN-01]` ~ `[PENGUIN-08]`)
+### 11.1 核心原子節點（去劇情化標題 API）
 
 - **[PENGUIN-01] 優績篩選體制下的自我羞辱內化與「無用階級」的社會性抹除 (Internalized Meritocratic Humiliation & Social Erasure of the Useless Class)**
   * **情境與核心問題 (Context)**：當代高度甄選的社會與家庭體制中，未能通過市場產值考核或未被原生家庭渴望的個體，承受的不僅是物質匱乏，更是深層的存在抹除。

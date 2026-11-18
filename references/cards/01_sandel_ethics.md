@@ -3,7 +3,7 @@
 * **體系拓撲定位**：
   - **【上游本體論源頭】**《自由主義與正義的局限》(Liberalism and the Limits of Justice, 1982，未讀但作為理論最底層指標)
   - **【底層基石母書】**《正義：一場思辨之旅》(Justice: What's the Right Thing to Do?)
-  - **【衍生領域應用】**《錢買不到的東西》(What Money Can't Buy)、《反對完美》(The Case Against Perfection，看一半)、《成功的反思》(The Tyranny of Merit，看一半)
+  - **【衍生領域應用】**《錢買不到的東西》(What Money Can't Buy)、《反對完美》(The Case Against Perfection)、《成功的反思》(The Tyranny of Merit)
 * **跨盒底層關聯**：`references/cards/07a_epp_discrete_math.md` (`[EPP-09]` 偏序集與價值不可通約性)、`references/cards/07b_friedberg_linear_algebra.md` (`[FRIEDBERG-04]` Rank-Nullity 單一貨幣尺度降維失真)、`references/network_synthesis.md` (`[SYN-DIA-01]`, `[SYN-DIA-02]`)。
 
 ---
@@ -39,7 +39,7 @@
 - **[SANDEL-M06] 駁斥「經濟學家的愛心節約論 (Economism's Scarcity of Altruism)」**：針對經濟學家（如 Kenneth Arrow, Lawrence Summers）宣稱「利他心、道德與愛是固定且稀有的資源，因此應盡量用自利市場機制運作，以免耗盡道德資源」，桑德爾引用亞里斯多德的美德實踐論反駁：道德與公民美德不是像石油一樣「越用越少」的耗材，而是像「肌肉 (Muscle)」一樣——越是在日常生活中實踐與鍛鍊就越強健，長期不用（全外包給市場價格）就會徹底萎縮。
 - **[SANDEL-M07] 社會包廂化與公民共同體的空洞化 (Skyboxification of Society & Erosion of Common Ground)**：當富裕階層擁有獨立的禮賓醫療、私立學區、私人安保與球場豪華包廂，富人與窮人不再在任何公共空間（公立學校、公園、大眾運輸、排隊隊伍）相遇；這抽空了民主社會得以產生「休戚與共感 (Solidarity)」與支持公共投資的物質基礎。
 
-### 1.3 衍生應用書 B：《反對完美》(The Case Against Perfection: Ethics in the Age of Genetic Engineering，看一半)
+### 1.3 衍生應用書 B：《反對完美》(The Case Against Perfection: Ethics in the Age of Genetic Engineering)
 * **底層繼承映射**：繼承 `[SANDEL-J05]`（康德自主性批判）、`[SANDEL-J09]`（羅爾斯天賦偶然性）、`[SANDEL-J10]`（亞里斯多德體育與人類活動的 Telos）與 `[SANDEL-J13]`（社會連帶義務）。
 - **[SANDEL-P01] 治療 (Treatment) vs. 強化 (Enhancement) 的道德分界**：醫學的本質目的（Telos）是治癒疾病、恢復人類自然的健康功能；當生物科技跨越「修復」轉向「強化（增高、增強記憶力、挑選基因性狀、基因興奮劑）」，便從醫治轉變為對人類自然本性的重塑與軍備競賽。
 - **[SANDEL-P02] 自由主義語彙（自主權與公平性）在基因工程前的失語**：面對訂製嬰兒或基因強化，若只用「孩子尚未同意（侵犯 Autonomy）」或「窮人買不起（違反 Fairness）」來反對，那麼一旦免費普及或只強化自己，自由主義就無法解釋為何人們仍感到深層的道德不安。真正的問題在於**「人類與自然、與生命偶然性之關係」的敗壞**。
@@ -53,7 +53,7 @@
 - **[SANDEL-P07c] 主宰姿態對親職的腐化 vs.「與先天給定持續協商的自由」 (Freedom as Persisting Negotiation with the Given - Ch.4)**：桑德爾進一步將哈伯瑪斯與鄂蘭的洞見推進至美德倫理：即便基因設計未實質減損孩子的自主權，那種企圖「徹底放逐偶然性（Banish contingency）、全面主宰出生奧祕」的姿態（Stance of mastery and dominion），本身就會貶低設計者父母，並腐化由無條件之愛所規範的親職社會實踐。更重要的是，這種控制狂妄錯失了人類自由中極其核心的一部分——真正的自由絕非消滅一切先天限制、按慾望重寫基因，而是體現在「與先天給定的一切（The Given）進行持續不斷之協商、對話與磨合（A persisting negotiation with the given）」的過程之中。
 - **[SANDEL-P08] 消滅偶然性的三大道德災難：謙卑喪失、責任爆炸與連帶瓦解 (Loss of Humility, Explosion of Responsibility & Erosion of Solidarity)**：當基因從「機運 (Chance)」變成「選擇 (Choice)」：(1) 父母對孩子的任何缺陷將承擔全責，運動員輸球不再怪運氣不佳而是直接怪罪自己沒做好基因改造（**責任無限爆炸**）；(2) 成功者認為自己的完美基因與成就百分百是自己（或父母投資）掙來的，不再覺得「若非運氣好，躺在那裡生病或落魄的就是我」；(3) 進而摧毀社會保險池（Risk-Pooling：為何基因完美的人要跟沒做基因篩選的人分擔健保與社福？），徹底瓦解**社會連帶 (Solidarity)**。
 
-### 1.4 衍生應用書 C：《成功的反思》(The Tyranny of Merit: What's Become of the Common Good?，看一半)
+### 1.4 衍生應用書 C：《成功的反思》(The Tyranny of Merit: What's Become of the Common Good?)
 * **底層繼承映射**：將 `[SANDEL-J08/J09]`（羅爾斯對優績應得的拆解）與 `[SANDEL-P04/P08]`（恩賜意識與傲慢批判）擴展為對近四十年新自由主義與全球化政治極化的總診斷。
 - **[SANDEL-T01] 神學救贖論向世俗績優主義的轉化 (From Providentialism to Secular Meritocracy)**：從聖經《約伯記》（好人必有好報，故受苦者必有罪）與新教加爾文派的「預選說（世俗財富是上帝揀選的證據）」，演變為當代世俗績優主義：「我的成功證明了我的才華與努力，你的失敗證明了你的懶惰與無能。」
 - **[SANDEL-T01a] 神義論三難推理（Theodicy Trilemma）的「自由意志甩鍋機制」與中西宇宙觀之義命分流**

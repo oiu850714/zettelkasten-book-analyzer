@@ -1,7 +1,7 @@
 # Personal Knowledge Graph: Master Index & Routing Table (卡片盒全局路由索引)
 
 本檔案為 `zettelkasten-book-analyzer` 的**第一階段必載路由中心 (Stage-1 Routing Index)**。
-全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「13 個領域原子卡片檔 (`cards/*.md`)」分離儲存。
+全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「各領域原子卡片檔 (`references/cards/*.md`)」分離儲存。
 
 ---
 
@@ -11,21 +11,21 @@
 2. **衍生與領域應用書／作品 (Derived / Applied Layer & Narrative Works)**：繼承底層基石書的推論框架，在特定現象（如市場邊界、基因工程、資訊網路、青少年心理、通俗哲學）或敘事作品（文學、動畫／電影）進行實例化與極端邊界壓力測試。
 3. **上游源頭與待讀延伸指標 (Upstream & Future Pointers)**：標記更深層的理論源頭或未來計畫推進的進階領域。
 
-| 編號 | 卡片盒檔案路徑 (`references/cards/...`) | 書籍／作品叢集名稱 | 圖譜層級定位 | 節點數 | 核心跨域角色 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | `references/cards/01_sandel_ethics.md` | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 45 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
-| **02** | `references/cards/02_harari_history_nexus.md` | **Yuval Noah Harari 歷史與資訊網路系列**（《人類大歷史》、《人類大命運》、《21堂課》、《連結》） | 底層基石 + 衍生演進 | 27 | 互為主體虛構故事、官僚分類抽屜、資訊網路秩序 vs. 真相、自我修正機制 |
-| **03** | `references/cards/03_haidt_anxious_generation.md` | **Jonathan Haidt《失控的焦慮世代》** | 衍生應用層 | 8 | 演化心理學、反脆性、防禦模式與多代理人集體行動陷阱 |
-| **04** | `references/cards/04_adler_how_to_read.md` | **Mortimer Adler《如何閱讀一本書》** | 元方法論層 (Meta-Methodology) | 12 | 字義共識 (Coming to Terms)、分析閱讀三階段與 AI 時代主題閱讀重構 |
-| **05** | `references/cards/05_munger_mental_models.md` | **Charlie Munger《窮查理的普通常識》** | 跨學科決策與心理基石 | 34 | 多元思維模型格柵、逆向思考、底層金融機制與誤判心理學 25 傾向 |
-| **06** | `references/cards/06_rowling_harry_potter.md` | **J.K. Rowling《哈利波特》本傳系列** | 衍生應用／文學倫理與權力病理模型 | 8 | 主體選擇高於天賦、死亡接納 vs. 分靈體異化、官僚體制傲慢與盲視 |
-| **07A** | `references/cards/07a_epp_discrete_math.md` | **Susanna S. Epp《Discrete Mathematics》** | 形式邏輯與證明底層基石 | 12 | 逆否等價、量詞邏輯、反證法、迴圈不變量、商集抽象、偏序集、不可判定性 |
-| **07B** | `references/cards/07b_friedberg_linear_algebra.md` | **Friedberg et al.《Linear Algebra》** | 線性結構與高維空間底層基石 | 14 | 基底與維度、Rank-Nullity 降維失真、結構同構、基底轉換不變量（含禁用限制） |
-| **08** | `references/cards/08_aima_rational_agents.md` | **Russell & Norvig《AIMA》(前 3 章)** | 智慧體與計算搜尋底層基石 | 10 | 理性代理人、環境正交分類、控制論同構、組合爆炸與 $A^*$ 普適序列決策 |
-| **09** | `references/cards/09_manson_subtle_art.md` | **Mark Manson《The Subtle Art...》** | 衍生應用／存在主義與斯多葛通俗轉譯 | 11 | 四大上游哲學還原、有限存在頻寬、後設情緒正回饋、Fault vs. Responsibility |
-| **10** | `references/cards/10_cpp_abstraction.md` | **C++ 經典系列 (Meyers / Josuttis / Vandevoorde)** | 形式抽象與系統工程底層基石 | 10 | `Zero-Cost Abstractions`、`RAII`、`Class Invariants & UB`、`Reference Aliasing`、`Happens-Before` Poset |
-| **11** | `references/cards/11_ikuhara_penguindrum.md` | **幾原邦彥《迴轉企鵝罐》(Mawaru Penguindrum)** | 衍生應用／敘事作品哲學社會學模型 | 10 | 優績羞辱與無用階級抹除、高壓育兒、教條劇本崇拜、跨世代原罪連帶、負面效益主義 vs. 休戚與共 |
-| **12** | `references/cards/12_chazelle_whiplash_lalaland.md` | **Damien Chazelle《進擊的鼓手》&《樂來越愛你》** | 衍生應用／敘事作品哲學與美學模型 | 2 | 藝術目的論 (*Telos*)、自我工具化 vs. 構成性敘事自我、機會成本與跨時空關係印記 |
+| 編號 | 卡片盒檔案路徑 (`references/cards/...`) | 書籍／作品叢集名稱 | 圖譜層級定位 | 核心跨域角色 |
+| :--- | :--- | :--- | :--- | :--- |
+| **01** | `references/cards/01_sandel_ethics.md` | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
+| **02** | `references/cards/02_harari_history_nexus.md` | **Yuval Noah Harari 歷史與資訊網路系列**（《人類大歷史》、《人類大命運》、《21堂課》、《連結》） | 底層基石 + 衍生演進 | 互為主體虛構故事、官僚分類抽屜、資訊網路秩序 vs. 真相、自我修正機制 |
+| **03** | `references/cards/03_haidt_anxious_generation.md` | **Jonathan Haidt《失控的焦慮世代》** | 衍生應用層 | 演化心理學、反脆性、防禦模式與多代理人集體行動陷阱 |
+| **04** | `references/cards/04_adler_how_to_read.md` | **Mortimer Adler《如何閱讀一本書》** | 元方法論層 (Meta-Methodology) | 字義共識 (Coming to Terms)、分析閱讀三階段與 AI 時代主題閱讀重構 |
+| **05** | `references/cards/05_munger_mental_models.md` | **Charlie Munger《窮查理的普通常識》** | 跨學科決策與心理基石 | 多元思維模型格柵、逆向思考、底層金融機制與誤判心理學 25 傾向 |
+| **06** | `references/cards/06_rowling_harry_potter.md` | **J.K. Rowling《哈利波特》本傳系列** | 衍生應用／文學倫理與權力病理模型 | 主體選擇高於天賦、死亡接納 vs. 分靈體異化、官僚體制傲慢與盲視 |
+| **07A** | `references/cards/07a_epp_discrete_math.md` | **Susanna S. Epp《Discrete Mathematics》** | 形式邏輯與證明底層基石 | 逆否等價、量詞邏輯、反證法、迴圈不變量、商集抽象、偏序集、不可判定性 |
+| **07B** | `references/cards/07b_friedberg_linear_algebra.md` | **Friedberg et al.《Linear Algebra》** | 線性結構與高維空間底層基石 | 基底與維度、Rank-Nullity 降維失真、結構同構、基底轉換不變量（含禁用限制） |
+| **08** | `references/cards/08_aima_rational_agents.md` | **Russell & Norvig《AIMA》(前 3 章)** | 智慧體與計算搜尋底層基石 | 理性代理人、環境正交分類、控制論同構、組合爆炸與 $A^*$ 普適序列決策 |
+| **09** | `references/cards/09_manson_subtle_art.md` | **Mark Manson《The Subtle Art...》** | 衍生應用／存在主義與斯多葛通俗轉譯 | 四大上游哲學還原、有限存在頻寬、後設情緒正回饋、Fault vs. Responsibility |
+| **10** | `references/cards/10_cpp_abstraction.md` | **C++ 經典系列 (Meyers / Josuttis / Vandevoorde)** | 形式抽象與系統工程底層基石 | `Zero-Cost Abstractions`、`RAII`、`Class Invariants & UB`、`Reference Aliasing`、`Happens-Before` Poset |
+| **11** | `references/cards/11_ikuhara_penguindrum.md` | **幾原邦彥《迴轉企鵝罐》(Mawaru Penguindrum)** | 衍生應用／敘事作品哲學社會學模型 | 優績羞辱與無用階級抹除、高壓育兒、教條劇本崇拜、跨世代原罪連帶、負面效益主義 vs. 休戚與共 |
+| **12** | `references/cards/12_chazelle_whiplash_lalaland.md` | **Damien Chazelle《進擊的鼓手》&《樂來越愛你》** | 衍生應用／敘事作品哲學與美學模型 | 藝術目的論 (*Telos*)、自我工具化 vs. 構成性敘事自我、機會成本與跨時空關係印記 |
 
 * **跨書同構與辯證連線庫**：`references/network_synthesis.md`（收錄已驗證之跨學科結構同構與正交視角辯證審查，作為 Step 3 合成標竿）。
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 三、 全局原子節點輕量路由表 (Compact Node Directory — 203 Nodes)
+## 三、 全局原子節點輕量路由表 (Compact Node Directory)
 
 分析新書或新作品時，請先掃描下方全庫節點標題，挑選出 **3 至 5 個**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的卡片盒檔案，再透過 `skills:get_skill_resources` 批次載入該檔案讀取完整定義。
 
@@ -76,7 +76,7 @@
   - `[SANDEL-M05]` 內在道德動機的排擠效應 (The Crowding-Out Effect)
   - `[SANDEL-M06]` 駁斥「經濟學家的愛心節約論 (Economism's Scarcity of Altruism)」：道德作為肌肉
   - `[SANDEL-M07]` 社會包廂化與公民共同體的空洞化 (Skyboxification of Society & Erosion of Common Ground)
-* **1.3 衍生應用書 B：《反對完美》(The Case Against Perfection，看一半)**
+* **1.3 衍生應用書 B：《反對完美》(The Case Against Perfection)**
   - `[SANDEL-P01]` 治療 (Treatment) vs. 強化 (Enhancement) 的道德分界
   - `[SANDEL-P02]` 自由主義語彙（自主權與公平性）在基因工程前的失語
   - `[SANDEL-P03]` 普羅米修斯式的極致控制欲 (Promethean Drive to Mastery / Hyper-Agency)
@@ -85,7 +85,7 @@
   - `[SANDEL-P06]` 雙親之愛的失衡：接受的愛 vs. 改造的愛 (Accepting Love vs. Transforming Love & Hyper-Parenting)
   - `[SANDEL-P07]` 舊優生學 vs. 自由市場與自由主義優生學 (Old vs. Free-Market & Liberal Eugenics)
   - `[SANDEL-P08]` 消滅偶然性的三大道德災難：謙卑喪失、責任爆炸與社會連帶瓦解
-* **1.4 衍生應用書 C：《成功的反思》(The Tyranny of Merit，看一半)**
+* **1.4 衍生應用書 C：《成功的反思》(The Tyranny of Merit)**
   - `[SANDEL-T01]` 神學救贖論向世俗績優主義的轉化 (From Providentialism to Secular Meritocracy)
   - `[SANDEL-T01a]` 神義論三難推理（Theodicy Trilemma）的「自由意志甩鍋機制」與中西宇宙觀之義命分流
   - `[SANDEL-T02]` 「向上流動修辭 (The Rhetoric of Rising)」的意識形態陷阱

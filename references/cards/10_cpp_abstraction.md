@@ -23,9 +23,9 @@
 
 ---
 
-#### 二、 擴充後的核心原子節點 (`[CPP-01]` ~ `[CPP-10]`)
+#### 二、 擴充後的核心原子節點
 
-遵循嚴格的 Modern C++ 英文術語規範，將 C++ 經典系列的抽象思維遺產提煉為 10 個核心原子節點：
+遵循嚴格的 Modern C++ 英文術語規範，將 C++ 經典系列的抽象思維遺產提煉為以下核心原子節點：
 
 - **[CPP-01] `Zero-Cost Abstractions` & `Leaky Abstractions`**
   * **核心機制**：Bjarne Stroustrup 確立的 C++ design axiom——「你不應為你沒用到的東西付出代價；你用到的 abstraction 機制，compile 後應與你親手寫出的最優 low-level code 一樣高效。」例如 `std::sort` 透過 `template instantiation` 將 comparator function 直接 `inline` 展開，徹底消除 C 語言 `qsort` 透過 `function pointer` 進行 indirect call 的 runtime overhead。

@@ -29,10 +29,7 @@ Analyze new books, chapters, concepts, or narrative works by cross-referencing t
       - Every atomic card must encapsulate a single, self-contained mechanism or argument using the **C-M-I (Context - Mechanism - Instantiation/Implications)** architecture.
       - **Title as Function Signature (標題即通用 API 簽章)**: For narrative or applied works, card titles MUST be phrased as universal philosophical, sociological, or psychological mechanisms (e.g., `高壓育兒（Hyper-Parenting）與過度主宰欲對「無條件接納之愛」的吞噬`), NOT obscure character names or plot jargon (e.g., avoid `渡瀨真悧的盒子理論` or `空之穴圖書館` in the primary title), so the user can immediately grasp the concept a year later without recalling plot specifics. Concrete plot details and characters belong inside the **Narrative Instantiation** body of the card.
 5.  **Respect Personal Memory Boundaries (嚴格遵守個人記憶與禁用限制)**:
-      - Strictly obey the usage constraints defined in `references/index.md` Section 二:
-          - **`[FRIEDBERG-07]` & `[FRIEDBERG-08]`**: Reference lightly only; do not expand tedious algebraic derivations.
-          - **`[FRIEDBERG-09]` \~ `[FRIEDBERG-14]`**: **STRICTLY FORBIDDEN** from active invocation in Zettelkasten synthesis unless the user explicitly asks to review advanced linear algebra.
-          - **`[AIMA-08]` \~ `[AIMA-10]`**: High-level algorithmic insights may be invoked, but do not forcefully expand internal low-level mathematical proof scaffolding.
+      - Strictly obey all node usage and restriction rules defined in `references/index.md` Section 二 and within individual card file headers (`references/cards/*.md`).
 
 ## Core Workflow
 
@@ -42,23 +39,10 @@ To prevent context window bloat while preserving cross-disciplinary serendipity,
 
 1.  **Stage 1 — Load Global Routing Index & Synthesis Benchmark (必載全局路由與同構標竿)**:
       - Call `skills:get_skill_resources` with `filenames=["references/index.md", "references/network_synthesis.md"]`.
-      - Inspect `references/index.md` to review the 3-tier DAG topology, mandatory usage constraints, and the complete 203-node compact directory (`[Node-ID]` + titles across all 13 card clusters).
+      - Inspect `references/index.md` to review the 3-tier DAG topology, mandatory usage constraints, and the complete compact node directory (`[Node-ID]` + titles across all card clusters).
       - Inspect `references/network_synthesis.md` to review verified cross-book structural isomorphisms (`[SYN-ISO-*]`) and dialectic tensions (`[SYN-DIA-*]`).
 2.  **Stage 2 — Batch-Load Target Card Clusters (精準批次載入目標卡片檔)** (Concurrently with Step 2 Google Search):
-      - Based on the target work's subject, foundational lineage, and relevant cross-disciplinary hooks spotted in `index.md`, select **3 to 5 most relevant card files** from `references/cards/`:
-          - `references/cards/01_sandel_ethics.md` (Michael Sandel: *Justice*, *What Money Can't Buy*, *The Case Against Perfection*, *The Tyranny of Merit*)
-          - `references/cards/02_harari_history_nexus.md` (Yuval Noah Harari: *Sapiens*, *Homo Deus*, *21 Lessons*, *Nexus*)
-          - `references/cards/03_haidt_anxious_generation.md` (Jonathan Haidt: *The Anxious Generation*)
-          - `references/cards/04_adler_how_to_read.md` (Mortimer Adler: *How to Read a Book* & AI-Era Syntopical Reading)
-          - `references/cards/05_munger_mental_models.md` (Charlie Munger: *Poor Charlie's Almanack* & 25 Psychological Tendencies)
-          - `references/cards/06_rowling_harry_potter.md` (J.K. Rowling: *Harry Potter* Series — Literary Ethics & Power Pathology)
-          - `references/cards/07a_epp_discrete_math.md` (Susanna Epp: *Discrete Mathematics* — Formal Logic & Proofs)
-          - `references/cards/07b_friedberg_linear_algebra.md` (Friedberg: *Linear Algebra* — Dimensionality & Isomorphism)
-          - `references/cards/08_aima_rational_agents.md` (Russell & Norvig: *AIMA* — Rational Agents & Heuristic Search)
-          - `references/cards/09_manson_subtle_art.md` (Mark Manson: *The Subtle Art...* — Existentialism & Stoic Reduction)
-          - `references/cards/10_cpp_abstraction.md` (Meyers/Josuttis/Vandevoorde: Modern C++ Formal Abstractions)
-          - `references/cards/11_ikuhara_penguindrum.md` (Kunihiko Ikuhara: *Mawaru Penguindrum* — Narrative Applied Model of Sandel & Harari)
-          - `references/cards/12_chazelle_whiplash_lalaland.md` (Damien Chazelle: *Whiplash* & *La La Land* — Narrative Applied Model of Sandel's Narrative Self, Artistic *Telos* & Munger's Opportunity Cost)
+      - Based on the target work's subject, foundational lineage, and relevant cross-disciplinary hooks spotted in `references/index.md` (Section 一 overview table and Section 三 compact node directory), select **3 to 5 most relevant card files** from `references/cards/*.md`.
       - Call `skills:get_skill_resources` in a single batched call to fetch those 3–5 card files before composing the synthesis.
 
 ### Step 2: Gather External Context on the Target Book or Work
@@ -102,7 +86,6 @@ When adding a new book/work or updating reading progress on existing books, avoi
 1.  **Modify or Create Target Card File**:
       - If expanding an existing author/cluster, load and update only the specific `references/cards/xx_*.md` file.
       - If adding a new book or work cluster, create a new file `references/cards/<next_number>_<author>_<topic>.md` with header metadata (`結構定位`, `底層繼承映射`), **De-Plotified API Titles + C-M-I body structure**, and a `## 跨盒連結指標 (Cross-Cluster Hooks)` footer.
-          - Also, update SKILL.md to include the new card file in various places that mention concrete books/works (e.g. `Step 1 Stage 2`).
 2.  **Sync Master Index (`references/index.md`)**:
       - Update the overview table and append the new `[Node-ID]` single-line titles to the compact routing directory in `references/index.md`.
 3.  **Update Network Synthesis (`references/network_synthesis.md`) (Optional)**:
