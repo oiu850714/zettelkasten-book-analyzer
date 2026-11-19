@@ -26,6 +26,7 @@
 | **10** | `references/cards/10_cpp_abstraction.md` | **C++ 經典系列 (Meyers / Josuttis / Vandevoorde)** | 形式抽象與系統工程底層基石 | `Zero-Cost Abstractions`、`RAII`、`Class Invariants & UB`、`Reference Aliasing`、`Happens-Before` Poset |
 | **11** | `references/cards/11_ikuhara_penguindrum.md` | **幾原邦彥《迴轉企鵝罐》(Mawaru Penguindrum)** | 衍生應用／敘事作品哲學社會學模型 | 優績羞辱與無用階級抹除、高壓育兒、教條劇本崇拜、跨世代原罪連帶、負面效益主義 vs. 休戚與共 |
 | **12** | `references/cards/12_chazelle_whiplash_lalaland.md` | **Damien Chazelle《進擊的鼓手》&《樂來越愛你》** | 衍生應用／敘事作品哲學與美學模型 | 藝術目的論 (*Telos*)、自我工具化 vs. 構成性敘事自我、機會成本與跨時空關係印記 |
+| **13** | `references/cards/13_kahneman_fast_slow.md` | **Daniel Kahneman《快思慢想》(Thinking, Fast and Slow)** | 認知與決策底層基石 | 雙系統運作與最省力法則、專注空位與任務組態、認知輕鬆度與過去感、問題替換與複雜系統禁區 |
 
 * **跨書同構與辯證連線庫**：`references/network_synthesis.md`（收錄已驗證之跨學科結構同構與正交視角辯證審查，作為 Step 3 合成標竿）。
 
@@ -288,3 +289,17 @@
 ### 12. Damien Chazelle《進擊的鼓手》&《樂來越愛你》(`references/cards/12_chazelle_whiplash_lalaland.md`)
 - `[CHAZELLE-01]` 美學原教旨主義的「自我工具化與標本死局」vs. 作為互為主體動態對話的藝術目的論 (*Telos*) (Aesthetic Fundamentalism & Self-Instrumentalization vs. Art's *Telos* as Generative Intersubjective Dialogue)
 - `[CHAZELLE-02]` 「無負荷／工具化自我」對決「構成性敘事自我」：藝術追夢中的機會成本與跨時空關係印記 (Unencumbered/Instrumentalized Self vs. Constitutive Narrative Self: Opportunity Cost & Enduring Relational Imprints in Artistic Pursuit)
+
+### 13. Daniel Kahneman《快思慢想》(Thinking, Fast and Slow) (`references/cards/13_kahneman_fast_slow.md`)
+* **Part I：雙系統 (Two Systems — 導論 & Ch. 1–9)**
+  - `[KAHNEMAN-01]` 雙系統分工與「最省力法則」：快直覺預設領航、慢理性惰性把關 (Dual-Process Architecture & The Law of Least Effort)
+  - `[KAHNEMAN-02]` 任務組態（Task Set）、單一專注空位與「被迫快想的慢思考」 (Task Sets, Single-Slot Focus & High-Speed System 2 Overload)
+  - `[KAHNEMAN-03]` 聯想機器的自動擴散、促發效應與「心智霰彈槍」的過度運算 (Associative Activation, Priming & The Mental Shotgun)
+  - `[KAHNEMAN-04]` 認知輕鬆度（Cognitive Ease）：把不同感受壓進同一條光譜、「過去感」錯覺與真相錯覺 (Cognitive Ease: Collapsing Diverse Sources onto One Spectrum, Pastness & Illusion of Truth)
+  - `[KAHNEMAN-05]` 常態預期（Norms）、瞬間違和感警報與「萬物皆有意圖」的腦補本能 (Norm Theory, Instant Anomaly Alerts & Hyperactive Intention Projection)
+  - `[KAHNEMAN-06]` 專家直覺（Skill）與啟發式捷思（Heuristics）的雙來源判準及「跨出能力圈無警報」盲點 (True Expert Skill vs. Heuristic Shortcuts & The Silent Boundary of Competence)
+  - `[KAHNEMAN-07]` 眼見即全貌（WYSIATI）、先相信後懷疑與「知道越少越自信」的連貫度陷阱 (What You See Is All There Is, Default Belief & The Coherence-Confidence Trap)
+  - `[KAHNEMAN-08]` 搞丟加法器的殘障功利主義：原型平均值替換、規模不敏感與「少即是多」悖論 (Crippled Utilitarianism Without an Adder: Prototype Averaging, Scope Insensitivity & Less-is-More)
+  - `[KAHNEMAN-09]` 問題替換（Attribute Substitution）、跨維度強度匹配與情感捷思法 (Attribute Substitution, Cross-Dimensional Intensity Matching & The Affect Heuristic)
+  - `[KAHNEMAN-10]` 系統 1 直覺必死無疑的「七大複雜系統禁區」與四大反直覺悖論算術模型 (The Seven Forbidden Zones of System 1 Intuition & Four Counter-Intuitive Quantitative Paradoxes)
+* **Part II ~ Part V（Ch. 10–38）**：[預留區段，待後續閱讀推進後追加節點]
