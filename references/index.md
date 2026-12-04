@@ -304,42 +304,42 @@
   - `[KAHNEMAN-10]` 系統 1 直覺必死無疑的「七大複雜系統禁區」與四大反直覺悖論算術模型 (The Seven Forbidden Zones of System 1 Intuition & Four Counter-Intuitive Quantitative Paradoxes)
 * **Part II：捷思與偏誤 (Heuristics and Biases — Ch. 10–18)**
   - **第一層：基礎核心原語 (`[核心]`)**
-    - `[KAHNEMAN-11]` `[核心]` `[延伸]` 許多看似驚人的數據規律並非真實因果，而是測量方法或制度流程自動製造的「結構性假象」
-    - `[KAHNEMAN-12]` `[核心]` `[延伸]` 真實機制通常會把數據單向推偏，小樣本偶然則會雙尾對稱霸佔極端：區分「診斷偏誤」與抽樣隨機性
-    - `[KAHNEMAN-13]` `[核心]` 統計思維與直覺思維的根本分野：不幫單一事件編寫前因故事，而是將它放進「原本可能發生的平行宇宙」比對
-    - `[KAHNEMAN-14]` `[核心]` 系統 1 對資訊品質呈現「二分式開關」失明：訊息只要沒被當場判定造假，就會被當成百分百可靠的事實使用
-    - `[KAHNEMAN-15]` `[核心]` 單獨評估與並列評估會啟動截然不同的大腦模式：沒有對照組時系統 1 只看平均印象，並排比較才能喚醒系統 2 計算總量
-    - `[KAHNEMAN-16]` `[核心]` `[延伸]` 條件機率不具方向對稱性：把「猜測成立時出現線索的機率」誤當成「出現線索時猜測成立的機率」，即離散邏輯逆命題謬誤的機率版
-    - `[KAHNEMAN-17]` `[核心]` 貝氏更新是合法反轉條件機率方向的引擎：想從線索反推猜測有多真，必須結合「基準率」與「猜測真假兩邊的線索留存比例」
-    - `[KAHNEMAN-18]` `[核心]` `[延伸]` 辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡
-    - `[KAHNEMAN-19]` `[核心]` 預測偏誤三關卡與統一「收縮」校正引擎：忽略基準率與忽略均值回歸，本質都是忘了將不完美證據往預設起點拉回
-    - `[KAHNEMAN-20]` `[核心]` `[延伸]` 「危險」是客觀物理事實，「風險」卻是鑲嵌分母選擇與權力的互為主體建構；但反對「數值獨裁」不等於反對「數值工具」
-    - `[KAHNEMAN-21]` `[核心]` `[延伸]` 將帶有階級暗語與價值偏見的修辭強行投影為單一客觀分數，本身即一種「認識論不正義」
-    - `[KAHNEMAN-22]` `[核心]` `[延伸]` 非理性樂觀與恐懼畏縮皆屬物種層級的「演化避險」：古人的保守並非統計理性，而是另一種口味的系統 1
+    - `[KAHNEMAN-11]` `[核心]` `[延伸]` 許多看似驚人的數據規律並非真實因果，而是測量方法或制度流程自動製造的「結構性假象」 (Data Anomalies Often Stem from Methodological or Institutional Artifacts Rather Than Real Causes)
+    - `[KAHNEMAN-12]` `[核心]` `[延伸]` 真實機制通常會把數據單向推偏，小樣本偶然則會雙尾對稱霸佔極端：區分「診斷偏誤」與抽樣隨機性 (Real Mechanisms Like Detection Bias Push Data One Way, Whereas Small-Sample Noise Populates Both Extremes Symmetrically)
+    - `[KAHNEMAN-13]` `[核心]` 統計思維與直覺思維的根本分野：不幫單一事件編寫前因故事，而是將它放進「原本可能發生的平行宇宙」比對 (The Statistical View Relates an Event to What Could Have Happened Instead, Rather Than Narrating How It Came to Be)
+    - `[KAHNEMAN-14]` `[核心]` 系統 1 對資訊品質呈現「二分式開關」失明：訊息只要沒被當場判定造假，就會被當成百分百可靠的事實使用 (System 1 Evaluates Information Quality as a Dichotomous Switch: Anything Not Rejected as False Is Treated as Fully Reliable)
+    - `[KAHNEMAN-15]` `[核心]` 單獨評估與並列評估會啟動截然不同的大腦模式：沒有對照組時系統 1 只看平均印象，並排比較才能喚醒系統 2 計算總量 (Single Evaluation Triggers System 1 Prototype Averaging, Whereas Joint Evaluation Wakes System 2 to Compare Totals and Logic)
+    - `[KAHNEMAN-16]` `[核心]` `[延伸]` 條件機率不具方向對稱性：把「猜測成立時出現線索的機率」誤當成「出現線索時猜測成立的機率」，即離散邏輯逆命題謬誤的機率版 (Conditional Probability Is Directionally Asymmetric: Confusing the Inverse Turns Probabilistic Evidence into the Converse Error)
+    - `[KAHNEMAN-17]` `[核心]` 貝氏更新是合法反轉條件機率方向的引擎：想從線索反推猜測有多真，必須結合「基準率」與「猜測真假兩邊的線索留存比例」 (Bayesian Updating Legally Reverses Conditional Direction by Combining Base Rates with Diagnosticity Across True and Alternative Cases)
+    - `[KAHNEMAN-18]` `[核心]` `[延伸]` 辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡 (Frame Hijacking in Debate: Getting Pulled into a Same-Level Causal Argument Masks Statistical Sampling Fallacies Underneath)
+    - `[KAHNEMAN-19]` `[核心]` 預測偏誤三關卡與統一「收縮」校正引擎：忽略基準率與忽略均值回歸，本質都是忘了將不完美證據往預設起點拉回 (The Three-Stage Prediction Bias Pipeline & Unified Shrinkage: Both Base-Rate Neglect and Ignoring Regression Fail to Pull Imperfect Evidence Back Toward the Default Anchor)
+    - `[KAHNEMAN-20]` `[核心]` `[延伸]` 「危險」是客觀物理事實，「風險」卻是鑲嵌分母選擇與權力的互為主體建構；但反對「數值獨裁」不等於反對「數值工具」 (Danger Is Objective, but Risk Is an Intersubjective Power Construct — Opposing Metric Tyranny Does Not Mean Rejecting Quantification as a Tool)
+    - `[KAHNEMAN-21]` `[核心]` `[延伸]` 將帶有階級暗語與價值偏見的修辭強行投影為單一客觀分數，本身即一種「認識論不正義」 (Forcing Thick, Class-Coded Evaluative Rhetoric onto a Single Quantitative Scale Inflicts Epistemic Injustice)
+    - `[KAHNEMAN-22]` `[核心]` `[延伸]` 非理性樂觀與恐懼畏縮皆屬物種層級的「演化避險」：古人的保守並非統計理性，而是另一種口味的系統 1 (Irrational Optimism and Fearful Caution Both Serve Species-Level Evolutionary Bet-Hedging — Neither Is Modern Statistical Rationality)
   - **第二層：具體偏誤與現象機制 (`[機制]`)**
-    - `[KAHNEMAN-23]` `[機制]` 小數法則迷信讓人把小樣本的劇烈隨機波動誤當成母體縮影，甚至對純粹運氣硬套因果而製造虛假道德歸責
-    - `[KAHNEMAN-24]` `[機制]` 定錨效應由系統 1 聯想促發與系統 2 調整不足雙引擎驅動，在缺乏客觀標準的模糊高利害場景中最致命，且專家因擅長合理化而最具盲點
-    - `[KAHNEMAN-25]` `[機制]` 可得性捷思以腦中畫面浮現的容易度取代客觀頻率，且「提取過程有多順暢」往往打敗「實際舉出的例子數量」
-    - `[KAHNEMAN-26]` `[機制]` 第一人稱攝影機的記憶不對稱讓合作雙方連「挑起吵架」的貢獻估算都雙雙破百，而長期掌權則會誘發高位者的直覺盲信
-    - `[KAHNEMAN-27]` `[機制]` 恐懼與畫面鮮明度形成正回饋螺旋，並經由媒體流量與政治不對稱問責湧現為集體「可得性瀑布」
-    - `[KAHNEMAN-28]` `[機制]` 情感捷思法以「個人好惡」將事物簡化為「高效益低風險」或「低效益高風險」，藉此逃避痛苦取捨並使理性淪為情緒的辯護尾巴
-    - `[KAHNEMAN-29]` `[機制]` 風險治理的民主雙向夾擊：既不能放任受情緒支配的大眾恐慌劫持公帑，也不能放任技術官僚以單一功利公式架空價值審議
-    - `[KAHNEMAN-30]` `[機制]` 代表性捷思在個人故事登場的瞬間踢飛基準率，使人把「長得最像刻板印象」偷換成「實際上最有可能」
-    - `[KAHNEMAN-31]` `[機制]` 合取謬誤源自大腦將「故事合理性」誤當成「發生機率」：因果充分條件越具體順暢，系統 1 就越容易忘記驗證前提本身根本還沒發生
-    - `[KAHNEMAN-32]` `[機制]` 呈現者悖論與稀釋效應：賣家以為多給東西只會加分，買家在單獨評估時卻以整體平均品質打分，導致「多加進品質不如主體的附贈品或次要項目」反而拉低整包估值
-    - `[KAHNEMAN-33]` `[機制]` 系統 1 只吸收「因果故事格式」的刻板印象基準率而無視純數量背景，並將任何活生生的具體個案直接豁免於群體統計之外
-    - `[KAHNEMAN-34]` `[機制]` 只要兩項測量並非完全鎖死，極端組的另一端表現必然無成因地「均值回歸」；且經高門檻篩選後的「全距受限」會讓原本有效的指標預測力暴跌
-    - `[KAHNEMAN-35]` `[機制]` `[延伸]` 迴歸型古德哈特：就算無人作弊且篩選指標完全有效，極端挑選最頂尖者仍必然挑中最大正向雜訊而註定後續失望
-    - `[KAHNEMAN-36]` `[機制]` 直覺預測在「僅需排序」與「定價下注」之間存在分水嶺，而平均斯坦的收縮校正一旦踏入黑天鵝戰場便必須切換為結構防禦
+    - `[KAHNEMAN-23]` `[機制]` 小數法則迷信讓人把小樣本的劇烈隨機波動誤當成母體縮影，甚至對純粹運氣硬套因果而製造虛假道德歸責 (Belief in the Law of Small Numbers Mistakes Small-Sample Noise for Representative Truth and Invents Unfair Causal Blame)
+    - `[KAHNEMAN-24]` `[機制]` 定錨效應由系統 1 聯想促發與系統 2 調整不足雙引擎驅動，在缺乏客觀標準的模糊高利害場景中最致命，且專家因擅長合理化而最具盲點 (Anchoring Operates via System 1 Suggestion and System 2 Insufficient Adjustment, Peaks Under Ambiguity, and Evades Experts via Rationalization)
+    - `[KAHNEMAN-25]` `[機制]` 可得性捷思以腦中畫面浮現的容易度取代客觀頻率，且「提取過程有多順暢」往往打敗「實際舉出的例子數量」 (Availability Heuristic Replaces Frequency with Retrieval Ease, Where Subjective Fluency Often Overrides the Actual Number of Examples)
+    - `[KAHNEMAN-26]` `[機制]` 第一人稱攝影機的記憶不對稱讓合作雙方連「挑起吵架」的貢獻估算都雙雙破百，而長期掌權則會誘發高位者的直覺盲信 (First-Person Memory Asymmetry Inflates Perceived Contributions Even to Negative Outcomes Like Quarrels, While Real-World Power Breeds Heuristic Overconfidence)
+    - `[KAHNEMAN-27]` `[機制]` 恐懼與畫面鮮明度形成正回饋螺旋，並經由媒體流量與政治不對稱問責湧現為集體「可得性瀑布」 (Fear and Vividness Form a Feedback Spiral That Escalates via Media Incentives and Asymmetric Political Accountability into Collective Availability Cascades)
+    - `[KAHNEMAN-28]` `[機制]` 情感捷思法以「個人好惡」將事物簡化為「高效益低風險」或「低效益高風險」，藉此逃避痛苦取捨並使理性淪為情緒的辯護尾巴 (The Affect Heuristic Uses Personal Liking to Judge Options as Either "High-Benefit/Low-Risk" or "Low-Benefit/High-Risk," Evading Trade-offs and Reducing Reason to an Emotional Rationalizer)
+    - `[KAHNEMAN-29]` `[機制]` 風險治理的民主雙向夾擊：既不能放任受情緒支配的大眾恐慌劫持公帑，也不能放任技術官僚以單一功利公式架空價值審議 (The Dual Bind of Risk Governance: Guarding Against Both Emotion-Driven Public Panic and Technocratic Utilitarian Monopolies)
+    - `[KAHNEMAN-30]` `[機制]` 代表性捷思在個人故事登場的瞬間踢飛基準率，使人把「長得最像刻板印象」偷換成「實際上最有可能」 (The Representativeness Heuristic Discards Base Rates the Moment a Vivid Individual Profile Appears, Substituting Stereotype Similarity for Actual Probability)
+    - `[KAHNEMAN-31]` `[機制]` 合取謬誤源自大腦將「故事合理性」誤當成「發生機率」：因果充分條件越具體順暢，系統 1 就越容易忘記驗證前提本身根本還沒發生 (The Conjunction Fallacy Confuses Narrative Plausibility with Probability: Richer Sufficient Conditions Make Conclusions Feel Compelling While Masking How Unlikely the Premises Themselves Are)
+    - `[KAHNEMAN-32]` `[機制]` 呈現者悖論與稀釋效應：賣家以為多給東西只會加分，買家在單獨評估時卻以整體平均品質打分，導致「多加進品質不如主體的附贈品或次要項目」反而拉低整包估值 (The Presenter's Paradox and Dilution Effect: Presenters Assume Extra Items Only Add Value, While Evaluators in Single Evaluation Average Overall Quality—So Adding Extras or Secondary Items of Lower Quality Than the Core Drags Down Total Valuation)
+    - `[KAHNEMAN-33]` `[機制]` 系統 1 只吸收「因果故事格式」的刻板印象基準率而無視純數量背景，並將任何活生生的具體個案直接豁免於群體統計之外 (System 1 Adopts Causal Stereotypes While Ignoring Pure Statistical Base Rates, and Exempts Vivid Individuals from General Statistics)
+    - `[KAHNEMAN-34]` `[機制]` 只要兩項測量並非完全鎖死，極端組的另一端表現必然無成因地「均值回歸」；且經高門檻篩選後的「全距受限」會讓原本有效的指標預測力暴跌 (Imperfectly Linked Measures Inevitably Regress to the Mean Without Any Causal Force, While Restriction of Range in Pre-Selected Elites Collapses Metric Predictive Power)
+    - `[KAHNEMAN-35]` `[機制]` `[延伸]` 迴歸型古德哈特：就算無人作弊且篩選指標完全有效，極端挑選最頂尖者仍必然挑中最大正向雜訊而註定後續失望 (Regressional Goodhart: Even Without Gaming and With a Valid Metric, Selecting the Extreme Top Tail Inevitably Picks the Largest Measurement Noise and Guarantees Subsequent Disappointment)
+    - `[KAHNEMAN-36]` `[機制]` 直覺預測在「僅需排序」與「定價下注」之間存在分水嶺，而平均斯坦的收縮校正一旦踏入黑天鵝戰場便必須切換為結構防禦 (Shrinkage Matters Little for Pure Ranking but Saves Fortunes in Pricing and Betting — Yet Fails in Black Swan Domains Where Structural Robustness Must Replace Point Prediction)
   - **第三層：實戰防禦與應用操作 (`[應用]`)**
-    - `[KAHNEMAN-37]` `[應用]` `[延伸]` 依「利益對立度與後果嚴重性」分場景切換合作信任與防禦戒備：日常省電維持社會連帶，高利害對立場合強制隔離對方設下的定錨與框架
-    - `[KAHNEMAN-38]` `[應用]` 實證有效的反定錨防禦三步流程：場外先立外部基準、強制反面思考、遇離譜開價直接掀桌重開
-    - `[KAHNEMAN-39]` `[應用]` `[延伸]` 為破解集體對微小風險的「非零即百」恐慌且拒絕專家功利獨裁，應以「知情公民審議、多維風險儀表板、紅線與冷卻分流、落日條款問責」四重制度改寫風險賽局
-    - `[KAHNEMAN-40]` `[應用]` 提案、定價與談判中的「評估模式切換」策略：在單獨評估中狠心刪減低於平均水準的項目防止稀釋，具總量優勢時則主動引入並排對照表喚醒加法思考
-    - `[KAHNEMAN-41]` `[應用]` `[延伸]` 破解「小樣本親身驚訝教學」雙面刃的兩階段內化紀律：先以系統 2 大樣本驗證真偽，確認為真後再借道系統 1 鮮明個案完成長期記憶編譯
-    - `[KAHNEMAN-42]` `[應用]` 日常馴服直覺預測的四步防呆流程與「因果 vs. 均值回歸」現場剝離三工具
+    - `[KAHNEMAN-37]` `[應用]` `[延伸]` 依「利益對立度與後果嚴重性」分場景切換合作信任與防禦戒備：日常省電維持社會連帶，高利害對立場合強制隔離對方設下的定錨與框架 (Switch Between Cooperative Trust and Defensive Guard by Conflict of Interest and Stakes: Trust in Low-Stakes Daily Life, Isolate Opponent-Set Anchors and Frames in Adversarial Negotiations)
+    - `[KAHNEMAN-38]` `[應用]` 實證有效的反定錨防禦三步流程：場外先立外部基準、強制反面思考、遇離譜開價直接掀桌重開 (Evidence-Based Three-Step Anti-Anchoring Protocol: Set Independent Benchmarks Offline, Force Consider-the-Opposite Reasoning, and Reset Outrageous Offers)
+    - `[KAHNEMAN-39]` `[應用]` `[延伸]` 為破解集體對微小風險的「非零即百」恐慌且拒絕專家功利獨裁，應以「知情公民審議、多維風險儀表板、紅線與冷卻分流、落日條款問責」四重制度改寫風險賽局 (To Counter Collective "Zero-or-Hundred" Risk Panics Without Technocratic Utilitarianism, Reshape the Game via Citizens' Assemblies, Multi-Metric Risk Dashboards, Irreversibility/Cooling-Off Triage, and Sunset-Clause Accountability)
+    - `[KAHNEMAN-40]` `[應用]` 提案、定價與談判中的「評估模式切換」策略：在單獨評估中狠心刪減低於平均水準的項目防止稀釋，具總量優勢時則主動引入並排對照表喚醒加法思考 (Evaluation-Mode Switching in Proposals and Negotiations: Prune Below-Average Additions Under Single Evaluation to Prevent Dilution, and Introduce Side-by-Side Comparison Tables When Total Volume Wins)
+    - `[KAHNEMAN-41]` `[應用]` `[延伸]` 破解「小樣本親身驚訝教學」雙面刃的兩階段內化紀律：先以系統 2 大樣本驗證真偽，確認為真後再借道系統 1 鮮明個案完成長期記憶編譯 (Two-Stage Discipline for the Double-Edged Sword of Vivid Surprise Learning: Verify Truth with System 2 Large-Sample Evidence First, Then Compile Verified Principles into System 1 via Personal Surprise)
+    - `[KAHNEMAN-42]` `[應用]` 日常馴服直覺預測的四步防呆流程與「因果 vs. 均值回歸」現場剝離三工具 (Four-Step Protocol for Taming Intuitive Predictions and Three Field Tools for Separating True Causality from Regression to the Mean)
   - **第四層：實證校準與文獻勘誤 (`[實證]`)**
-    - `[KAHNEMAN-43]` `[實證]` 籃球「手感火熱」並非純屬錯覺：1985 年經典否定論文藏有「有限序列選樣偏誤」，校正量尺後證實真實手感確實存在
-    - `[KAHNEMAN-44]` `[實證]` 實驗室裡的「多元無知」確實會抑制路人行動，但真實街頭衝突有逾九成獲旁觀者干預，打破「人多必冷血」的教科書神話
-    - `[KAHNEMAN-45]` `[實證]` `[延伸]` 競技關鍵失常（Choking）的真兇往往不是「單純心跳加速」，而是認知焦慮迫使系統 2 強行接管並卡死系統 1 的自動化肌肉記憶
+    - `[KAHNEMAN-43]` `[實證]` 籃球「手感火熱」並非純屬錯覺：1985 年經典否定論文藏有「有限序列選樣偏誤」，校正量尺後證實真實手感確實存在 (The Basketball "Hot Hand" Was Not Pure Illusion: A Finite-Sequence Selection Bias Distorted the 1985 Study, and Correcting the Yardstick Confirms a Real Effect)
+    - `[KAHNEMAN-44]` `[實證]` 實驗室裡的「多元無知」確實會抑制路人行動，但真實街頭衝突有逾九成獲旁觀者干預，打破「人多必冷血」的教科書神話 (Pluralistic Ignorance Suppresses Action in Ambiguous Labs, Yet Over 90% of Real Street Conflicts Receive Bystander Intervention—Overturning the "Cold Crowd" Myth)
+    - `[KAHNEMAN-45]` `[實證]` `[延伸]` 競技關鍵失常（Choking）的真兇往往不是「單純心跳加速」，而是認知焦慮迫使系統 2 強行接管並卡死系統 1 的自動化肌肉記憶 (Choking Under Pressure Is Rarely Caused by Elevated Heart Rate Alone, but by Cognitive Anxiety Forcing System 2 to Override and Jam System 1's Automated Motor Skills)
 * **Part III ~ Part V（Ch. 19–38）**：[預留區段，待後續閱讀推進後追加節點]
