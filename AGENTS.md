@@ -1,12 +1,13 @@
 # Zettelkasten Obsidian Vault Rules (`AGENTS.md`)
 
-本 Vault 為個人跨學科知識圖譜（Zettelkasten DAG），由 `zettelkasten-book-analyzer` Skill 與 Obsidian / Git 共同維護。凡新增、修改或重組卡片，必須嚴格遵守以下規範。
+本 Vault 為個人跨學科知識圖譜（Obsidian Zettelkasten），由 `zettelkasten-book-analyzer` Skill 與 Obsidian / Git 共同維護。凡新增、修改或重組卡片，必須嚴格遵守本檔與 `STYLE_GUIDE.md` 的撰寫規範。
 
 ## 1. 目錄架構
 
+- `STYLE_GUIDE.md`：卡片撰寫與分層架構完整規範（單一職責、去劇情化一句話標題、四層知識架構、零未吃透公式、單卡自足與雙速工作流）。
 - `00_Index/Index.md`：全局第一階段路由索引（Stage-1 Routing Index）。
 - `00_Index/MOC/MOC_<編號>_<名稱>.md`：各書系／作品叢集的 Map of Content（保留叢集結構定位、閱讀進度、重現危機防雷與跨盒連結指標）。
-- `01_Cards/<編號>_<名稱>/<NODE-ID>.md`：單一原子概念卡片，依書系分資料夾，檔名一律使用簡短唯一 ID（如 `SANDEL-J09.md`、`KAHNEMAN-16.md`）。
+- `01_Cards/<編號>_<名稱>/<NODE-ID>.md`：單一原子概念卡片，依書系分資料夾，檔名一律使用不可變簡短 ID（如 `SANDEL-J09.md`、`KAHNEMAN-16.md`）。
 - `02_Synthesis/SYN_Index.md` 與 `02_Synthesis/SYN-*.md`：跨書結構同構（`SYN-ISO-*`）與辯證張力（`SYN-DIA-*`）高階連線卡。
 
 ## 2. 原子卡片 YAML Frontmatter 規格
@@ -16,7 +17,7 @@
 ```yaml
 ---
 id: KAHNEMAN-16
-title: "完整去劇情化標題（含英文原文對照）"
+title: "一句話核心命題或機制介面標題（含英文原文對照）"
 aliases:
   - "[KAHNEMAN-16]"
   - "中文簡短標題"
@@ -24,19 +25,15 @@ aliases:
 cluster: 13_Kahneman
 moc: "[[MOC_13_Kahneman]]"
 source: "Daniel Kahneman《快思慢想》"
-section: "所屬章節"
+section: "所屬分層或章節"
 layer: base          # base | derived | upstream | meta
 usage_policy: active # active | light_only | high_level_only | forbidden
 tags:
   - cognitive-psychology
   - kahneman
+  - type/core        # type/core | type/mechanism | type/application | type/empirical
 extends:
   - "[[EPP-01]]"
-causes: []
-caused_by: []
-isomorphic_to: []
-contrasts_with: []
-related: []
 ---
 ```
 
@@ -56,8 +53,10 @@ related: []
 | `contrasts_with` | 相違背／辯證張力 | 前提衝突、價值碰撞或正交視角張力（對應 `SYN-DIA-*`） |
 | `related` | 一般相關 | 正文提及但未歸類至上述五種語意的關聯節點 |
 
-## 4. 維護與提交紀律
+## 4. 維護與提交紀律（雙速工作流）
 
-1. 新增卡片時，必須同步更新所屬 `00_Index/MOC/MOC_*.md` 與 `00_Index/Index.md`。
-2. 正文引用其他節點一律使用 Obsidian 原生雙鏈 `[[NODE-ID]]`（嚴禁殘留舊式 `[NODE-ID]` 或無效斜線縮寫如 `[SANDEL-J09/T03]`）。
-3. 每次批次更新完成後，使用 Git MCP 檢查 `git_status` 並以語意化 commit message 提交紀錄。
+1. **先審核、後入庫**：新增或大規模修改卡片前，先於對話中呈現候選草案供使用者確認。
+2. **逐章微更新（Chapter Incremental）**：讀完單章即可新增原子卡至 `01_Cards/<Cluster>/`，同步更新該書 `MOC_*.md` 與 `00_Index/Index.md` 並 commit。
+3. **全書完結翻新（Book-End Consolidation）**：讀完整本書後，重整四層結構與 Typed Links，並在編號鎖定後產出跨書合成卡至 `02_Synthesis/`。
+4. 正文引用其他節點一律使用 Obsidian 原生雙鏈 `[[NODE-ID]]`（嚴禁殘留舊式 `[NODE-ID]` 或無效斜線縮寫如 `[SANDEL-J09/T03]`）。
+5. 每次批次更新完成後，使用 Git MCP 檢查 `git_status` 並以語意化 commit message 提交紀錄。

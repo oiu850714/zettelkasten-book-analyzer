@@ -9,17 +9,15 @@ tags:
 # Personal Knowledge Graph: Master Index & Routing Table (卡片盒全局路由索引)
 
 本檔案為 `zettelkasten-book-analyzer` 的**第一階段必載路由中心 (Stage-1 Routing Index)**。
-全知識庫採用三層繼承拓撲（有向無環圖 DAG）組織，將「全局目錄索引 (`index.md`)」、「跨書同構連線庫 (`network_synthesis.md`)」與「各領域原子卡片檔 (`01_Cards/<Cluster>/<NODE-ID>.md`)」分離儲存。
+全知識庫採用有型別關聯知識圖譜（Typed Knowledge Graph）組織，將「全局路由索引 (`00_Index/Index.md`)」、「書系 MOC (`00_Index/MOC/MOC_*.md`)」、「跨書同構與辯證卡 (`02_Synthesis/SYN_*.md`)」與「單一原子卡片 (`01_Cards/<Cluster>/<NODE-ID>.md`)」分離儲存。
 
----
-
-## 一、 三層繼承拓撲與全局卡片盒檔案總覽
+## 一、 知識層級定位與全局書系總覽
 
 1. **底層基石書 (Foundational Base Layer)**：提供跨領域公理、形式邏輯、數學結構、理性決策或元方法論的著作。
-2. **衍生與領域應用書／作品 (Derived / Applied Layer & Narrative Works)**：繼承底層基石書的推論框架，在特定現象（如市場邊界、基因工程、資訊網路、青少年心理、通俗哲學）或敘事作品（文學、動畫／電影）進行實例化與極端邊界壓力測試。
+2. **衍生與領域應用書／作品 (Derived / Applied Layer & Narrative Works)**：承接底層基石書的推論框架，在特定現象（如市場邊界、基因工程、資訊網路、青少年心理、通俗哲學）或敘事作品（文學、動畫／電影）進行實例化與極端邊界壓力測試。
 3. **上游源頭與待讀延伸指標 (Upstream & Future Pointers)**：標記更深層的理論源頭或未來計畫推進的進階領域。
 
-| 編號 | 卡片盒檔案路徑 (`references/cards/...`) | 書籍／作品叢集名稱 | 圖譜層級定位 | 核心跨域角色 |
+| 編號 | 書系 MOC 與卡片目錄 | 書籍／作品叢集名稱 | 層級定位 | 核心跨域角色 |
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | [[MOC_01_Sandel]] (`01_Cards/01_Sandel/`) | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
 | **02** | [[MOC_02_Harari]] (`01_Cards/02_Harari/`) | **Yuval Noah Harari 歷史與資訊網路系列**（《人類大歷史》、《人類大命運》、《21堂課》、《連結》） | 底層基石 + 衍生演進 | 互為主體虛構故事、官僚分類抽屜、資訊網路秩序 vs. 真相、自我修正機制 |
@@ -57,7 +55,7 @@ tags:
 
 ## 三、 全局原子節點輕量路由表 (Compact Node Directory)
 
-分析新書或新作品時，請先掃描下方全庫節點標題，挑選出 **3 至 5 個**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的卡片盒檔案，再透過 Obsidian MCP (`obsidian_read_note`) 批次載入該檔案讀取完整定義。
+分析新書或新作品時，請先掃描下方全庫節點標題，挑選出 **5 至 12 張**最能產生「底層溯源」、「跨領域結構同構」或「辯證張力碰撞」的原子卡片（或對應 `MOC_*.md`），再透過 Obsidian MCP (`obsidian_read_note`) 批次載入讀取完整定義。（註：未來當全庫卡片超過約 800～1,000 張時，可將本區收斂至各書系 MOC，讓本檔維持純兩跳路由索引，詳見 `STYLE_GUIDE.md` 第六節。）
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**

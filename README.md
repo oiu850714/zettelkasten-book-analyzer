@@ -6,4 +6,4 @@
 - **跨書同構與辯證總覽**：[[SYN_Index]]（`02_Synthesis/SYN_Index.md`）
 - **各書系 MOC**：`00_Index/MOC/`
 - **原子卡片庫**：`01_Cards/<Cluster>/<NODE-ID>.md`
-- **維護規範**：詳見 `AGENTS.md` 與 `SKILL.md`
+- **維護與撰寫規範**：詳見 `AGENTS.md`、`STYLE_GUIDE.md` 與 `SKILL.md`
