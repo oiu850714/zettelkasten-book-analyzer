@@ -33,6 +33,7 @@ tags:
 | **11** | [[MOC_11_Ikuhara]] (`01_Cards/11_Ikuhara/`) | **幾原邦彥《迴轉企鵝罐》(Mawaru Penguindrum)** | 衍生應用／敘事作品哲學社會學模型 | 優績羞辱與無用階級抹除、高壓育兒、教條劇本崇拜、跨世代原罪連帶、負面效益主義 vs. 休戚與共 |
 | **12** | [[MOC_12_Chazelle]] (`01_Cards/12_Chazelle/`) | **Damien Chazelle《進擊的鼓手》&《樂來越愛你》** | 衍生應用／敘事作品哲學與美學模型 | 藝術目的論 (*Telos*)、自我工具化 vs. 構成性敘事自我、機會成本與跨時空關係印記 |
 | **13** | [[MOC_13_Kahneman]] (`01_Cards/13_Kahneman/`) | **Daniel Kahneman《快思慢想》(Thinking, Fast and Slow)** | 認知與決策底層基石 | 雙系統運作與最省力法則、認知輕鬆度與問題替換、抽樣與貝氏診斷力、定錨與可得性瀑布、風險政治認識論、均值回歸與統一收縮預測 |
+| **14** | [[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`) | **楊德昌《一一》(Yi Yi, 2000)** | 衍生應用／敘事作品哲學與感性基石模型 | 一半的真相與視角盲區、反對無負荷自我與重活幻滅、日常重複的資本主義錯覺、無條件接納與青春現實啟蒙、二手知識警鐘 |
 
 * **跨書同構與辯證連線庫**：[[SYN_Index]] (`02_Synthesis/`)（收錄已驗證之跨學科結構同構與正交視角辯證審查，作為 Step 3 合成標竿）。
 
@@ -349,3 +350,12 @@ tags:
     - [[KAHNEMAN-44]] `[實證]` 實驗室裡的「多元無知」確實會抑制路人行動，但真實街頭衝突有逾九成獲旁觀者干預，打破「人多必冷血」的教科書神話 (Pluralistic Ignorance Suppresses Action in Ambiguous Labs, Yet Over 90% of Real Street Conflicts Receive Bystander Intervention—Overturning the "Cold Crowd" Myth)
     - [[KAHNEMAN-45]] `[實證]` `[延伸]` 競技關鍵失常（Choking）的真兇往往不是「單純心跳加速」，而是認知焦慮迫使系統 2 強行接管並卡死系統 1 的自動化肌肉記憶 (Choking Under Pressure Is Rarely Caused by Elevated Heart Rate Alone, but by Cognitive Anxiety Forcing System 2 to Override and Jam System 1's Automated Motor Skills)
 * **Part III ~ Part V（Ch. 19–38）**：[預留區段，待後續閱讀推進後追加節點]
+
+### 14. 楊德昌《一一》(Yi Yi, 2000) ([[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`))
+- [[YIYI-01]] `[核心]` 我們永遠只能看到眼前的一半真相，唯有借他人的眼睛與笨拙的親自驗證，才看得見自己的背面 (We Only Ever See Half the Truth: Seeing Our Blind Spots Through Others and Direct Verification)
+- [[YIYI-02]] `[機制]` 人不是能隨時重置參數的「無負荷自我」：不改變內在的自己，就算回到過去重活一次，還是會走向差不多的遺憾 (Against the Unencumbered Self: Re-Living the Past Without Changing Who You Are Yields the Same Life)
+- [[YIYI-03]] `[機制]` 覺得「每天過一樣的日子就是白活」，是資本主義成長焦慮偷渡進生活的錯覺；逃去遠方求標準答案，只會發現日子本來就沒那麼複雜 (The Capitalist Illusion That Ordinary Repetition Means a Wasted Life—and Why Outsourced Salvation Fails)
+- [[YIYI-04]] `[機制]` 把無法控制的意外硬扛成「都是我的錯」會壓垮靈魂，唯有在無條件的溫柔接納裡，才能把偶然過錯與未來人生分開 (Over-Internalizing Accidental Tragedy as Personal Guilt vs. Unconditional Acceptance Decoupling Fault from Living Forward)
+- [[YIYI-05]] `[機制]` 長大的起點是撞破「世界理應照童話運作」的幻想：看清人性的混亂與不對稱後，依然選擇閉上眼也能看見美 (Facing Reality After the Fairy Tale Breaks: Holding Onto Tenderness Inside a Morally Complex World)
+- [[YIYI-06]] `[核心]` 把未知當成要靠算計與抄襲去控制的風險只會活得空洞，願意相信「每天都是第一次」，真誠的創造與愛才會發生 (Treating the Unknown as a Risk to Control Hollows Life Out; Trusting That Every Day Is a First Time Opens Creativity and Love)
+- [[YIYI-07]] `[應用]` `[延伸]` 借來的二手洞見與無摩擦的純知識累積，練不出真實高壓現場裡直面摩擦與冷靜分析的肌肉 (Vicarious Wisdom and Frictionless Knowledge Consumption Cannot Build Real-World System 1/System 2 Resilience Under Pressure)
