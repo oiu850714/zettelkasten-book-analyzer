@@ -359,3 +359,5 @@ tags:
 - [[YIYI-05]] `[機制]` 長大的起點是撞破「世界理應照童話運作」的幻想：看清人性的混亂與不對稱後，依然選擇閉上眼也能看見美 (Facing Reality After the Fairy Tale Breaks: Holding Onto Tenderness Inside a Morally Complex World)
 - [[YIYI-06]] `[核心]` 把未知當成要靠算計與抄襲去控制的風險只會活得空洞，願意相信「每天都是第一次」，真誠的創造與愛才會發生 (Treating the Unknown as a Risk to Control Hollows Life Out; Trusting That Every Day Is a First Time Opens Creativity and Love)
 - [[YIYI-07]] `[應用]` `[延伸]` 借來的二手洞見與無摩擦的純知識累積，練不出真實高壓現場裡直面摩擦與冷靜分析的肌肉 (Vicarious Wisdom and Frictionless Knowledge Consumption Cannot Build Real-World System 1/System 2 Resilience Under Pressure)
+
+- [[YIYI-08]] `[機制]` `[延伸]` 衣食無虞的都市中產脈絡往往比明顯困境更難破立：承認出身脈絡不代表向異化投降，而是區分性破立，同時警惕把「反思本身」變成新的優越感門票 (Breaking Out of Comfortable Middle-Class Alienation: Selective Renewal Within a Constitutive Context and Guarding Against Secondary Intellectual Elitism)

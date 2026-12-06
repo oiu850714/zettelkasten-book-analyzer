@@ -3,7 +3,7 @@ id: MOC_14_EdwardYang
 title: "楊德昌《一一》(Yi Yi, 2000) — MOC"
 cluster: 14_EdwardYang
 layer: derived
-node_count: 7
+node_count: 8
 tags:
   - moc
   - narrative
@@ -36,6 +36,7 @@ tags:
 - [[YIYI-03]] `[機制]` 覺得「每天過一樣的日子就是白活」，是資本主義成長焦慮偷渡進生活的錯覺；逃去遠方求標準答案，只會發現日子本來就沒那麼複雜 (The Capitalist Illusion That Ordinary Repetition Means a Wasted Life—and Why Outsourced Salvation Fails)
 - [[YIYI-04]] `[機制]` 把無法控制的意外硬扛成「都是我的錯」會壓垮靈魂，唯有在無條件的溫柔接納裡，才能把偶然過錯與未來人生分開 (Over-Internalizing Accidental Tragedy as Personal Guilt vs. Unconditional Acceptance Decoupling Fault from Living Forward)
 - [[YIYI-05]] `[機制]` 長大的起點是撞破「世界理應照童話運作」的幻想：看清人性的混亂與不對稱後，依然選擇閉上眼也能看見美 (Facing Reality After the Fairy Tale Breaks: Holding Onto Tenderness Inside a Morally Complex World)
+- [[YIYI-08]] `[機制]` `[延伸]` 衣食無虞的都市中產脈絡往往比明顯困境更難破立：承認出身脈絡不代表向異化投降，而是區分性破立，同時警惕把「反思本身」變成新的優越感門票 (Breaking Out of Comfortable Middle-Class Alienation: Selective Renewal Within a Constitutive Context and Guarding Against Secondary Intellectual Elitism)
 
 ### 第三層：實戰應用與認知警鐘 (`[應用]`)
 - [[YIYI-07]] `[應用]` `[延伸]` 借來的二手洞見與無摩擦的純知識累積，練不出真實高壓現場裡直面摩擦與冷靜分析的肌肉 (Vicarious Wisdom and Frictionless Knowledge Consumption Cannot Build Real-World System 1/System 2 Resilience Under Pressure)
@@ -48,3 +49,9 @@ tags:
 - **反對無負荷自我與機會成本**：[[YIYI-02]] $\longleftrightarrow$ [[SANDEL-UP01]], [[SANDEL-J12]], [[MUNGER-M04]], [[CHAZELLE-02]], [[SYN-DIA-04]]
 - **市場社會異化與對未知的敞開**：[[YIYI-03]] & [[YIYI-06]] $\longleftrightarrow$ [[SANDEL-M01]], [[SANDEL-M02]], [[SANDEL-P05]], [[MANSON-02]], [[CHAZELLE-01]]
 - **無條件接納、道德複雜性與二手知識警鐘**：[[YIYI-04]], [[YIYI-05]], [[YIYI-07]] $\longleftrightarrow$ [[MANSON-04]], [[SANDEL-P06]], [[HP-07]], [[KAHNEMAN-06]], [[HAIDT-02]]
+
+---
+
+## 延伸閱讀與原始文獻 (Sources & References)
+
+- 黃慕清（2024）。〈《一一》之詮釋：對立與對偶〉，《現代美術學報》。本機存檔：[[99_Sources/14_EdwardYang/《一一》之詮釋：對立與對偶.pdf|《一一》之詮釋：對立與對偶.pdf]]（影像形式分析如玻璃鏡像、環境聲響與婚紗照鏡位極佳；惟人物情愛線偏重佛洛姆與儒家對偶框架，閱讀時宜搭配 [[MUNGER-M01]] / [[HARARI-N04]] 保留批判距離）。
