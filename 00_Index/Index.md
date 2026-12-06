@@ -349,7 +349,12 @@ tags:
     - [[KAHNEMAN-43]] `[實證]` 籃球「手感火熱」並非純屬錯覺：1985 年經典否定論文藏有「有限序列選樣偏誤」，校正量尺後證實真實手感確實存在 (The Basketball "Hot Hand" Was Not Pure Illusion: A Finite-Sequence Selection Bias Distorted the 1985 Study, and Correcting the Yardstick Confirms a Real Effect)
     - [[KAHNEMAN-44]] `[實證]` 實驗室裡的「多元無知」確實會抑制路人行動，但真實街頭衝突有逾九成獲旁觀者干預，打破「人多必冷血」的教科書神話 (Pluralistic Ignorance Suppresses Action in Ambiguous Labs, Yet Over 90% of Real Street Conflicts Receive Bystander Intervention—Overturning the "Cold Crowd" Myth)
     - [[KAHNEMAN-45]] `[實證]` `[延伸]` 競技關鍵失常（Choking）的真兇往往不是「單純心跳加速」，而是認知焦慮迫使系統 2 強行接管並卡死系統 1 的自動化肌肉記憶 (Choking Under Pressure Is Rarely Caused by Elevated Heart Rate Alone, but by Cognitive Anxiety Forcing System 2 to Override and Jam System 1's Automated Motor Skills)
-* **Part III ~ Part V（Ch. 19–38）**：[預留區段，待後續閱讀推進後追加節點]
+* **Part III：過度自信 (Overconfidence — Ch. 19–25，進行中)**
+  - [[KAHNEMAN-46]] `[核心]` 敘事謬誤與「理解過去的錯覺」是過度自信的總開關：大腦把充滿運氣的歷史編織成必然劇本，進而誤以為未來同樣可被預測 (Narrative Fallacy and the Illusion of Understanding: Turning Luck-Driven History into Inevitable Stories Fuels the Delusion That the Future Is Predictable)
+  - [[KAHNEMAN-47]] `[機制]` 語言的「雙標記帳」與後見之明偏誤：把猜中叫做預感、把猜錯開除記憶，並用現在的信念覆寫過去 (Linguistic Double-Standard Bookkeeping and Hindsight Bias: Labeling Hits as Premonitions, Erasing Misses, and Overwriting Past Beliefs with Present Knowledge)
+  - [[KAHNEMAN-48]] `[機制]` 結果偏誤與後見之明對代理決策者的雙向扭曲：一邊逼出極度避險的官僚防禦，一邊獎賞純靠運氣賭贏的魯莽狂徒 (Outcome Bias and Hindsight Distort Agent Incentives Both Ways: Driving Risk-Averse Bureaucratic Defensiveness While Rewarding Reckless Gamblers Who Got Lucky)
+  - [[KAHNEMAN-49]] `[應用]` `[延伸]` 對抗後見之明與結果偏誤的個人與制度防呆：事前決策日誌、結果盲審、商業判斷法則與區分「運氣瘋子」的四重檢核 (Personal and Institutional Defenses Against Hindsight and Outcome Bias: Immutable Decision Logs, Outcome-Blind Audits, the Business Judgment Rule, and Four Tests to Spot a Lucky Gambler)
+* **Part IV ~ Part V（Ch. 26–38）**：[預留區段，待後續閱讀推進後追加節點]
 
 ### 14. 楊德昌《一一》(Yi Yi, 2000) ([[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`))
 - [[YIYI-01]] `[核心]` 我們永遠只能看到眼前的一半真相，唯有借他人的眼睛與笨拙的親自驗證，才看得見自己的背面 (We Only Ever See Half the Truth: Seeing Our Blind Spots Through Others and Direct Verification)
