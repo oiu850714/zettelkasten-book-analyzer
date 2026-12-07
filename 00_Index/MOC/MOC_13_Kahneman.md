@@ -3,7 +3,7 @@ id: MOC_13_Kahneman
 title: "Daniel Kahneman《快思慢想》 — MOC"
 cluster: 13_Kahneman
 layer: base
-node_count: 49
+node_count: 53
 tags:
   - moc
   - cognitive-psychology
@@ -19,7 +19,7 @@ tags:
 * **閱讀與卡片盒進度**：
   - [x] **Part I（導論 & Ch. 1–9：雙系統 Two Systems）**：已完成節點建立（[[KAHNEMAN-01]] ~ [[KAHNEMAN-10]]）。
   - [x] **Part II（Ch. 10–18：捷思與偏誤 Heuristics and Biases）**：已完成四層零公式節點建立（[[KAHNEMAN-11]] ~ [[KAHNEMAN-45]]）。
-  - [/] **Part III（Ch. 19–25：過度自信 Overconfidence）**：進行中，已完成 Ch. 19 節點建立（[[KAHNEMAN-46]] ~ [[KAHNEMAN-49]]）。
+  - [/] **Part III（Ch. 19–25：過度自信 Overconfidence）**：進行中，已完成 Ch. 19–20 節點建立（[[KAHNEMAN-46]] ~ [[KAHNEMAN-53]]）。
   - [ ] **Part IV（Ch. 26–33：選擇 Choices）**：待後續閱讀推進後追加節點。
   - [ ] **Part V（Ch. 34–38：兩個自我 Two Selves）**：待後續閱讀推進後追加節點。
 * **科學重現危機防雷備註（2026 Audit）**：本書出版於 2011 年心理學重現危機前夕。
@@ -101,6 +101,12 @@ tags:
 - [[KAHNEMAN-47]] `[機制]` 語言的「雙標記帳」與後見之明偏誤：把猜中叫做預感、把猜錯開除記憶，並用現在的信念覆寫過去 (Linguistic Double-Standard Bookkeeping and Hindsight Bias: Labeling Hits as Premonitions, Erasing Misses, and Overwriting Past Beliefs with Present Knowledge)
 - [[KAHNEMAN-48]] `[機制]` 結果偏誤與後見之明對代理決策者的雙向扭曲：一邊逼出極度避險的官僚防禦，一邊獎賞純靠運氣賭贏的魯莽狂徒 (Outcome Bias and Hindsight Distort Agent Incentives Both Ways: Driving Risk-Averse Bureaucratic Defensiveness While Rewarding Reckless Gamblers Who Got Lucky)
 - [[KAHNEMAN-49]] `[應用]` `[延伸]` 對抗後見之明與結果偏誤的個人與制度防呆：事前決策日誌、結果盲審、商業判斷法則與區分「運氣瘋子」的四重檢核 (Personal and Institutional Defenses Against Hindsight and Outcome Bias: Immutable Decision Logs, Outcome-Blind Audits, the Business Judgment Rule, and Four Tests to Spot a Lucky Gambler)
+
+### 13.9 Ch. 20 有效性的錯覺、技能錯覺與可預測地平線（[[KAHNEMAN-50]] ~ [[KAHNEMAN-53]]）
+- [[KAHNEMAN-50]] `[核心]` 有效性的錯覺：主觀自信只反映腦中故事的連貫度，即使統計證據證明預測幾乎無效，直覺自信依然紋絲不動 (The Illusion of Validity: Subjective Confidence Measures Story Coherence Rather Than Accuracy, Persisting Even After Statistical Proof Shows Near-Zero Predictive Power)
+- [[KAHNEMAN-51]] `[機制]` `[延伸]` 高度效率與競爭環境中的「技能錯覺」與制度維繫：當公開資訊皆已反映在價格或均衡裡，專業預測不比盲猜準，卻靠收費結構、集體自欺與「容忍貪婪卻痛恨失敗」的結果論文化長期存續 (The Illusion of Skill in Competitive Efficient Environments: Once Public Information Is Priced In, Expert Forecasting Barely Beats Chance Yet Persists Through Fee Structures, Collective Self-Deception, and Outcome-Driven Moral Judgment)
+- [[KAHNEMAN-52]] `[機制]` 刺蝟與狐狸的認知風格分野及社會自信悖論：緊抱單一大理論的專家預測最不可靠，卻最受渴望確定性的媒體與大眾追捧 (Hedgehogs vs. Foxes and the Social Confidence Paradox: Single-Theory Experts Are the Worst Forecasters Yet Command the Most Attention from Certainty-Hungry Audiences)
+- [[KAHNEMAN-53]] `[核心]` `[延伸]` 混沌系統的可預測地平線與環境非平穩性：初始誤差的指數放大速率劃定短期與長期的分界，而典範轉移會使過去的高規律專家共識瞬間失效 (Predictability Horizons in Chaotic Systems and Environmental Non-Stationarity: Exponential Error Growth Sets the Short-to-Long Boundary, While Regime Shifts Invalidate Past Expert Consensus)
 
 ## Part IV：選擇 (Choices — Ch. 26–33) [預留區段，待後續閱讀更新]
 
