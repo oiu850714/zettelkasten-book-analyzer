@@ -358,6 +358,10 @@ tags:
   - [[KAHNEMAN-51]] `[機制]` `[延伸]` 高度效率與競爭環境中的「技能錯覺」與制度維繫：當公開資訊皆已反映在價格或均衡裡，專業預測不比盲猜準，卻靠收費結構、集體自欺與「容忍貪婪卻痛恨失敗」的結果論文化長期存續 (The Illusion of Skill in Competitive Efficient Environments: Once Public Information Is Priced In, Expert Forecasting Barely Beats Chance Yet Persists Through Fee Structures, Collective Self-Deception, and Outcome-Driven Moral Judgment)
   - [[KAHNEMAN-52]] `[機制]` 刺蝟與狐狸的認知風格分野及社會自信悖論：緊抱單一大理論的專家預測最不可靠，卻最受渴望確定性的媒體與大眾追捧 (Hedgehogs vs. Foxes and the Social Confidence Paradox: Single-Theory Experts Are the Worst Forecasters Yet Command the Most Attention from Certainty-Hungry Audiences)
   - [[KAHNEMAN-53]] `[核心]` `[延伸]` 混沌系統的可預測地平線與環境非平穩性：初始誤差的指數放大速率劃定短期與長期的分界，而典範轉移會使過去的高規律專家共識瞬間失效 (Predictability Horizons in Chaotic Systems and Environmental Non-Stationarity: Exponential Error Growth Sets the Short-to-Long Boundary, While Regime Shifts Invalidate Past Expert Consensus)
+  - [[KAHNEMAN-54]] `[核心]` 簡單等權重公式擊敗專家直覺的雙重原因：消滅人類的「前後不一致雜訊」，並避開複雜統計加權對歷史樣本的過度擬合 (Why Simple Equal-Weight Formulas Beat Expert Intuition: Eliminating Human Inconsistency Noise and Avoiding Overfitting to Historical Sample Noise)
+  - [[KAHNEMAN-55]] `[機制]` 演算法厭惡、揭開專業神祕面紗的抗拒與資訊不對稱權力：人們對公式犯錯零容忍，且專業社群為保超額利潤與社會地位而本能排斥透明規則 (Algorithm Aversion, Resistance to Demystifying Expertise, and Information Asymmetry: Zero Tolerance for Mechanical Errors and Status-Defense Against Transparent Rules)
+  - [[KAHNEMAN-56]] `[機制]` `[延伸]` 演算法的預測準確性（實然）推不出「應將人類生活與社會決策全面交給演算法（應然）」：工具效率與主體性、價值審議的結構張力 (Algorithmic Predictive Accuracy (Is) Does Not Justify Delegating Human Life and Social Decisions to Algorithms (Ought): Structural Tensions Between Efficiency, Agency, and Moral Deliberation)
+  - [[KAHNEMAN-57]] `[應用]` 讓直覺真正發揮威力的「結構化評估三步防呆流程」：先拆獨立維度逐項收集事實打分、再等權重加總、最後才讓整體直覺出場 (Structured Evaluation Protocol for Disciplining Intuition: Decompose into Independent Traits, Score Factually One by One, Aggregate Equally First, and Delay Holistic Intuition Until the End)
 * **Part IV ~ Part V（Ch. 26–38）**：[預留區段，待後續閱讀推進後追加節點]
 
 ### 14. 楊德昌《一一》(Yi Yi, 2000) ([[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`))
