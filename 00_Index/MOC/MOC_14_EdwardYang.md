@@ -3,7 +3,7 @@ id: MOC_14_EdwardYang
 title: "楊德昌《一一》(Yi Yi, 2000) — MOC"
 cluster: 14_EdwardYang
 layer: derived
-node_count: 8
+node_count: 9
 tags:
   - moc
   - narrative
@@ -40,6 +40,7 @@ tags:
 
 ### 第三層：實戰應用與認知警鐘 (`[應用]`)
 - [[YIYI-07]] `[應用]` `[延伸]` 借來的二手洞見與無摩擦的純知識累積，練不出真實高壓現場裡直面摩擦與冷靜分析的肌肉 (Vicarious Wisdom and Frictionless Knowledge Consumption Cannot Build Real-World System 1/System 2 Resilience Under Pressure)
+- [[YIYI-09]] `[應用]` `[延伸]` 要穿透都市異化的玻璃迷霧，必須同時握住三把鑰匙——不帶防禦的坦誠自我告白、看穿體制與盲區的外在省思，以及願意笨拙動手的具體理想實踐；別讓擅長分析的頭腦悄悄取代了另兩把 (Escaping Urban Alienation Requires Three Keys Together—Unguarded Self-Confession, Clear-Eyed Reflection on the Outside World, and Clumsy Hands-On Idealism—Without Letting Analytical Thinking Replace the Other Two)
 
 ---
 
@@ -55,3 +56,5 @@ tags:
 ## 延伸閱讀與原始文獻 (Sources & References)
 
 - 黃慕清（2024）。〈《一一》之詮釋：對立與對偶〉，《現代美術學報》。本機存檔：[[99_Sources/14_EdwardYang/《一一》之詮釋：對立與對偶.pdf|《一一》之詮釋：對立與對偶.pdf]]（影像形式分析如玻璃鏡像、環境聲響與婚紗照鏡位極佳；惟人物情愛線偏重佛洛姆與儒家對偶框架，閱讀時宜搭配 [[MUNGER-M01]] / [[HARARI-N04]] 保留批判距離）。
+
+- 吳德淳、林鴻鈞（2006）。〈哪有那麼複雜──淺析楊德昌的《一一》（1999）〉，《二十一世紀》網絡版總第 54 期。本機存檔：[[99_Sources/14_EdwardYang/哪有那麼複雜──淺析楊德昌的《一一》（1999）.pdf|哪有那麼複雜──淺析楊德昌的《一一》（1999）.pdf]]（以「玻璃迷霧」與「三把鑰匙：自我告白、外在省思、理想追求」貫穿全片，對應 [[YIYI-09]]）。

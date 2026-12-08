@@ -370,3 +370,5 @@ tags:
 - [[YIYI-07]] `[應用]` `[延伸]` 借來的二手洞見與無摩擦的純知識累積，練不出真實高壓現場裡直面摩擦與冷靜分析的肌肉 (Vicarious Wisdom and Frictionless Knowledge Consumption Cannot Build Real-World System 1/System 2 Resilience Under Pressure)
 
 - [[YIYI-08]] `[機制]` `[延伸]` 衣食無虞的都市中產脈絡往往比明顯困境更難破立：承認出身脈絡不代表向異化投降，而是區分性破立，同時警惕把「反思本身」變成新的優越感門票 (Breaking Out of Comfortable Middle-Class Alienation: Selective Renewal Within a Constitutive Context and Guarding Against Secondary Intellectual Elitism)
+
+- [[YIYI-09]] `[應用]` `[延伸]` 要穿透都市異化的玻璃迷霧，必須同時握住三把鑰匙——不帶防禦的坦誠自我告白、看穿體制與盲區的外在省思，以及願意笨拙動手的具體理想實踐；別讓擅長分析的頭腦悄悄取代了另兩把 (Escaping Urban Alienation Requires Three Keys Together—Unguarded Self-Confession, Clear-Eyed Reflection on the Outside World, and Clumsy Hands-On Idealism—Without Letting Analytical Thinking Replace the Other Two)
