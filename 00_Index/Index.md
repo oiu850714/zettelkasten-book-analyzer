@@ -362,6 +362,10 @@ tags:
   - [[KAHNEMAN-55]] `[機制]` 演算法厭惡、揭開專業神祕面紗的抗拒與資訊不對稱權力：人們對公式犯錯零容忍，且專業社群為保超額利潤與社會地位而本能排斥透明規則 (Algorithm Aversion, Resistance to Demystifying Expertise, and Information Asymmetry: Zero Tolerance for Mechanical Errors and Status-Defense Against Transparent Rules)
   - [[KAHNEMAN-56]] `[機制]` `[延伸]` 演算法的預測準確性（實然）推不出「應將人類生活與社會決策全面交給演算法（應然）」：工具效率與主體性、價值審議的結構張力 (Algorithmic Predictive Accuracy (Is) Does Not Justify Delegating Human Life and Social Decisions to Algorithms (Ought): Structural Tensions Between Efficiency, Agency, and Moral Deliberation)
   - [[KAHNEMAN-57]] `[應用]` 讓直覺真正發揮威力的「結構化評估三步防呆流程」：先拆獨立維度逐項收集事實打分、再等權重加總、最後才讓整體直覺出場 (Structured Evaluation Protocol for Disciplining Intuition: Decompose into Independent Traits, Score Factually One by One, Aggregate Equally First, and Delay Holistic Intuition Until the End)
+  - [[KAHNEMAN-58]] `[核心]` 環境缺乏穩定規律（或存在誤導／截斷式回饋）即為「直覺不可靠」的充分證偽條件，且任何專業皆為多項「子技能」的集合而非單一能力 (Lack of Environmental Regularity or Presence of Wicked/Censored Feedback Sufficiently Falsifies Intuitive Reliability, and Expertise Is Always a Collection of Uneven Sub-Skills Rather Than a Monolithic Trait)
+  - [[KAHNEMAN-59]] `[機制]` 辨識促發決策（RPD）揭露高壓專家的雙系統協作：系統 1 靠記憶識別吐出單一方案，系統 2 以「心智模擬」快轉驗算，卻也因黑箱體感與「信心＝故事連貫性」而掩蓋偽專家的盲區 (Recognition-Primed Decision Reveals Dual-System Collaboration Under Pressure: System 1 Retrieves One Plausible Option and System 2 Runs Mental Simulation, Yet Opaque Fluency and Coherence-Driven Confidence Mask Fake Expertise)
+  - [[KAHNEMAN-60]] `[應用]` `[延伸]` 對立合作（Adversarial Collaboration）與「子技能回饋審計表」：破解學術門戶之見與加速個人新領域學習的雙重操作協議 (Adversarial Collaboration and the Sub-Skill Feedback Audit: Two Operational Protocols for Resolving Expert Deadlocks and Accelerating New-Domain Learning)
+  - [[KAHNEMAN-61]] `[核心]` `[延伸]` 辨識環境結構特質本身是一種高階「後設技能（Meta-Skill）」，必須在跨異質環境組成的「後設環境（Meta-Environment）」中透過對照採樣才能習得 (Recognizing Environmental Structure Is a Higher-Order Meta-Skill That Can Only Be Acquired Inside a Cross-Domain Meta-Environment)
 * **Part IV ~ Part V（Ch. 26–38）**：[預留區段，待後續閱讀推進後追加節點]
 
 ### 14. 楊德昌《一一》(Yi Yi, 2000) ([[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`))
