@@ -370,6 +370,9 @@ tags:
   - [[KAHNEMAN-63]] `[機制]` `[延伸]` 大型專案預算暴衝與拒絕外部觀點的雙重制度根源：專業倫理將「逃避統計」誤包裝為個體關懷，而低價搶標與成本加成賽局更造成「最不適者生存」 (Dual Institutional Roots of Megaproject Overruns and Resistance to the Outside View: Misframing Statistical Avoidance as Ethical Care, and Low-Balling/Cost-Plus Games Selecting the Most Optimistic or Dishonest Bidders)
   - [[KAHNEMAN-64]] `[應用]` 參照類別預測（RCF）三步防呆協議：即使面對看似「史無前例」的創新專案，仍可透過拉高抽象層級或拆解子模組取得外部基準分佈 (The Three-Step Reference Class Forecasting Protocol: Even Seemingly Unprecedented Projects Can Anchor on an Outside Baseline by Raising Abstraction Levels or Decomposing into Known Sub-Modules)
   - [[KAHNEMAN-65]] `[核心]` `[延伸]` 嚴格區分「非理性堅持（沉沒成本謬誤與認知麻木）」與「前期投入已改變當前狀態」：跨領域切換或止損應比較剩餘時間地平線下的未來收益積分 (Strictly Distinguish Irrational Perseverance from Past Investments That Altered the Current State: Quit or Pivot Decisions Should Compare Forward-Looking Cumulative Payoffs Over the Remaining Time Horizon)
+  - [[KAHNEMAN-66]] `[核心]` `[延伸]` 樂觀偏誤的雙層張力：對整體社會與混沌演化是試錯引擎，對單一決策者卻常釀成「風險失明」；必須嚴格區分「認知失真的盲目樂觀」與「面對逆境的韌性樂觀」 (The Dual-Level Tension of Optimism Bias: A Trial-and-Error Engine for Society and Chaotic Systems, Yet Often Risk Blindness for Individuals—Distinguishing Epistemic Optimism Bias from Resilient Optimism)
+  - [[KAHNEMAN-67]] `[機制]` 過度自信的三種實戰變形：「競爭忽視（自我中心盲視而非傲慢）」、「控制錯覺」與將風險分佈畫得過窄的「過度精確」 (Three Operational Forms of Overconfidence: Competition Neglect as Egocentric Hubris Rather Than Arrogance, Illusion of Control, and Overprecision That Underestimates Outcome Variance)
+  - [[KAHNEMAN-68]] `[應用]` 事前驗屍法（Premortem）：透過假設「一年後計畫已徹底災難化」，合法化異議並把系統 1 的聯想機器強制反轉為逆向排雷引擎 (The Premortem Protocol: Assuming Catastrophic Failure One Year Ahead Legitimizes Dissent and Reverses System 1's Associative Engine into an Inversion Hazard Detector)
 * **Part IV ~ Part V（Ch. 26–38）**：[預留區段，待後續閱讀推進後追加節點]
 
 ### 14. 楊德昌《一一》(Yi Yi, 2000) ([[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`))
