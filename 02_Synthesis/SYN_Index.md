@@ -17,6 +17,7 @@ tags:
 - [[SYN-ISO-03]] 多執行緒 `Happens-Before` 偏序關係 $\cong$ 分散式資訊網路的共識成本
 - [[SYN-ISO-04]] 優績甄選的「自我羞辱內化」 $\cong$ 「無用階級」的社會性抹除 (`Internalized Meritocratic Humiliation` $\times$ `Irrelevance of the Useless Class`)
 - [[SYN-ISO-05]] 指標異化的雙重引擎：對抗式古德哈特（激勵驅動的蓄意刷分） $\times$ 迴歸型古德哈特（極端篩選必然挑中最大測量雜訊）
+- [[SYN-ISO-06]] 認知盲視的 `hubris`（康納曼：競爭忽視與內部觀點膨脹） $\cong$ 倫理忘本的 `hubris`（桑德爾：優績自負與基因掌控狂妄）——「無惡意卻具毀滅性」的跨領域結構同構
 
 ## 2. 辯證張力與邊界審查 (Dialectic Tension & Critical Audit — `contrasts_with`)
 

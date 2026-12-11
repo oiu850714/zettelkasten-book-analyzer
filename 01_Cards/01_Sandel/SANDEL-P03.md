@@ -15,10 +15,14 @@ tags:
   - ethics
   - political-philosophy
   - sandel
+extends:
+  - "[[CONCEPT-01]]"
+isomorphic_to:
+  - "[[SYN-ISO-06]]"
 contrasts_with:
   - "[[SYN-DIA-04]]"
 ---
 
 # SANDEL-P03 普羅米修斯式的極致控制欲 (Promethean Drive to Mastery / Hyper-Agency)
 
-當代生物工程與優生學衝動背後，是一種試圖徹底消滅生命中的未知與脆弱、將人類本性（包含下一代的基因藍圖）完全納入人類意志控制與改造之下的狂妄執念（Hubris）。
+當代生物工程與優生學衝動背後，是一種試圖徹底消滅生命中的未知與脆弱、將人類本性（包含下一代的基因藍圖）完全納入人類意志控制與改造之下的狂妄執念（Hubris，詳見 [[CONCEPT-01]] 與 [[SYN-ISO-06]]）。

@@ -1,0 +1,25 @@
+---
+id: MOC_00_Concepts
+title: "跨書共用上游基礎原語庫 (Book-Agnostic Upstream Concepts & Primitives) — MOC"
+cluster: 00_Concepts
+layer: upstream
+node_count: 1
+tags:
+  - moc
+  - concepts
+  - upstream
+---
+
+> 返回全局路由索引：[[Index]] ｜ 跨書同構總覽：[[SYN_Index]]
+
+# 00. 跨書共用上游基礎原語庫 (Upstream Concepts & Primitives)
+
+* **結構定位**：本叢集收錄**無單一書系歸屬、比任何單一作者更古老或更底層的跨時代基礎原語、詞源辨析與跨學科公理**（例如古希臘哲學／悲劇原語、經典語言辨析、跨學科基礎定律）。
+* **圖譜依賴定位（DAG 原則）**：
+  - 本叢集節點位於知識圖譜最上游（`layer: upstream`），供各書系原子卡片透過 `extends` 乾淨依賴，避免「先讀哪本書就把古典概念塞進那本書」的源頭歸屬倒置。
+  - 與 `02_Synthesis/`（主題閱讀合成卡）明確分工：`00_Concepts` 是**向下／上游供人 `extends` 的原語定義**；`02_Synthesis` 是**站在多本書之上進行綜合比較的主題閱讀產物**，不被原子卡 `extends`。
+
+## 原子節點目錄 (Atomic Concepts)
+
+### 0.1 跨學科語意、詞源與倫理原語
+- [[CONCEPT-01]] `[核心]` 橫向人際比較的「傲慢 (arrogance)」vs. 縱向越界失明的「僭妄 (hubris)」：詞源座標、內建反噬與中文翻譯盲區 (Interpersonal Arrogance vs. Ontological Hubris: Coordinate Axes, Built-In Nemesis, and Chinese Translation Blind Spots)

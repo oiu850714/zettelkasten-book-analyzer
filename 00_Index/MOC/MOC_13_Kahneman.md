@@ -19,13 +19,14 @@ tags:
 * **閱讀與卡片盒進度**：
   - [x] **Part I（導論 & Ch. 1–9：雙系統 Two Systems）**：已完成節點建立（[[KAHNEMAN-01]] ~ [[KAHNEMAN-10]]）。
   - [x] **Part II（Ch. 10–18：捷思與偏誤 Heuristics and Biases）**：已完成四層零公式節點建立（[[KAHNEMAN-11]] ~ [[KAHNEMAN-45]]）。
-  - [/] **Part III（Ch. 19–25：過度自信 Overconfidence）**：進行中，已完成 Ch. 19–24 節點建立（[[KAHNEMAN-46]] ~ [[KAHNEMAN-68]]）。
-  - [ ] **Part IV（Ch. 26–33：選擇 Choices）**：待後續閱讀推進後追加節點。
-  - [ ] **Part V（Ch. 34–38：兩個自我 Two Selves）**：待後續閱讀推進後追加節點。
+  - [x] **Part III（Ch. 19–24：過度自信 Overconfidence）**：已完成四層重構與節點鎖定（[[KAHNEMAN-46]] ~ [[KAHNEMAN-68]]）。
+  - [ ] **Part IV（Ch. 25–34：選擇 Choices）**：待後續閱讀推進後追加節點。
+  - [ ] **Part V（Ch. 35–38：兩個自我 Two Selves）**：待後續閱讀推進後追加節點。
 * **科學重現危機防雷備註（2026 Audit）**：本書出版於 2011 年心理學重現危機前夕。
   - **Part I 排雷**：凡書中提及之「小樣本社會促發（如讀老人詞彙走變慢、看到錢變自私）」、「模糊字體提升理性測驗分數」與「喝糖水補充意志力血糖」均已於大規模重現實驗中翻車；本卡片盒已剔除翻車假說，僅保留經跨文化與神經科學反覆驗證的穩固機制。
   - **Part II 排雷**：已剔除翻車小樣本「刻意皺眉抑制代表性偏誤」；標註「德國法官擲灌鉛骰子誇大」、「點頭／搖頭調節定錨重現失敗」與「寫五分鐘權力回憶作文促發脆弱」；並獨立設立實證校準卡收錄「籃球手感火熱 2018 數學翻案（[[KAHNEMAN-43]]）」與「旁觀者效應在真實街頭衝突有逾九成獲干預（[[KAHNEMAN-44]]）」。
-* **跨盒底層關聯**：[[MOC_05_Munger]]（誤判心理學與能力圈邊界、激勵偏見與委託代理）、[[MOC_01_Sandel]]（功利主義單一量表通約、康德反物化尊嚴、優績主義盲點、反技術官僚與公民審議）、[[MOC_02_Harari]]（八卦敘事本能、互為主體虛構信念、官僚抽屜、演算法極化與制度自我修正）、[[MOC_09_Manson]]（斯多葛控制二分法、後設情緒正回饋、激進可錯論）、[[MOC_07a_Epp]]（逆命題謬誤、肯定前件律與充分條件）、[[MOC_08_AIMA]]（部分可觀測環境、目標導向行為）。
+  - **Part III 排雷**：核心基石實證（Tetlock 政治預測 20 年追蹤、Paul Meehl 臨床 vs. 統計公式統合分析、Kahneman-Klein 對立合作、杜克 CFO 區間過度精確追蹤）皆屬大樣本且重現度極高之穩固文獻；唯 Ch. 24 對「創業與資本主義樂觀偏誤」的泛化推論較易過度化約，卡片 [[KAHNEMAN-66]] 已明確區分「認知失真的盲目樂觀」與「面對逆境的韌性樂觀」及群體／個體層次差異。
+* **跨盒底層關聯**：[[MOC_00_Concepts]]（`arrogance` vs. `hubris` 上游原語辨析）、[[MOC_05_Munger]]（誤判心理學與能力圈邊界、激勵偏見與委託代理）、[[MOC_01_Sandel]]（功利主義單一量表通約、康德反物化尊嚴、優績主義盲點、反技術官僚與公民審議）、[[MOC_02_Harari]]（八卦敘事本能、互為主體虛構信念、官僚抽屜、演算法極化與制度自我修正）、[[MOC_09_Manson]]（斯多葛控制二分法、後設情緒正回饋、激進可錯論）、[[MOC_07a_Epp]]（逆命題謬誤、肯定前件律與充分條件）、[[MOC_08_AIMA]]（部分可觀測環境、目標導向行為、混沌與非平穩環境）。
 
 ---
 
@@ -94,48 +95,45 @@ tags:
 - [[KAHNEMAN-44]] 實驗室裡的「多元無知」確實會抑制路人行動，但真實街頭衝突有逾九成獲旁觀者干預，打破「人多必冷血」的教科書神話 (Pluralistic Ignorance Suppresses Action in Ambiguous Labs, Yet Over 90% of Real Street Conflicts Receive Bystander Intervention—Overturning the "Cold Crowd" Myth)
 - [[KAHNEMAN-45]] 競技關鍵失常（Choking）的真兇往往不是「單純心跳加速」，而是認知焦慮迫使系統 2 強行接管並卡死系統 1 的自動化肌肉記憶 (Choking Under Pressure Is Rarely Caused by Elevated Heart Rate Alone, but by Cognitive Anxiety Forcing System 2 to Override and Jam System 1's Automated Motor Skills)
 
-## Part III：過度自信 (Overconfidence — Ch. 19–25，進行中)
+## Part III：過度自信 (Overconfidence — Ch. 19–24)
 
-### 13.8 Ch. 19 理解的錯覺與後見之明偏誤（[[KAHNEMAN-46]] ~ [[KAHNEMAN-49]]）
+### 13.8 第一層：Part III 基礎核心原語與邊界定律（9 張）
 - [[KAHNEMAN-46]] `[核心]` 敘事謬誤與「理解過去的錯覺」是過度自信的總開關：大腦把充滿運氣的歷史編織成必然劇本，進而誤以為未來同樣可被預測 (Narrative Fallacy and the Illusion of Understanding: Turning Luck-Driven History into Inevitable Stories Fuels the Delusion That the Future Is Predictable)
+- [[KAHNEMAN-50]] `[核心]` 有效性的錯覺：主觀自信只反映腦中故事的連貫度，即使統計證據證明預測幾乎無效，直覺自信依然紋絲不動 (The Illusion of Validity: Subjective Confidence Measures Story Coherence Rather Than Accuracy, Persisting Even After Statistical Proof Shows Near-Zero Predictive Power)
+- [[KAHNEMAN-53]] `[核心]` `[延伸]` 混沌系統的可預測地平線與環境非平穩性：初始誤差的指數放大速率劃定短期與長期的分界，而典範轉移會使過去的高規律專家共識瞬間失效 (Predictability Horizons in Chaotic Systems and Environmental Non-Stationarity: Exponential Error Growth Sets the Short-to-Long Boundary, While Regime Shifts Invalidate Past Expert Consensus)
+- [[KAHNEMAN-54]] `[核心]` 簡單等權重公式擊敗專家直覺的雙重原因：消滅人類的「前後不一致雜訊」，並避開複雜統計加權對歷史樣本的過度擬合 (Why Simple Equal-Weight Formulas Beat Expert Intuition: Eliminating Human Inconsistency Noise and Avoiding Overfitting to Historical Sample Noise)
+- [[KAHNEMAN-58]] `[核心]` 環境缺乏穩定規律（或存在誤導／截斷式回饋）即為「直覺不可靠」的充分證偽條件，且任何專業皆為多項「子技能」的集合而非單一能力 (Lack of Environmental Regularity or Presence of Wicked/Censored Feedback Sufficiently Falsifies Intuitive Reliability, and Expertise Is Always a Collection of Uneven Sub-Skills Rather Than a Monolithic Trait)
+- [[KAHNEMAN-61]] `[核心]` `[延伸]` 辨識環境結構特質本身是一種高階「後設技能（Meta-Skill）」，必須在跨異質環境組成的「後設環境（Meta-Environment）」中透過對照採樣才能習得 (Recognizing Environmental Structure Is a Higher-Order Meta-Skill That Can Only Be Acquired Inside a Cross-Domain Meta-Environment)
+- [[KAHNEMAN-62]] `[核心]` 規劃謬誤源於只採「內部觀點（Inside View）」將最佳劇本誤當成預期結果，唯有用「外部觀點（Outside View）」導入參照類別基準分佈才能隱性打包未知的未知 (The Planning Fallacy Stems from Mistaking Best-Case Inside-View Scenarios for Expected Outcomes; Only the Outside View's Reference Class Distribution Implicitly Prices In Unknown Unknowns)
+- [[KAHNEMAN-65]] `[核心]` `[延伸]` 嚴格區分「非理性堅持（沉沒成本謬誤與認知麻木）」與「前期投入已改變當前狀態」：跨領域切換或止損應比較剩餘時間地平線下的未來收益積分 (Strictly Distinguish Irrational Perseverance from Past Investments That Altered the Current State: Quit or Pivot Decisions Should Compare Forward-Looking Cumulative Payoffs Over the Remaining Time Horizon)
+- [[KAHNEMAN-66]] `[核心]` `[延伸]` 樂觀偏誤的雙層張力：對整體社會與混沌演化是試錯引擎，對單一決策者卻常釀成「風險失明」；必須嚴格區分「認知失真的盲目樂觀」與「面對逆境的韌性樂觀」 (The Dual-Level Tension of Optimism Bias: A Trial-and-Error Engine for Society and Chaotic Systems, Yet Often Risk Blindness for Individuals—Distinguishing Epistemic Optimism Bias from Resilient Optimism)
+
+### 13.9 第二層：具體過度自信機制與制度扭曲（9 張）
 - [[KAHNEMAN-47]] `[機制]` 語言的「雙標記帳」與後見之明偏誤：把猜中叫做預感、把猜錯開除記憶，並用現在的信念覆寫過去 (Linguistic Double-Standard Bookkeeping and Hindsight Bias: Labeling Hits as Premonitions, Erasing Misses, and Overwriting Past Beliefs with Present Knowledge)
 - [[KAHNEMAN-48]] `[機制]` 結果偏誤與後見之明對代理決策者的雙向扭曲：一邊逼出極度避險的官僚防禦，一邊獎賞純靠運氣賭贏的魯莽狂徒 (Outcome Bias and Hindsight Distort Agent Incentives Both Ways: Driving Risk-Averse Bureaucratic Defensiveness While Rewarding Reckless Gamblers Who Got Lucky)
-- [[KAHNEMAN-49]] `[應用]` `[延伸]` 對抗後見之明與結果偏誤的個人與制度防呆：事前決策日誌、結果盲審、商業判斷法則與區分「運氣瘋子」的四重檢核 (Personal and Institutional Defenses Against Hindsight and Outcome Bias: Immutable Decision Logs, Outcome-Blind Audits, the Business Judgment Rule, and Four Tests to Spot a Lucky Gambler)
-
-### 13.9 Ch. 20 有效性的錯覺、技能錯覺與可預測地平線（[[KAHNEMAN-50]] ~ [[KAHNEMAN-53]]）
-- [[KAHNEMAN-50]] `[核心]` 有效性的錯覺：主觀自信只反映腦中故事的連貫度，即使統計證據證明預測幾乎無效，直覺自信依然紋絲不動 (The Illusion of Validity: Subjective Confidence Measures Story Coherence Rather Than Accuracy, Persisting Even After Statistical Proof Shows Near-Zero Predictive Power)
 - [[KAHNEMAN-51]] `[機制]` `[延伸]` 高度效率與競爭環境中的「技能錯覺」與制度維繫：當公開資訊皆已反映在價格或均衡裡，專業預測不比盲猜準，卻靠收費結構、集體自欺與「容忍貪婪卻痛恨失敗」的結果論文化長期存續 (The Illusion of Skill in Competitive Efficient Environments: Once Public Information Is Priced In, Expert Forecasting Barely Beats Chance Yet Persists Through Fee Structures, Collective Self-Deception, and Outcome-Driven Moral Judgment)
 - [[KAHNEMAN-52]] `[機制]` 刺蝟與狐狸的認知風格分野及社會自信悖論：緊抱單一大理論的專家預測最不可靠，卻最受渴望確定性的媒體與大眾追捧 (Hedgehogs vs. Foxes and the Social Confidence Paradox: Single-Theory Experts Are the Worst Forecasters Yet Command the Most Attention from Certainty-Hungry Audiences)
-- [[KAHNEMAN-53]] `[核心]` `[延伸]` 混沌系統的可預測地平線與環境非平穩性：初始誤差的指數放大速率劃定短期與長期的分界，而典範轉移會使過去的高規律專家共識瞬間失效 (Predictability Horizons in Chaotic Systems and Environmental Non-Stationarity: Exponential Error Growth Sets the Short-to-Long Boundary, While Regime Shifts Invalidate Past Expert Consensus)
-
-### 13.10 Ch. 21 直覺對公式與演算法邊界（[[KAHNEMAN-54]] ~ [[KAHNEMAN-57]]）
-- [[KAHNEMAN-54]] `[核心]` 簡單等權重公式擊敗專家直覺的雙重原因：消滅人類的「前後不一致雜訊」，並避開複雜統計加權對歷史樣本的過度擬合 (Why Simple Equal-Weight Formulas Beat Expert Intuition: Eliminating Human Inconsistency Noise and Avoiding Overfitting to Historical Sample Noise)
 - [[KAHNEMAN-55]] `[機制]` 演算法厭惡、揭開專業神祕面紗的抗拒與資訊不對稱權力：人們對公式犯錯零容忍，且專業社群為保超額利潤與社會地位而本能排斥透明規則 (Algorithm Aversion, Resistance to Demystifying Expertise, and Information Asymmetry: Zero Tolerance for Mechanical Errors and Status-Defense Against Transparent Rules)
 - [[KAHNEMAN-56]] `[機制]` `[延伸]` 演算法的預測準確性（實然）推不出「應將人類生活與社會決策全面交給演算法（應然）」：工具效率與主體性、價值審議的結構張力 (Algorithmic Predictive Accuracy (Is) Does Not Justify Delegating Human Life and Social Decisions to Algorithms (Ought): Structural Tensions Between Efficiency, Agency, and Moral Deliberation)
-- [[KAHNEMAN-57]] `[應用]` 讓直覺真正發揮威力的「結構化評估三步防呆流程」：先拆獨立維度逐項收集事實打分、再等權重加總、最後才讓整體直覺出場 (Structured Evaluation Protocol for Disciplining Intuition: Decompose into Independent Traits, Score Factually One by One, Aggregate Equally First, and Delay Holistic Intuition Until the End)
-
-### 13.11 Ch. 22 專家的直覺與後設環境（[[KAHNEMAN-58]] ~ [[KAHNEMAN-61]]）
-- [[KAHNEMAN-58]] `[核心]` 環境缺乏穩定規律（或存在誤導／截斷式回饋）即為「直覺不可靠」的充分證偽條件，且任何專業皆為多項「子技能」的集合而非單一能力 (Lack of Environmental Regularity or Presence of Wicked/Censored Feedback Sufficiently Falsifies Intuitive Reliability, and Expertise Is Always a Collection of Uneven Sub-Skills Rather Than a Monolithic Trait)
 - [[KAHNEMAN-59]] `[機制]` 辨識促發決策（RPD）揭露高壓專家的雙系統協作：系統 1 靠記憶識別吐出單一方案，系統 2 以「心智模擬」快轉驗算，卻也因黑箱體感與「信心＝故事連貫性」而掩蓋偽專家的盲區 (Recognition-Primed Decision Reveals Dual-System Collaboration Under Pressure: System 1 Retrieves One Plausible Option and System 2 Runs Mental Simulation, Yet Opaque Fluency and Coherence-Driven Confidence Mask Fake Expertise)
-- [[KAHNEMAN-60]] `[應用]` `[延伸]` 對立合作（Adversarial Collaboration）與「子技能回饋審計表」：破解學術門戶之見與加速個人新領域學習的雙重操作協議 (Adversarial Collaboration and the Sub-Skill Feedback Audit: Two Operational Protocols for Resolving Expert Deadlocks and Accelerating New-Domain Learning)
-- [[KAHNEMAN-61]] `[核心]` `[延伸]` 辨識環境結構特質本身是一種高階「後設技能（Meta-Skill）」，必須在跨異質環境組成的「後設環境（Meta-Environment）」中透過對照採樣才能習得 (Recognizing Environmental Structure Is a Higher-Order Meta-Skill That Can Only Be Acquired Inside a Cross-Domain Meta-Environment)
-
-### 13.12 Ch. 23 外部觀點、規劃謬誤與非理性堅持（[[KAHNEMAN-62]] ~ [[KAHNEMAN-65]]）
-- [[KAHNEMAN-62]] `[核心]` 規劃謬誤源於只採「內部觀點（Inside View）」將最佳劇本誤當成預期結果，唯有用「外部觀點（Outside View）」導入參照類別基準分佈才能隱性打包未知的未知 (The Planning Fallacy Stems from Mistaking Best-Case Inside-View Scenarios for Expected Outcomes; Only the Outside View's Reference Class Distribution Implicitly Prices In Unknown Unknowns)
 - [[KAHNEMAN-63]] `[機制]` `[延伸]` 大型專案預算暴衝與拒絕外部觀點的雙重制度根源：專業倫理將「逃避統計」誤包裝為個體關懷，而低價搶標與成本加成賽局更造成「最不適者生存」 (Dual Institutional Roots of Megaproject Overruns and Resistance to the Outside View: Misframing Statistical Avoidance as Ethical Care, and Low-Balling/Cost-Plus Games Selecting the Most Optimistic or Dishonest Bidders)
-- [[KAHNEMAN-64]] `[應用]` 參照類別預測（RCF）三步防呆協議：即使面對看似「史無前例」的創新專案，仍可透過拉高抽象層級或拆解子模組取得外部基準分佈 (The Three-Step Reference Class Forecasting Protocol: Even Seemingly Unprecedented Projects Can Anchor on an Outside Baseline by Raising Abstraction Levels or Decomposing into Known Sub-Modules)
-- [[KAHNEMAN-65]] `[核心]` `[延伸]` 嚴格區分「非理性堅持（沉沒成本謬誤與認知麻木）」與「前期投入已改變當前狀態」：跨領域切換或止損應比較剩餘時間地平線下的未來收益積分 (Strictly Distinguish Irrational Perseverance from Past Investments That Altered the Current State: Quit or Pivot Decisions Should Compare Forward-Looking Cumulative Payoffs Over the Remaining Time Horizon)
-
-### 13.13 Ch. 24 資本主義的引擎、樂觀偏誤與事前驗屍（[[KAHNEMAN-66]] ~ [[KAHNEMAN-68]]）
-- [[KAHNEMAN-66]] `[核心]` `[延伸]` 樂觀偏誤的雙層張力：對整體社會與混沌演化是試錯引擎，對單一決策者卻常釀成「風險失明」；必須嚴格區分「認知失真的盲目樂觀」與「面對逆境的韌性樂觀」 (The Dual-Level Tension of Optimism Bias: A Trial-and-Error Engine for Society and Chaotic Systems, Yet Often Risk Blindness for Individuals—Distinguishing Epistemic Optimism Bias from Resilient Optimism)
 - [[KAHNEMAN-67]] `[機制]` 過度自信的三種實戰變形：「競爭忽視（自我中心盲視而非傲慢）」、「控制錯覺」與將風險分佈畫得過窄的「過度精確」 (Three Operational Forms of Overconfidence: Competition Neglect as Egocentric Hubris Rather Than Arrogance, Illusion of Control, and Overprecision That Underestimates Outcome Variance)
+
+### 13.10 第三層：實戰防呆協議與決策操作（5 張）
+- [[KAHNEMAN-49]] `[應用]` `[延伸]` 對抗後見之明與結果偏誤的個人與制度防呆：事前決策日誌、結果盲審、商業判斷法則與區分「運氣瘋子」的四重檢核 (Personal and Institutional Defenses Against Hindsight and Outcome Bias: Immutable Decision Logs, Outcome-Blind Audits, the Business Judgment Rule, and Four Tests to Spot a Lucky Gambler)
+- [[KAHNEMAN-57]] `[應用]` 讓直覺真正發揮威力的「結構化評估三步防呆流程」：先拆獨立維度逐項收集事實打分、再等權重加總、最後才讓整體直覺出場 (Structured Evaluation Protocol for Disciplining Intuition: Decompose into Independent Traits, Score Factually One by One, Aggregate Equally First, and Delay Holistic Intuition Until the End)
+- [[KAHNEMAN-60]] `[應用]` `[延伸]` 對立合作（Adversarial Collaboration）與「子技能回饋審計表」：破解學術門戶之見與加速個人新領域學習的雙重操作協議 (Adversarial Collaboration and the Sub-Skill Feedback Audit: Two Operational Protocols for Resolving Expert Deadlocks and Accelerating New-Domain Learning)
+- [[KAHNEMAN-64]] `[應用]` 參照類別預測（RCF）三步防呆協議：即使面對看似「史無前例」的創新專案，仍可透過拉高抽象層級或拆解子模組取得外部基準分佈 (The Three-Step Reference Class Forecasting Protocol: Even Seemingly Unprecedented Projects Can Anchor on an Outside Baseline by Raising Abstraction Levels or Decomposing into Known Sub-Modules)
 - [[KAHNEMAN-68]] `[應用]` 事前驗屍法（Premortem）：透過假設「一年後計畫已徹底災難化」，合法化異議並把系統 1 的聯想機器強制反轉為逆向排雷引擎 (The Premortem Protocol: Assuming Catastrophic Failure One Year Ahead Legitimizes Dissent and Reverses System 1's Associative Engine into an Inversion Hazard Detector)
 
-## Part IV：選擇 (Choices — Ch. 26–33) [預留區段，待後續閱讀更新]
+## Part IV：選擇 (Choices — Ch. 25–34) [預留區段，待後續閱讀更新]
 
-## Part V：兩個自我 (Two Selves — Ch. 34–38) [預留區段，待後續閱讀更新]
+## Part V：兩個自我 (Two Selves — Ch. 35–38) [預留區段，待後續閱讀更新]
 
 ## 跨盒連結指標 (Cross-Cluster Hooks)
+
+* **與上游基礎原語庫（[[MOC_00_Concepts]]）及 `hubris` 跨書同構**：[[KAHNEMAN-67]] $\xrightarrow{\text{extends}}$ [[CONCEPT-01]]（嚴格區分橫向比較的 `arrogance` 與縱向越界盲視的 `hubris`），並與 [[SANDEL-T03]]（優績僭妄）及 [[SANDEL-P03]]（普羅米修斯掌控欲）共同匯聚於 [[SYN-ISO-06]]。
+* **與 AIMA 任務環境分類及混沌可預測邊界的接軌**：[[KAHNEMAN-53]] / [[KAHNEMAN-58]] / [[KAHNEMAN-61]] $\longleftrightarrow$ [[MOC_08_AIMA]]（[[AIMA-04]] 七大任務環境正交維度、[[AIMA-10]] 元層級狀態空間）——將「何時能信任專家直覺」從經驗印象升級為可操作之環境平穩性、可觀測性與回饋品質審計。
 
 * **為蒙格「人類誤判心理學」提供統一的底層心智管線與指標異化延伸**：[[KAHNEMAN-01]] / [[KAHNEMAN-04]] / [[KAHNEMAN-06]] / [[KAHNEMAN-07]] / [[KAHNEMAN-09]] / [[KAHNEMAN-24]] / [[KAHNEMAN-27]] / [[KAHNEMAN-35]] $\longleftrightarrow$ [[MOC_05_Munger]]（[[MUNGER-M01]] / [[MUNGER-M02]] / [[MUNGER-M03]] / [[MUNGER-M04]] / [[MUNGER-M09]]、[[MUNGER-P01]] / [[MUNGER-P02]] / [[MUNGER-P04]] / [[MUNGER-P05]] / [[MUNGER-P10]] / [[MUNGER-P15]] / [[MUNGER-P18]]）——蒙格列出的 25 項誤判傾向，在底層皆源於系統 1 的聯想擴散、認知輕鬆度混淆、WYSIATI 與問題替換；[[KAHNEMAN-24]] 揭示單一領域專家的定錨盲點印證 [[MUNGER-M01]] 多元模型格柵之必要；[[KAHNEMAN-27]] 以三方利益誘因矩陣接軌 [[MUNGER-P01]] / [[MUNGER-M09]]；[[KAHNEMAN-35]] 則在對抗式作弊之外補齊零惡意下的「迴歸型古德哈特」。
 * **與桑德爾政治哲學及功利主義／優績主義批判的深層對話**：[[KAHNEMAN-01]] / [[KAHNEMAN-07]] / [[KAHNEMAN-08]] / [[KAHNEMAN-09]] / [[KAHNEMAN-20]] / [[KAHNEMAN-21]] / [[KAHNEMAN-29]] / [[KAHNEMAN-33]] / [[KAHNEMAN-34]] / [[KAHNEMAN-39]] $\longleftrightarrow$ [[MOC_01_Sandel]]（[[SANDEL-J01]] / [[SANDEL-J05]] / [[SANDEL-J08]] / [[SANDEL-J14]] / [[SANDEL-M01]] / [[SANDEL-T03]] / [[SANDEL-T04a]] / [[SANDEL-T05]] / [[SANDEL-T07]] / [[SANDEL-T08]] / [[SANDEL-T10]]）——先發促發操弄繞過理性自主違反康德定言令式（[[SANDEL-J05]]）；[[KAHNEMAN-08]] 原型替換揭示邊沁功利主義（[[SANDEL-J01]]）失去加法器的畸變；[[KAHNEMAN-20]] / [[KAHNEMAN-29]] / [[KAHNEMAN-39]] 透過斯洛維克「危險 vs. 風險」的政治認識論，將反數值獨裁與反技術官僚（[[SANDEL-T04a]] / [[SANDEL-T05]]）推進為四重非功利民主審議防線；[[KAHNEMAN-21]] 揭示推薦信修辭量化背後的認識論不正義（[[SANDEL-T10]]）；[[KAHNEMAN-33]] / [[KAHNEMAN-34]] 則對反族群歸類盤查的誠實取捨與優績文憑不平等提供統計與動態反身性審計。
