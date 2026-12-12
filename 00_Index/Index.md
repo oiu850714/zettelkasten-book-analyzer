@@ -61,6 +61,9 @@ tags:
 
 ### 00. 跨書共用上游基礎原語庫 ([[MOC_00_Concepts]] (`01_Cards/00_Concepts/`))
 - [[CONCEPT-01]] `[核心]` 橫向人際比較的「傲慢 (arrogance)」vs. 縱向越界失明的「僭妄 (hubris)」：詞源座標、內建反噬與中文翻譯盲區 (Interpersonal Arrogance vs. Ontological Hubris: Coordinate Axes, Built-In Nemesis, and Chinese Translation Blind Spots)
+- [[CONCEPT-02]] `[核心]` 決策與社會科學建模的三元架構：嚴格區分規範性（理想公理）、描述性（真實行為）與處方性（有限人類工程工具）模型 (The Normative–Descriptive–Prescriptive Triad in Decision Science: Distinguishing Ideal Axioms, Actual Behavior, and Pragmatic Interventions)
+- [[CONCEPT-03]] `[核心]` 休謨定律（純實然推不出應然）的形式邏輯穩固性、三大哲學反擊的真實邊界與康德逆向原則「應然蘊含能然」 (The Logical Robustness of Hume's Law, the Limits of Counter-Arguments, and Kant's Reverse Principle 'Ought Implies Can')
+- [[CONCEPT-04]] `[核心]` 「厚概念（Thick Concepts）」瓦解邏輯實證論的「事實／價值硬二分法」：描述與評價的不可拆解糾纏與認識論價值 (Thick Concepts Collapse the Positivist Hard Fact–Value Dichotomy: Irreducible Entanglement and Epistemic Values)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
