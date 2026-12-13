@@ -60,10 +60,28 @@ Unless the user provides full text or explicitly requests no web lookups, use Go
 
 ### Step 3: Deconstruct and Cross-Link (The Zettelkasten Synthesis)
 
-1. **Structural Skeleton and Terminology Alignment**: Apply `[[ADLER-07]]` / `[[ADLER-08]]`; state primary problem, central thesis, and 3–5 core operational terms with English originals.
-2. **Base-Layer Reduction and Lineage Mapping**: Trace applied/narrative claims down to philosophical, psychological, or computational base layers and upstream lineages.
+#### Step 3.0: Falsifiable Exclusion Gate (判斷是否啟用 O/S/Org 嚴謹度審計)
+
+Before auditing structure or rigor, run two falsifiable exclusion tests on the target work (or the specific chapter/section, since a book may contain mixed chapters). **If EITHER condition holds, do NOT apply `Systematic` / `Organized` rigor scoring or critique**:
+
+1. **Non-Falsifiable Primary *Telos***: The work/chapter does not primarily claim a set of propositions or methodologies that could in principle be refuted by counterexamples, logical contradiction, or empirical evidence (its primary *Telos* is experiential resonance, aesthetic/emotional evocation, ambiguity, or presenting moral dilemmas).
+2. **Destructive Systematization Test**: Rewriting the work/chapter into a textbook format (single explicit thesis, zero inferential leaps, tidy 4-layer taxonomy) would **destroy** rather than strengthen its core value.
+
+- **Gate Passes → Expository Mode** (hard non-fiction, textbooks, papers, pop-science/philosophy making causal or prescriptive claims, investigative documentaries): Apply the full **Overarching / Systematic / Organized (O/S/Org)** synthesis and cross-axis diagnostic audit below.
+- **Gate Blocks → Narrative / Experiential Mode** (films, anime, novels, poetry, essays, aphorisms, or narrative-only chapters): **Disable** `Systematic`/`Organized` rigor penalties (avoiding a *Telos* category error per `[[ADLER-07]]` / `[[SANDEL-J10]]`). Keep **Overarching** strictly as the **Thematic Spine / Central Tension**, and analyze the work as a phenomenological stress-test of base-layer theories.
+
+#### Step 3.1–3.4: Synthesis & Audit Steps
+
+1. **Structural Skeleton & Overarching Axis**: Apply `[[ADLER-07]]` / `[[ADLER-08]]`; state the overarching primary problem, central thesis (or thematic spine in Narrative Mode), and 3–5 core operational terms with English originals.
+2. **Base-Layer Reduction, Lineage & Systematic Axis**: Trace claims down to philosophical, psychological, or computational base layers and upstream lineages. In **Expository Mode**, explicitly map how core concepts interlock (`extends`, `causes`/`caused_by`, `contrasts_with`) plus operational conditions and failure boundaries.
 3. **Zettelkasten Network Synthesis**: Select 3–6 sharpest atomic nodes and classify links explicitly with typed relationships (`isomorphic_to`, `contrasts_with`, `extends`, `causes`/`caused_by`).
-4. **Critical Audit and Candidate Atomic Nodes**: Audit arguments via formal logic, bias/incentive analysis, or ethical boundaries; propose candidate atomic nodes following `STYLE_GUIDE.md`.
+4. **Critical Audit & Organized Candidate Nodes**:
+   - **Organized Decomposition**: Classify extracted ideas cleanly into the 4-layer architecture (`core`, `mechanism`, `application`, `empirical`) and propose SRP candidate atomic nodes following `STYLE_GUIDE.md`.
+   - **Critical Audit**: Audit arguments via formal logic, bias/incentive analysis, or ethical boundaries. In **Expository Mode**, include a **3-Axis Cross-Diagnostic Audit** scoring **Overarching (O)**, **Systematic (S)**, and **Organized (Org)** (Strong / Medium / Weak with concrete evidence) to pinpoint specific failure modes:
+     - *High O + Low S*: Grand vision / manifesto with inferential leaps and missing mechanisms.
+     - *Low O + High S + High Org*: Manual / toolkit syndrome lacking unifying philosophy or transferability.
+     - *High O + High S + Low Org*: Brilliant rough draft; deep and coherent, but definitions, proofs, and anecdotes are tangled.
+     - *Low O + Low S + High Org*: Polished listicle; tidy presentation without foundational insight or causal necessity.
 
 ## Maintaining the Vault (Two-Speed Obsidian + Git SOP)
 
