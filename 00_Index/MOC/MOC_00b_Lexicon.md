@@ -3,7 +3,7 @@ id: MOC_00b_Lexicon
 title: "跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives) — MOC"
 cluster: 00b_Lexicon
 layer: upstream
-node_count: 0
+node_count: 6
 tags:
   - moc
   - lexicon
@@ -30,7 +30,7 @@ tags:
 本叢集嚴格分離「**資料層（卡片檔案與不可變 ID）**」與「**視圖層（MOC 分組目錄）**」，同時貫徹不可變父卡與盧曼式分支原則：
 
 1. **資料層（不可變主鍵，平鋪儲存）**：
-   - 所有卡片一律平鋪在單一資料夾 `01_Cards/00b_Lexicon/` 內，檔名與主鍵僅為 `LEX-01.md`、`LEX-02.md`……**檔名與 ID 裡絕不硬編碼分類區號**。
+   - 所有卡片一律平鋪在單一資料夾 `01_Cards/00b_Lexicon/` 內，檔名與主鍵僅為 `LEX-01.md`、`LEX-02.md`……**檔名、ID 與卡片 YAML `section` 裡皆絕不硬編碼 MOC 分區編號**（`section` 僅填寫永不變動的「基底父卡」或「盧曼延伸分支」角色，確保分區歸屬的單一真相來源 SSOT 僅存在於本 MOC）。
    - 全庫其他書系卡片（如 Sandel、Kahneman、Haidt）連過來時，寫的永遠是 `[[LEX-NN]]`，不依賴它目前排在 MOC 哪一區。
 2. **視圖層（MOC 分組標題只是索引清單，隨時可重排擴充）**：
    - 下方的 `0B.1`～`0B.5` 只是本頁的閱讀視圖（類似資料庫 View 或歌單），而非實體資料夾。
@@ -65,6 +65,12 @@ tags:
 ### 0B.1 人 vs. 自我（Self, Agency & Inner Boundaries）
 *探討「我」如何被定義：作為自主起點、構成性連帶、內在完整或被執念佔有的容器。*
 - *(交叉引用首號樣板，實體保留於 [[MOC_00_Concepts]])* [[CONCEPT-01]] `[核心]` 橫向人際比較的「傲慢 (arrogance)」vs. 縱向越界失明的「僭妄 (hubris)」：詞源座標、內建反噬與中文翻譯盲區
+- [[LEX-01]] `[核心]` Agency — 作為因果起點的主體行動力，而非單純「主動」或「自由」 (Agency as Causal Origin vs. Mere Initiative or Freedom)
+- [[LEX-02]] `[核心]` Integrity — 不依賴旁人眼光的結構性完整與內外一致，而非「誠信」或「人際信用」 (Integrity as Structural Wholeness vs. Interpersonal Honesty)
+- [[LEX-03]] `[核心]` Dignity — 與地位、成敗及他人面子完全脫鉤的內在固有尊嚴 (Inherent Dignity Decoupled from Social Status and Face)
+- [[LEX-04]] `[核心]` Possess — 法律排他支配與「被內在力量反過來接管」的一體兩面 (Possess: Total Ownership vs. Being Taken Over from Within)
+  - [[LEX-04a]] `[機制]` Possessive — 「佔有欲」如何把人或作品降格為私人財產，並反噬成對失控的焦慮 (Possessive: Treating People or Creations as Private Property and the Backlash of Control Anxiety)
+- [[LEX-05]] `[核心]` Constitute — 抽掉便不再是其所是的「本質構成」，而非零件拼裝或外在因果 (Constitute: Essential Identity-Making vs. Mechanical Assembly or External Causation)
 
 ### 0B.2 人 vs. 他人與社群（Others, Community & Moral Claims）
 *探討個體與社群之間的邊界、歸責、應得感、權力反噬與展演互動。*

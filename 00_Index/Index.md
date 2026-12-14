@@ -69,7 +69,13 @@ tags:
 - [[CONCEPT-06]] `[核心]` 衝突的四層認識論光譜：區分同框架邏輯矛盾、價值多元兩難、跨典範不可通約性（含框架重構）與範疇錯誤 (The Four-Tier Epistemological Spectrum of Conflict: Distinguishing Logical Contradiction, Value Pluralism, Paradigm Incommensurability & Reframing, and Category Mistakes)
 
 ### 00B. 跨文化核心詞彙空缺與語感原語庫 ([[MOC_00b_Lexicon]] (`01_Cards/00b_Lexicon/`))
-- *(首號樣板交叉引用 [[CONCEPT-01]] `hubris`；待收錄首批 `LEX-` 原子卡)*
+- *(首號樣板交叉引用 [[CONCEPT-01]] `hubris`)*
+- [[LEX-01]] `[核心]` Agency — 作為因果起點的主體行動力，而非單純「主動」或「自由」 (Agency as Causal Origin vs. Mere Initiative or Freedom)
+- [[LEX-02]] `[核心]` Integrity — 不依賴旁人眼光的結構性完整與內外一致，而非「誠信」或「人際信用」 (Integrity as Structural Wholeness vs. Interpersonal Honesty)
+- [[LEX-03]] `[核心]` Dignity — 與地位、成敗及他人面子完全脫鉤的內在固有尊嚴 (Inherent Dignity Decoupled from Social Status and Face)
+- [[LEX-04]] `[核心]` Possess — 法律排他支配與「被內在力量反過來接管」的一體兩面 (Possess: Total Ownership vs. Being Taken Over from Within)
+- [[LEX-04a]] `[機制]` Possessive — 「佔有欲」如何把人或作品降格為私人財產，並反噬成對失控的焦慮 (Possessive: Treating People or Creations as Private Property and the Backlash of Control Anxiety)
+- [[LEX-05]] `[核心]` Constitute — 抽掉便不再是其所是的「本質構成」，而非零件拼裝或外在因果 (Constitute: Essential Identity-Making vs. Mechanical Assembly or External Causation)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
