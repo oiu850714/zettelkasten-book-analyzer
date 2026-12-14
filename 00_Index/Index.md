@@ -64,6 +64,7 @@ tags:
 - [[CONCEPT-02]] `[核心]` 決策與社會科學建模的三元架構：嚴格區分規範性（理想公理）、描述性（真實行為）與處方性（有限人類工程工具）模型 (The Normative–Descriptive–Prescriptive Triad in Decision Science: Distinguishing Ideal Axioms, Actual Behavior, and Pragmatic Interventions)
 - [[CONCEPT-03]] `[核心]` 休謨定律（純實然推不出應然）的形式邏輯穩固性、三大哲學反擊的真實邊界與康德逆向原則「應然蘊含能然」 (The Logical Robustness of Hume's Law, the Limits of Counter-Arguments, and Kant's Reverse Principle 'Ought Implies Can')
 - [[CONCEPT-04]] `[核心]` 「厚概念（Thick Concepts）」瓦解邏輯實證論的「事實／價值硬二分法」：描述與評價的不可拆解糾纏與認識論價值 (Thick Concepts Collapse the Positivist Hard Fact–Value Dichotomy: Irreducible Entanglement and Epistemic Values)
+- [[CONCEPT-05]] `[核心]` 心理物理學（Psychophysics）揭露人類感官本質為「相對變化偵測器」而非絕對量尺：刺激變動與感官適應的底層規律 (Psychophysics: Human Perception Operates as a Relative Change-Detector Rather Than an Absolute Measuring Instrument)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
@@ -383,7 +384,14 @@ tags:
     - [[KAHNEMAN-60]] `[應用]` `[延伸]` 對立合作（Adversarial Collaboration）與「子技能回饋審計表」：破解學術門戶之見與加速個人新領域學習的雙重操作協議 (Adversarial Collaboration and the Sub-Skill Feedback Audit: Two Operational Protocols for Resolving Expert Deadlocks and Accelerating New-Domain Learning)
     - [[KAHNEMAN-64]] `[應用]` 參照類別預測（RCF）三步防呆協議：即使面對看似「史無前例」的創新專案，仍可透過拉高抽象層級或拆解子模組取得外部基準分佈 (The Three-Step Reference Class Forecasting Protocol: Even Seemingly Unprecedented Projects Can Anchor on an Outside Baseline by Raising Abstraction Levels or Decomposing into Known Sub-Modules)
     - [[KAHNEMAN-68]] `[應用]` 事前驗屍法（Premortem）：透過假設「一年後計畫已徹底災難化」，合法化異議並把系統 1 的聯想機器強制反轉為逆向排雷引擎 (The Premortem Protocol: Assuming Catastrophic Failure One Year Ahead Legitimizes Dissent and Reverses System 1's Associative Engine into an Inversion Hazard Detector)
-* **Part IV ~ Part V（Ch. 25–38）**：[預留區段，待後續閱讀推進後追加節點]
+* **Part IV：選擇 (Choices — Ch. 25–34，進行中：Ch. 25–26)**
+  - [[KAHNEMAN-69]] `[核心]` 伯努利「絕對財富效用論」的兩大直覺反例與「經濟人 vs. 真實人類」分水嶺：人類大腦的估值載體是相對於參照點的變化而非無記憶的最終狀態 (Two Intuitive Counterexamples to Bernoulli's Final-Wealth Utility Model and the Econs vs. Humans Divide)
+  - [[KAHNEMAN-70]] `[機制]` 「理論誘發的盲目」與專家社群護盾：一旦接納一套理論作為思考工具，明顯反例會被自動歸咎於個人疏漏而非質疑模型本身 (Theory-Induced Blindness and the Expert-Community Shield: Treating Glaring Anomalies as Personal Mistakes Rather Than Model Flaws)
+  - [[KAHNEMAN-71]] `[核心]` 展望理論 S 型價值函數的三重幾何骨架：「逃避損失」與兩側遞減敏感度聯手動態翻轉人類對已知風險的態度 (The Three Geometric Pillars of Prospect Theory's S-Shaped Value Function: How Loss Aversion and Diminishing Sensitivity Dynamically Flip Risk Attitudes)
+  - [[KAHNEMAN-72]] `[核心]` 拉賓定理（Rabin's Theorem）歸謬證成：若平滑財富效用曲線連「50% 贏 110／輸 100」都拒絕，數學上將被迫拒絕「50% 贏 20,000／輸 200」 (Rabin's Theorem by Reductio ad Absurdum: A Smooth Concave Utility Curve That Rejects a 50/50 +110/-100 Bet Must Absurdly Reject a 50/50 +20,000/-200 Bet)
+  - [[KAHNEMAN-73]] `[機制]` `[跨領域延伸]` 個體損失趨避如何湧現為總體經濟僵固與異象：房市下跌急凍、名目工資向下僵固與股權超額溢價之謎 (How Individual Loss Aversion Emerges into Macroeconomic Rigidities: Housing Market Freezes, Downward Wage Rigidity, and the Equity Premium Puzzle)
+  - [[KAHNEMAN-74]] `[機制]` 經典展望理論的兩大情緒盲區（失望 vs. 後悔與 Kőszegi–Rabin 動態期待參照點補完）及科學建模的「複雜度成本」權衡 (Prospect Theory's Emotional Blind Spots—Disappointment vs. Regret & Kőszegi–Rabin Expectations-Based Reference Points—and the Complexity-Cost Trade-Off in Scientific Modeling)
+* **Part V（Ch. 35–38）**：[預留區段，待後續閱讀推進後追加節點]
 
 ### 14. 楊德昌《一一》(Yi Yi, 2000) ([[MOC_14_EdwardYang]] (`01_Cards/14_EdwardYang/`))
 - [[YIYI-01]] `[核心]` 我們永遠只能看到眼前的一半真相，唯有借他人的眼睛與笨拙的親自驗證，才看得見自己的背面 (We Only Ever See Half the Truth: Seeing Our Blind Spots Through Others and Direct Verification)

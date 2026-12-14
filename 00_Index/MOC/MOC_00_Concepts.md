@@ -3,7 +3,7 @@ id: MOC_00_Concepts
 title: "跨書共用上游基礎原語庫 (Book-Agnostic Upstream Concepts & Primitives) — MOC"
 cluster: 00_Concepts
 layer: upstream
-node_count: 4
+node_count: 5
 tags:
   - moc
   - concepts
@@ -31,3 +31,4 @@ tags:
 
 ### 0.2 決策科學與方法論原語
 - [[CONCEPT-02]] `[核心]` 決策與社會科學建模的三元架構：嚴格區分規範性（理想公理）、描述性（真實行為）與處方性（有限人類工程工具）模型 (The Normative–Descriptive–Prescriptive Triad in Decision Science: Distinguishing Ideal Axioms, Actual Behavior, and Pragmatic Interventions)
+- [[CONCEPT-05]] `[核心]` 心理物理學（Psychophysics）揭露人類感官本質為「相對變化偵測器」而非絕對量尺：刺激變動與感官適應的底層規律 (Psychophysics: Human Perception Operates as a Relative Change-Detector Rather Than an Absolute Measuring Instrument)
