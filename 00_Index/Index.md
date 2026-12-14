@@ -65,6 +65,7 @@ tags:
 - [[CONCEPT-03]] `[核心]` 休謨定律（純實然推不出應然）的形式邏輯穩固性、三大哲學反擊的真實邊界與康德逆向原則「應然蘊含能然」 (The Logical Robustness of Hume's Law, the Limits of Counter-Arguments, and Kant's Reverse Principle 'Ought Implies Can')
 - [[CONCEPT-04]] `[核心]` 「厚概念（Thick Concepts）」瓦解邏輯實證論的「事實／價值硬二分法」：描述與評價的不可拆解糾纏與認識論價值 (Thick Concepts Collapse the Positivist Hard Fact–Value Dichotomy: Irreducible Entanglement and Epistemic Values)
 - [[CONCEPT-05]] `[核心]` 心理物理學（Psychophysics）揭露人類感官本質為「相對變化偵測器」而非絕對量尺：刺激變動與感官適應的底層規律 (Psychophysics: Human Perception Operates as a Relative Change-Detector Rather Than an Absolute Measuring Instrument)
+- [[CONCEPT-06]] `[核心]` 衝突的四層認識論光譜：區分同框架邏輯矛盾、價值多元兩難、跨典範不可通約性（含框架重構）與範疇錯誤 (The Four-Tier Epistemological Spectrum of Conflict: Distinguishing Logical Contradiction, Value Pluralism, Paradigm Incommensurability & Reframing, and Category Mistakes)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
@@ -326,7 +327,7 @@ tags:
     - [[KAHNEMAN-15]] `[核心]` 單獨評估與並列評估會啟動截然不同的大腦模式：沒有對照組時系統 1 只看平均印象，並排比較才能喚醒系統 2 計算總量 (Single Evaluation Triggers System 1 Prototype Averaging, Whereas Joint Evaluation Wakes System 2 to Compare Totals and Logic)
     - [[KAHNEMAN-16]] `[核心]` `[延伸]` 條件機率不具方向對稱性：把「猜測成立時出現線索的機率」誤當成「出現線索時猜測成立的機率」，即離散邏輯逆命題謬誤的機率版 (Conditional Probability Is Directionally Asymmetric: Confusing the Inverse Turns Probabilistic Evidence into the Converse Error)
     - [[KAHNEMAN-17]] `[核心]` 貝氏更新是合法反轉條件機率方向的引擎：想從線索反推猜測有多真，必須結合「基準率」與「猜測真假兩邊的線索留存比例」 (Bayesian Updating Legally Reverses Conditional Direction by Combining Base Rates with Diagnosticity Across True and Alternative Cases)
-    - [[KAHNEMAN-18]] `[核心]` `[延伸]` 辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡 (Frame Hijacking in Debate: Getting Pulled into a Same-Level Causal Argument Masks Statistical Sampling Fallacies Underneath)
+    - [[KAHNEMAN-18]] `[核心]` `[延伸]` 辯論當下為何極難抓出對手反駁裡的明顯謬誤：被鎖在當下爭論的議題領域裡接招，就會漏看真正的破綻其實在另一個領域（如邏輯或統計） (Why Obvious Fallacies in an Opponent's Rebuttal Are Hard to Spot Live: Answering Within the Current Topic's Domain Blinds You to Flaws That Actually Lie in Another Domain, Such as Logic or Statistics)
     - [[KAHNEMAN-19]] `[核心]` 預測偏誤三關卡與統一「收縮」校正引擎：忽略基準率與忽略均值回歸，本質都是忘了將不完美證據往預設起點拉回 (The Three-Stage Prediction Bias Pipeline & Unified Shrinkage: Both Base-Rate Neglect and Ignoring Regression Fail to Pull Imperfect Evidence Back Toward the Default Anchor)
     - [[KAHNEMAN-20]] `[核心]` `[延伸]` 「危險」是客觀物理事實，「風險」卻是鑲嵌分母選擇與權力的互為主體建構；但反對「數值獨裁」不等於反對「數值工具」 (Danger Is Objective, but Risk Is an Intersubjective Power Construct — Opposing Metric Tyranny Does Not Mean Rejecting Quantification as a Tool)
     - [[KAHNEMAN-21]] `[核心]` `[延伸]` 將帶有階級暗語與價值偏見的修辭強行投影為單一客觀分數，本身即一種「認識論不正義」 (Forcing Thick, Class-Coded Evaluative Rhetoric onto a Single Quantitative Scale Inflicts Epistemic Injustice)

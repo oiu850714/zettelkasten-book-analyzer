@@ -47,6 +47,11 @@ Encode typed links natively in Obsidian YAML frontmatter (omitting empty fields)
 - `contrasts_with`: 相違背／辯證張力（前提衝突、正交視角張力、`SYN-DIA-*`）
 - `related`: 一般相關（正文提及之其他關聯節點）
 
+### Architectural Trigger Flag (Edge Type 演進觸發條件)
+
+- **現行約束（維持 6 種一級 Edge Types）**：為避免建卡邊界判斷成本膨脹與既有卡片的遷移技術債，暫不新增一級 edge type；所有前提衝突、價值權衡與跨典範斷裂一律統一標記為 `contrasts_with`。撰寫 `SYN-DIA-*` 合成卡或高張力原子卡時，於正文引用 `[[CONCEPT-06]]` 精確標註該衝突屬於四層認識論光譜的哪一層（邏輯矛盾／價值兩難／跨典範不可通約性與框架重構／範疇錯誤）。
+- **演進觸發條件**：當圖譜中累積出現 **5～10 組**「僅標記 `contrasts_with` 會明顯失真、實為跨典範不可通約或拆解重構原命題框架」的明確實例時，於分析或全書完結翻新（Mode B）時主動提醒使用者評估是否升級 Schema，正式引入 `incommensurable_with`（跨典範不可通約）或 `reframes`（拆解並重構原提問框架）作為新的一級 edge type，並以 `[[CONCEPT-06]]` 作為其正式規格定義。
+
 ## Core Analysis Workflow
 
 ### Step 1: Two-Stage On-Demand Knowledge Graph Loading

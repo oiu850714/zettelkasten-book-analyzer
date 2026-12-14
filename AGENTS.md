@@ -50,8 +50,10 @@ extends:
 | `causes` | 成因／導致 | 本節點機制直接引發目標節點現象（$A \to B$） |
 | `caused_by` | 由…引起 | 本節點現象源於目標節點機制（$B \leftarrow A$） |
 | `isomorphic_to` | 結構同構 | 跨領域具備實質解釋增益(explanatory gain)之相同生成機制（對應 `↔ 結構同構` / `SYN-ISO-*`） |
-| `contrasts_with` | 相違背／辯證張力 | 前提衝突、價值碰撞或正交視角張力（對應 `SYN-DIA-*`） |
+| `contrasts_with` | 相違背／辯證張力 | 前提衝突、價值碰撞或正交視角張力（對應 `SYN-DIA-*`；正文宜引用 `[[CONCEPT-06]]` 標註衝突層級） |
 | `related` | 一般相關 | 正文提及但未歸類至上述五種語意的關聯節點 |
+
+> **架構演進觸發旗標（Edge Type Upgrade Trigger）**：現行維持上述 6 種一級關聯不擴增，以控管建卡判斷成本與遷移技術債；當圖譜中累積達 **5～10 組**「僅標記 `contrasts_with` 明顯失真、實為跨典範不可通約或拆解重構原命題框架」的實例時，由 Agent 主動提醒評估升級引入 `incommensurable_with` 或 `reframes`（規格詳見 `[[CONCEPT-06]]` 與 `SKILL.md`）。
 
 ## 4. 維護與提交紀律（雙速工作流）
 

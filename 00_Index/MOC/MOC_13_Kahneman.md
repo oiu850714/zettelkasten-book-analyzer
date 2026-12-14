@@ -61,7 +61,7 @@ tags:
 - [[KAHNEMAN-15]] 單獨評估與並列評估會啟動截然不同的大腦模式：沒有對照組時系統 1 只看平均印象，並排比較才能喚醒系統 2 計算總量 (Single Evaluation Triggers System 1 Prototype Averaging, Whereas Joint Evaluation Wakes System 2 to Compare Totals and Logic)
 - [[KAHNEMAN-16]] 條件機率不具方向對稱性：把「猜測成立時出現線索的機率」誤當成「出現線索時猜測成立的機率」，即離散邏輯逆命題謬誤的機率版 (Conditional Probability Is Directionally Asymmetric: Confusing the Inverse Turns Probabilistic Evidence into the Converse Error)
 - [[KAHNEMAN-17]] 貝氏更新是合法反轉條件機率方向的引擎：想從線索反推猜測有多真，必須結合「基準率」與「猜測真假兩邊的線索留存比例」 (Bayesian Updating Legally Reverses Conditional Direction by Combining Base Rates with Diagnosticity Across True and Alternative Cases)
-- [[KAHNEMAN-18]] 辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡 (Frame Hijacking in Debate: Getting Pulled into a Same-Level Causal Argument Masks Statistical Sampling Fallacies Underneath)
+- [[KAHNEMAN-18]] 辯論當下為何極難抓出對手反駁裡的明顯謬誤：被鎖在當下爭論的議題領域裡接招，就會漏看真正的破綻其實在另一個領域（如邏輯或統計） (Why Obvious Fallacies in an Opponent's Rebuttal Are Hard to Spot Live: Answering Within the Current Topic's Domain Blinds You to Flaws That Actually Lie in Another Domain, Such as Logic or Statistics)
 - [[KAHNEMAN-19]] 預測偏誤三關卡與統一「收縮」校正引擎：忽略基準率與忽略均值回歸，本質都是忘了將不完美證據往預設起點拉回 (The Three-Stage Prediction Bias Pipeline & Unified Shrinkage: Both Base-Rate Neglect and Ignoring Regression Fail to Pull Imperfect Evidence Back Toward the Default Anchor)
 - [[KAHNEMAN-20]] 「危險」是客觀物理事實，「風險」卻是鑲嵌分母選擇與權力的互為主體建構；但反對「數值獨裁」不等於反對「數值工具」 (Danger Is Objective, but Risk Is an Intersubjective Power Construct — Opposing Metric Tyranny Does Not Mean Rejecting Quantification as a Tool)
 - [[KAHNEMAN-21]] 將帶有階級暗語與價值偏見的修辭強行投影為單一客觀分數，本身即一種「認識論不正義」 (Forcing Thick, Class-Coded Evaluative Rhetoric onto a Single Quantitative Scale Inflicts Epistemic Injustice)

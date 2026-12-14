@@ -1,10 +1,10 @@
 ---
 id: KAHNEMAN-18
-title: "辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡 (Frame Hijacking in Debate: Getting Pulled into a Same-Level Causal Argument Masks Statistical Sampling Fallacies Underneath)"
+title: "辯論當下為何極難抓出對手反駁裡的明顯謬誤：被鎖在當下爭論的議題領域裡接招，就會漏看真正的破綻其實在另一個領域（如邏輯或統計） (Why Obvious Fallacies in an Opponent's Rebuttal Are Hard to Spot Live: Answering Within the Current Topic's Domain Blinds You to Flaws That Actually Lie in Another Domain, Such as Logic or Statistics)"
 aliases:
   - "[KAHNEMAN-18]"
-  - "辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡"
-  - "Frame Hijacking in Debate: Getting Pulled into a Same-Level Causal Argument Masks Statistical Sampling Fallacies Underneath"
+  - "辯論當下為何極難抓出對手反駁裡的明顯謬誤：被鎖在當下爭論的議題領域裡接招，就會漏看真正的破綻其實在另一個領域（如邏輯或統計）"
+  - "Why Obvious Fallacies in an Opponent's Rebuttal Are Hard to Spot Live: Answering Within the Current Topic's Domain Blinds You to Flaws That Actually Lie in Another Domain, Such as Logic or Statistics"
 cluster: 13_Kahneman
 moc: "[[MOC_13_Kahneman]]"
 source: "Daniel Kahneman《快思慢想》"
@@ -22,7 +22,7 @@ extends:
   - "[[KAHNEMAN-13]]"
 ---
 
-# KAHNEMAN-18 辯論中最難察覺的「同層級因果框架綁架」：對手把你拉進表層因果爭辯時，真正的謬誤常藏在底層採樣規則裡 (Frame Hijacking in Debate: Getting Pulled into a Same-Level Causal Argument Masks Statistical Sampling Fallacies Underneath)
+# KAHNEMAN-18 辯論當下為何極難抓出對手反駁裡的明顯謬誤：被鎖在當下爭論的議題領域裡接招，就會漏看真正的破綻其實在另一個領域（如邏輯或統計） (Why Obvious Fallacies in an Opponent's Rebuttal Are Hard to Spot Live: Answering Within the Current Topic's Domain Blinds You to Flaws That Actually Lie in Another Domain, Such as Logic or Statistics)
 
 * **來源定位**：Ch. 17 跨對話延伸核心
 * **類型標籤**：`[核心]` `[跨領域延伸]`
