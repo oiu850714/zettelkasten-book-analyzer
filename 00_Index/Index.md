@@ -20,6 +20,7 @@ tags:
 | 編號 | 書系 MOC 與卡片目錄 | 書籍／作品叢集名稱 | 層級定位 | 核心跨域角色 |
 | :--- | :--- | :--- | :--- | :--- |
 | **00** | [[MOC_00_Concepts]] (`01_Cards/00_Concepts/`) | **跨書共用上游基礎原語庫 (Upstream Concepts & Primitives)** | 上游基礎原語層 (`upstream`) | 無單一書系歸屬之古希臘／哲學原語、關鍵詞詞源辨析與跨學科公理（如 `arrogance` vs. `hubris`） |
+| **00B** | [[MOC_00b_Lexicon]] (`01_Cards/00b_Lexicon/`) | **跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives)** | 上游基礎原語層 (`upstream`) | 西方核心厚概念與中文文化性詞彙空缺（Cultural Lacuna）、不可變父卡＋盧曼式分支演化、中立人類處境四軸與 AI 湧現觀察區 |
 | **01** | [[MOC_01_Sandel]] (`01_Cards/01_Sandel/`) | **Michael Sandel 政治哲學系列**（《正義》、《錢買不到的東西》、《反對完美》、《成功的反思》） | 底層基石 + 衍生應用 + 上游指標 | 價值不可通約性、目的論 (*Telos*)、道德任意性與市場邊界審計 |
 | **02** | [[MOC_02_Harari]] (`01_Cards/02_Harari/`) | **Yuval Noah Harari 歷史與資訊網路系列**（《人類大歷史》、《人類大命運》、《21堂課》、《連結》） | 底層基石 + 衍生演進 | 互為主體虛構故事、官僚分類抽屜、資訊網路秩序 vs. 真相、自我修正機制 |
 | **03** | [[MOC_03_Haidt]] (`01_Cards/03_Haidt/`) | **Jonathan Haidt《失控的焦慮世代》** | 衍生應用層 | 演化心理學、反脆性、防禦模式與多代理人集體行動陷阱 |
@@ -66,6 +67,9 @@ tags:
 - [[CONCEPT-04]] `[核心]` 「厚概念（Thick Concepts）」瓦解邏輯實證論的「事實／價值硬二分法」：描述與評價的不可拆解糾纏與認識論價值 (Thick Concepts Collapse the Positivist Hard Fact–Value Dichotomy: Irreducible Entanglement and Epistemic Values)
 - [[CONCEPT-05]] `[核心]` 心理物理學（Psychophysics）揭露人類感官本質為「相對變化偵測器」而非絕對量尺：刺激變動與感官適應的底層規律 (Psychophysics: Human Perception Operates as a Relative Change-Detector Rather Than an Absolute Measuring Instrument)
 - [[CONCEPT-06]] `[核心]` 衝突的四層認識論光譜：區分同框架邏輯矛盾、價值多元兩難、跨典範不可通約性（含框架重構）與範疇錯誤 (The Four-Tier Epistemological Spectrum of Conflict: Distinguishing Logical Contradiction, Value Pluralism, Paradigm Incommensurability & Reframing, and Category Mistakes)
+
+### 00B. 跨文化核心詞彙空缺與語感原語庫 ([[MOC_00b_Lexicon]] (`01_Cards/00b_Lexicon/`))
+- *(首號樣板交叉引用 [[CONCEPT-01]] `hubris`；待收錄首批 `LEX-` 原子卡)*
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
