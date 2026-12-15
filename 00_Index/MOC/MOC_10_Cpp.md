@@ -21,7 +21,7 @@ tags:
 * **結構定位**：形式抽象、契約不變量（Invariants）、狀態隔離與分散式偏序同步的**底層系統工程基石書**。
 * **跨盒底層關聯**：[[MOC_07a_Epp]] ([[EPP-01]] 邏輯推演與 `UB` 爆炸原理、[[EPP-09]] 偏序集 Poset)、[[MOC_09_Manson]] ([[MANSON-05]] 拒絕外部 `Reference Aliasing` 污染，詳見 `references/network_synthesis.md` [[SYN-ISO-01]])、[[MOC_05_Munger]] & [[MOC_03_Haidt]] (介面防呆與制度約束同構，詳見 `references/network_synthesis.md` [[SYN-ISO-02]])、[[MOC_02_Harari]] (分散式網路共識成本，詳見 `references/network_synthesis.md` [[SYN-ISO-03]])。
 #### 一、 結構骨架與「極度抽象思維訓練」的認知機制
-你提到一個極其精準的後設認知觀察：**「雖然這跟我接下來要看的書（哲學、社會科學、歷史）沒啥太大關聯，但它是一個訓練我從書中理解極度抽象概念的來源之一。」**
+你提到一個極其精準的後設認知觀察：「**雖然這跟我接下來要看的書（哲學、社會科學、歷史）沒啥太大關聯，但它是一個訓練我從書中理解極度抽象概念的來源之一。**」
 為什麼深入啃讀 Scott Meyers（《Effective C++》、《Effective Modern C++》）、Nicolai Josuttis 與 David Vandevoorde（《The C++ Standard Library》、《C++ Templates: The Complete Guide》、《C++20: The Complete Guide》）這類硬核技術經典，會對後續閱讀康德、羅爾斯、桑德爾或數理邏輯產生強大的**認知遷移效應（Cognitive Transfer）**？
 因為 C++ 在所有程式語言中占據了一個獨特的認知位置——它強迫讀者在閱讀每一段規格與條款時，必須在大腦工作記憶體中同時維護並對齊**三個截然不同的抽象層級 (Three Concurrent Levels of Abstraction)**：
 1. **編譯期形式代數層 (Compile-Time Formal Algebra Layer)**：`Type System`、`Template Instantiation`、`Type Deduction`、`Overload Resolution`、`SFINAE` 與 C++20 `concepts`。這完全是一套不消耗執行期時間、純粹在符號與集合論上運作的**靜態形式證明系統（Static Formal Proof System）**。

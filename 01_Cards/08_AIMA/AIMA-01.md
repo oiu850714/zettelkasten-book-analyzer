@@ -24,7 +24,7 @@ related:
 
 # AIMA-01 AI 的四象限分野與「理性代理人 (Rational Agent)」典範確立 (Chapter 1: The Four Approaches to AI & The Rational Agent Paradigm)
 
-- Russell & Norvig 在開篇將歷史上對 AI 的定義沿著兩個正交維度——**「思考 (Thinking / 內部推理過程) vs. 行動 (Acting / 外部行為表現)」**與**「像人類 (Humanly / 經驗心理學標準) vs. 理想理性 (Rationally / 數學最佳化標準)」**——切分為四大流派：
+- Russell & Norvig 在開篇將歷史上對 AI 的定義沿著兩個正交維度——「**思考 (Thinking / 內部推理過程) vs. 行動 (Acting / 外部行為表現)**」與「**像人類 (Humanly / 經驗心理學標準) vs. 理想理性 (Rationally / 數學最佳化標準)**」——切分為四大流派：
   1. **像人一樣行動 (Acting Humanly — 圖靈測試 Turing Test)**：要求具備自然語言處理、知識表徵、自動推理與機器學習。
   2. **像人一樣思考 (Thinking Humanly — 認知建模 Cognitive Modeling)**：透過內省、心理實驗與腦造影模仿人類實際的思維步驟（包含人類的偏誤）。
   3. **理性地思考 (Thinking Rationally — 思維法則 "Laws of Thought")**：源於亞里斯多德三段論與一階邏輯（連結 [[EPP-01]] / [[EPP-02]]），但面臨兩大瓶頸：難以將非確定性的現實知識形式化，且在面對指數級邏輯推導時會發生組合爆炸（Combinatorial Explosion）。

@@ -23,4 +23,4 @@ contrasts_with:
 
 # SANDEL-P06 雙親之愛的失衡：接受的愛 vs. 改造的愛 (Accepting Love vs. Transforming Love & Hyper-Parenting)
 
-父母對孩子的愛需要兩種力量的微妙平衡——**「接受的愛 (Accepting Love)」**無條件肯認孩子的存在本身；**「改造的愛 (Transforming Love)」**則督促孩子鍛鍊與成長。基因訂製與當代「直升機父母／高壓虎媽教養 (Hyper-Parenting)」在精神上完全同構，都是讓「改造與設計的控制欲」吞噬了「無條件接納的愛」。
+父母對孩子的愛需要兩種力量的微妙平衡——「**接受的愛 (Accepting Love)**」無條件肯認孩子的存在本身；「**改造的愛 (Transforming Love)**」則督促孩子鍛鍊與成長。基因訂製與當代「直升機父母／高壓虎媽教養 (Hyper-Parenting)」在精神上完全同構，都是讓「改造與設計的控制欲」吞噬了「無條件接納的愛」。
