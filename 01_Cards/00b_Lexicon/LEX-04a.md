@@ -9,7 +9,6 @@ aliases:
 cluster: 00b_Lexicon
 moc: "[[MOC_00b_Lexicon]]"
 source: "跨文化詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps)"
-section: "盧曼延伸分支 (Luhmann Branch)"
 layer: upstream
 usage_policy: active
 tags:

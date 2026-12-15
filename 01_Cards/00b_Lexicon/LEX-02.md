@@ -9,7 +9,6 @@ aliases:
 cluster: 00b_Lexicon
 moc: "[[MOC_00b_Lexicon]]"
 source: "跨文化詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps)"
-section: "基底父卡 (Immutable Parent)"
 layer: upstream
 usage_policy: active
 tags:
@@ -35,4 +34,3 @@ related:
   3. **Meta 文化背面雷達**：對應「罪感／內在良知文化」vs.「恥感／面子文化」的掃描軸。在關係本位視角下，若某個西方角色為了守住無人知曉的原則而寧可把場面搞僵，常會顯得「不懂變通、太固執」；切換回 `integrity` 座標後，就會看懂他是在防止自我結構崩解。
 * **具象化與實例 / 實戰意涵 (Instantiation & Implications)**：
   - **跨領域一以貫之**：工程師講 `data integrity`（資料未被篡改、保持一致），跟倫理學講 `personal integrity`（私下與公開言行一致、不為利益割裂原則），底層完全是同一個字義。
-  - **不可變父卡註記**：本卡為不可變基底父卡，未來若隨閱讀或生活經驗長出新維度體會，另開盧曼分支卡（如 `LEX-02a`）以 `extends` 串接。

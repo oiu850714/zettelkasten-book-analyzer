@@ -76,6 +76,10 @@ tags:
 - [[LEX-04]] `[核心]` Possess — 法律排他支配與「被內在力量反過來接管」的一體兩面 (Possess: Total Ownership vs. Being Taken Over from Within)
 - [[LEX-04a]] `[機制]` Possessive — 「佔有欲」如何把人或作品降格為私人財產，並反噬成對失控的焦慮 (Possessive: Treating People or Creations as Private Property and the Backlash of Control Anxiety)
 - [[LEX-05]] `[核心]` Constitute — 抽掉便不再是其所是的「本質構成」，而非零件拼裝或外在因果 (Constitute: Essential Identity-Making vs. Mechanical Assembly or External Causation)
+- [[LEX-06]] `[核心]` Attachment — 健康的深層依附與病態的抓著不放，共用同一套心理黏著機制 (Attachment: How Healthy Bonding and Painful Clinging Share the Same Glue)
+- [[LEX-07]] `[核心]` Acedia — 對存在意義與生命張力的深度精神麻木，而非單純偷懶 (Acedia: Spiritual Numbness Toward Meaning vs. Mere Physical Laziness)
+- [[LEX-08]] `[核心]` Accountability — 清楚邊界、公開對帳與承擔結果的可歸責性，而非模糊的人情「負責」 (Accountability: Clear Boundaries and Answering for Results vs. Vague Duty)
+- [[LEX-09]] `[核心]` Entitlement — 從制度上的「法定領取資格」，延伸到「理所當然覺得世界欠我」的心態 (Entitlement: Legal Right vs. Believing the World Owes You Special Treatment)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**

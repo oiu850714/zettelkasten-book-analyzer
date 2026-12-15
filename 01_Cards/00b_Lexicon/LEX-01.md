@@ -9,7 +9,6 @@ aliases:
 cluster: 00b_Lexicon
 moc: "[[MOC_00b_Lexicon]]"
 source: "跨文化詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps)"
-section: "基底父卡 (Immutable Parent)"
 layer: upstream
 usage_policy: active
 tags:
@@ -37,4 +36,3 @@ related:
   3. **Meta 文化背面雷達**：現代歐美文化極度崇尚 `agency`，連帶出現反向詞彙空缺——日常世俗英語對「健康地放手、承認非我所能控」缺乏正面高頻詞（多滑向負面的 *fatalism*、*resignation*、*passivity*），而中華文化則保留了「隨緣」「盡人事聽天命」等成熟安頓語彙。
 * **具象化與實例 / 實戰意涵 (Instantiation & Implications)**：
   - **翻譯反推**：當譯本出現生硬的「能動性」或感覺怪異的「代理權／主動性」時，反推原文 `agency`，立刻檢查作者是否在談「這個人（或角色、選民、使用者）還握不握有決策與行動的因果主導權」。
-  - **不可變父卡註記**：本卡為不可變基底父卡，未來若隨閱讀、AI 演進或生活經驗長出新維度體會，另開盧曼分支卡（如 `LEX-01a`）以 `extends` 串接。

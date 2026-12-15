@@ -9,7 +9,6 @@ aliases:
 cluster: 00b_Lexicon
 moc: "[[MOC_00b_Lexicon]]"
 source: "跨文化詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps)"
-section: "基底父卡 (Immutable Parent)"
 layer: upstream
 usage_policy: active
 tags:
@@ -36,4 +35,3 @@ related:
   3. **區分 `dignity` 與 `respect / honor`**：榮譽（*honor*）與面子需要靠階級、功績或他人認可贏得；`dignity` 則是所有人的無條件底線。
 * **具象化與實例 / 實戰意涵 (Instantiation & Implications)**：
   - **讀懂桑德爾的關鍵**：在 [[SANDEL-T07]] 談「工作尊嚴（Dignity of Work）」時，桑德爾不是在說「幫勞工做面子」，而是在指出當社會只用市場薪資衡量人的貢獻時，實質上剝奪了公民作為共同體平等貢獻者的固有價值感。
-  - **不可變父卡註記**：本卡為不可變基底父卡，未來若隨閱讀或生活經驗長出新維度體會，另開盧曼分支卡（如 `LEX-03a`）以 `extends` 串接。
