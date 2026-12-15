@@ -87,6 +87,9 @@ tags:
 - [[LEX-14]] `[核心]` Pathos — 面對不可抗拒命運時的「受苦質地與悲愴重量」，而非廉價賣慘 (Pathos: The Deep Weight of Human Suffering and Vulnerability Before Fate)
 - [[LEX-15]] `[核心]` Irony — 命運、預期與現實之間的「結構性錯位悖論」，而非單純「嘲諷挖苦」 (Irony: A Sharp Twist Between Expectation, Effort, and Reality vs. Mere Sarcasm)
 - [[LEX-16]] `[核心]` Resignation — 看清現實無力改變、放棄掙扎後的「灰暗平靜認命」，而非「辭職」或豁達「看開」 (Resignation: Quiet, Joyless Acceptance After Giving Up the Fight vs. Peaceful Letting Go)
+- [[LEX-17]] `[核心]` Humility — 清醒看見自身有限性與運氣成分的「謙卑」，而非社交客氣或自我貶低 (Humility: Knowing Your True Limits and the Role of Luck vs. Acting Small or Polite)
+- [[LEX-18]] `[核心]` Ethos — 一個群體、組織或時代骨子裡真正信奉並主導日常選擇的「底層精神氣質」 (Ethos: The Deep Shared Spirit and Unwritten Values Guiding a Group or Era)
+- [[LEX-19]] `[核心]` Ideology — 規範資源與權力分配、落地為制度並替「理想與現實裂縫」進行正當化掩護的系統化觀念劇本 (Ideology: A System of Beliefs That Shapes Power, Runs Institutions, and Justifies the Gap Between Ideal and Reality)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**

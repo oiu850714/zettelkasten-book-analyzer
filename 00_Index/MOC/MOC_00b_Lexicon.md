@@ -3,7 +3,7 @@ id: MOC_00b_Lexicon
 title: "跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives) — MOC"
 cluster: 00b_Lexicon
 layer: upstream
-node_count: 17
+node_count: 20
 tags:
   - moc
   - lexicon
@@ -74,16 +74,19 @@ tags:
 - [[LEX-05]] `[核心]` Constitute — 抽掉便不再是其所是的「本質構成」，而非零件拼裝或外在因果 (Constitute: Essential Identity-Making vs. Mechanical Assembly or External Causation)
 - [[LEX-06]] `[核心]` Attachment — 健康的深層依附與病態的抓著不放，共用同一套心理黏著機制 (Attachment: How Healthy Bonding and Painful Clinging Share the Same Glue)
 - [[LEX-07]] `[核心]` Acedia — 對存在意義與生命張力的深度精神麻木，而非單純偷懶 (Acedia: Spiritual Numbness Toward Meaning vs. Mere Physical Laziness)
+- [[LEX-17]] `[核心]` Humility — 清醒看見自身有限性與運氣成分的「謙卑」，而非社交客氣或自我貶低 (Humility: Knowing Your True Limits and the Role of Luck vs. Acting Small or Polite)
 
 ### 0B.2 人 vs. 他人與社群（Others, Community & Moral Claims）
 *探討個體與社群之間的邊界、歸責、應得感、權力反噬與展演互動。*
 - [[LEX-08]] `[核心]` Accountability — 清楚邊界、公開對帳與承擔結果的可歸責性，而非模糊的人情「負責」 (Accountability: Clear Boundaries and Answering for Results vs. Vague Duty)
 - [[LEX-09]] `[核心]` Entitlement — 從制度上的「法定領取資格」，延伸到「理所當然覺得世界欠我」的心態 (Entitlement: Legal Right vs. Believing the World Owes You Special Treatment)
 - [[LEX-10]] `[核心]` Resentment vs. Ressentiment — 日常「積怨不甘」與哲學「弱者靠反轉善惡標準報復強者」的雙層對照 (Resentment vs. Ressentiment: Everyday Bitterness vs. Moral Revenge That Flips Good and Evil)
+- [[LEX-18]] `[核心]` Ethos — 一個群體、組織或時代骨子裡真正信奉並主導日常選擇的「底層精神氣質」 (Ethos: The Deep Shared Spirit and Unwritten Values Guiding a Group or Era)
 
 ### 0B.3 人 vs. 系統、工具與市場（Systems, Institutions & Markets）
 *探討人造制度、規則、量化指標、金錢與演算法如何反過來塑造或異化人類。*
 - [[LEX-11]] `[核心]` Alienation — 人造系統反過來支配創造者的結構斷裂，以及「適度封裝」與「徹底失感」的邊界 (Alienation: When Human-Made Systems Turn Against Their Creators and Disconnect Us from Reality)
+- [[LEX-19]] `[核心]` Ideology — 規範資源與權力分配、落地為制度並替「理想與現實裂縫」進行正當化掩護的系統化觀念劇本 (Ideology: A System of Beliefs That Shapes Power, Runs Institutions, and Justifies the Gap Between Ideal and Reality)
 
 ### 0B.4 人 vs. 自然、時間與命運（Nature, Time, Tragedy & Fate）
 *探討面對不可控、有限性、受苦、死亡與超出人類尺度的力量時，不同文化的安頓與美學張力。*
