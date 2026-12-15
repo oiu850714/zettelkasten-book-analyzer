@@ -3,7 +3,7 @@ id: MOC_00b_Lexicon
 title: "跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives) — MOC"
 cluster: 00b_Lexicon
 layer: upstream
-node_count: 10
+node_count: 17
 tags:
   - moc
   - lexicon
@@ -17,13 +17,14 @@ tags:
 
 ## 一、結構定位與核心術語白話定義
 
-* **本叢集收錄對象**：專收西方（以歐美英文語境為主，未來可彈性擴充至其他語言）具備高度思想、制度或生活份量、但在中文裡找不到單一對應詞彙的核心原詞，作為閱讀原文書、解析論證型 Podcast 與拆解跨文化敘事的底層語感索引。
+* **本叢集收錄對象**：涵蓋兩類具備高度思想、制度或生活份量的核心原詞（以歐美英文語境為主，未來可彈性擴充至其他語言）：(1) 中文找不到單一對應詞的**文化性詞彙空缺**（如 `hubris`、`agency`、`acedia`、`ressentiment`）；(2) 中文雖有對應詞，但因高度抽象且長期在母語日常使用中被系統 1 慣性聯想綁死而產生**語義磨損（Semantic Bleaching）**的深層概念（如 `dignity`、`constitute`、`irony`、`sublime`）。
 * **與 [[MOC_00_Concepts]] 的分工**：兩者同屬知識圖譜最上游（`layer: upstream`），均供各書系原子卡透過 `extends` 直接依賴。`00_Concepts` 專收跨學科哲學公理、認識論光譜與建模方法論；`00b_Lexicon` 專收「單一跨文化關鍵原詞」的語義座標與翻譯盲區。
-* **四個必備語言學白話定義（防遺忘自足說明）**：
+* **五個必備語言學白話定義（防遺忘自足說明）**：
   1. **詞彙化（Lexicalization）**：某個文化因為反覆需要拿同一個複雜現象來思考、辯論或寫作，於是把它「壓縮成一個單一高頻詞」。沒被詞彙化不代表另一個文化「不懂」，只是它沒被當成獨立的思維元件來反覆組裝。
   2. **文化性詞彙空缺（Cultural Lacuna / Lexical Gap）**：某個概念在人類的認知與語句層級上完全能用「一整句話」描述清楚，但因為宗教、哲學或社會座標不同（例如中文偏關係與人倫本位，西方偏個體與抽象法則本位），在目標語言裡沒有單一詞彙能直接對應；硬翻成鄰近詞時，原意往往會被扭曲或稀釋。
   3. **可編碼性（Codability）**：衡量一個概念能被多簡短、多高共識地「叫出來」的程度。可編碼性高（單一精準詞彙）的概念在工作記憶裡佔的頻寬極低，能直接當作高層論證的積木（例如西方哲學與文學能直接拿 `hubris` 當因果起點，不必每次從頭解釋半頁）；收進本庫的目的，就是替大腦直接安裝這些外來索引標籤。
   4. **文化厚概念（Thick Concepts，參見 [[CONCEPT-04]]）**：本身同時把「客觀現象描述」與「文化價值評價」不可拆解地綁在一起的詞彙（例如 `hubris`、`integrity`、`entitlement`），也是跨語言翻譯最容易失真與滑向說教的重災區。
+  5. **語義磨損／慣性麻痺（Semantic Bleaching / Habituation）**：母語裡高度抽象的詞（如尊嚴、構成、責任）因為從小反覆在日常瑣事中使用，其深層重量逐漸被磨平，且因認知輕鬆度過高（參見 [[KAHNEMAN-04]]）直接觸發系統 1 滑過；刻意借道微陌生的外語原詞，等於人為製造適度的「認知阻力（Cognitive Friction）」，強迫大腦切回系統 2 重新看清概念的抽象骨架。
 
 ## 二、圖譜架構紀律：資料層與視圖層解耦（為何重組 MOC 絕不斷鏈）
 
@@ -78,14 +79,19 @@ tags:
 *探討個體與社群之間的邊界、歸責、應得感、權力反噬與展演互動。*
 - [[LEX-08]] `[核心]` Accountability — 清楚邊界、公開對帳與承擔結果的可歸責性，而非模糊的人情「負責」 (Accountability: Clear Boundaries and Answering for Results vs. Vague Duty)
 - [[LEX-09]] `[核心]` Entitlement — 從制度上的「法定領取資格」，延伸到「理所當然覺得世界欠我」的心態 (Entitlement: Legal Right vs. Believing the World Owes You Special Treatment)
+- [[LEX-10]] `[核心]` Resentment vs. Ressentiment — 日常「積怨不甘」與哲學「弱者靠反轉善惡標準報復強者」的雙層對照 (Resentment vs. Ressentiment: Everyday Bitterness vs. Moral Revenge That Flips Good and Evil)
 
 ### 0B.3 人 vs. 系統、工具與市場（Systems, Institutions & Markets）
 *探討人造制度、規則、量化指標、金錢與演算法如何反過來塑造或異化人類。*
-- *(待收錄)*
+- [[LEX-11]] `[核心]` Alienation — 人造系統反過來支配創造者的結構斷裂，以及「適度封裝」與「徹底失感」的邊界 (Alienation: When Human-Made Systems Turn Against Their Creators and Disconnect Us from Reality)
 
 ### 0B.4 人 vs. 自然、時間與命運（Nature, Time, Tragedy & Fate）
 *探討面對不可控、有限性、受苦、死亡與超出人類尺度的力量時，不同文化的安頓與美學張力。*
-- *(待收錄)*
+- [[LEX-12]] `[核心]` Sublime — 面對遠超人類尺度的宏大與危險時，同時感到「戰慄恐懼」與「靈魂震撼」的崇高感 (Sublime: Awe Mixed with Fear Before Something Far Larger Than Human Scale)
+- [[LEX-13]] `[核心]` Catharsis — 在藝術的安全距離內直面最痛的張力後，心裡堵住的情緒自然被沖通的悲劇洗滌感 (Catharsis: The Quiet Emotional Release That Comes as a Byproduct of Facing Deep Pain Safely Through Art)
+- [[LEX-14]] `[核心]` Pathos — 面對不可抗拒命運時的「受苦質地與悲愴重量」，而非廉價賣慘 (Pathos: The Deep Weight of Human Suffering and Vulnerability Before Fate)
+- [[LEX-15]] `[核心]` Irony — 命運、預期與現實之間的「結構性錯位悖論」，而非單純「嘲諷挖苦」 (Irony: A Sharp Twist Between Expectation, Effort, and Reality vs. Mere Sarcasm)
+- [[LEX-16]] `[核心]` Resignation — 看清現實無力改變、放棄掙扎後的「灰暗平靜認命」，而非「辭職」或豁達「看開」 (Resignation: Quiet, Joyless Acceptance After Giving Up the Fight vs. Peaceful Letting Go)
 
 ### 0B.5 湧現與待歸類觀察區（Emergent, Cross-Axis & Post-Human / AI Frontier）
 *保留給目前無法乾淨歸入上述四軸、跨軸融合、當代生活新詞，以及 AI／異質智能時代正在衝擊既有分類邊界的概念；待累積足夠節點後於盤點重構時昇華為獨立分區。*

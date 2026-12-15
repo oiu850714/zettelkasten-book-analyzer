@@ -80,6 +80,13 @@ tags:
 - [[LEX-07]] `[核心]` Acedia — 對存在意義與生命張力的深度精神麻木，而非單純偷懶 (Acedia: Spiritual Numbness Toward Meaning vs. Mere Physical Laziness)
 - [[LEX-08]] `[核心]` Accountability — 清楚邊界、公開對帳與承擔結果的可歸責性，而非模糊的人情「負責」 (Accountability: Clear Boundaries and Answering for Results vs. Vague Duty)
 - [[LEX-09]] `[核心]` Entitlement — 從制度上的「法定領取資格」，延伸到「理所當然覺得世界欠我」的心態 (Entitlement: Legal Right vs. Believing the World Owes You Special Treatment)
+- [[LEX-10]] `[核心]` Resentment vs. Ressentiment — 日常「積怨不甘」與哲學「弱者靠反轉善惡標準報復強者」的雙層對照 (Resentment vs. Ressentiment: Everyday Bitterness vs. Moral Revenge That Flips Good and Evil)
+- [[LEX-11]] `[核心]` Alienation — 人造系統反過來支配創造者的結構斷裂，以及「適度封裝」與「徹底失感」的邊界 (Alienation: When Human-Made Systems Turn Against Their Creators and Disconnect Us from Reality)
+- [[LEX-12]] `[核心]` Sublime — 面對遠超人類尺度的宏大與危險時，同時感到「戰慄恐懼」與「靈魂震撼」的崇高感 (Sublime: Awe Mixed with Fear Before Something Far Larger Than Human Scale)
+- [[LEX-13]] `[核心]` Catharsis — 在藝術的安全距離內直面最痛的張力後，心裡堵住的情緒自然被沖通的悲劇洗滌感 (Catharsis: The Quiet Emotional Release That Comes as a Byproduct of Facing Deep Pain Safely Through Art)
+- [[LEX-14]] `[核心]` Pathos — 面對不可抗拒命運時的「受苦質地與悲愴重量」，而非廉價賣慘 (Pathos: The Deep Weight of Human Suffering and Vulnerability Before Fate)
+- [[LEX-15]] `[核心]` Irony — 命運、預期與現實之間的「結構性錯位悖論」，而非單純「嘲諷挖苦」 (Irony: A Sharp Twist Between Expectation, Effort, and Reality vs. Mere Sarcasm)
+- [[LEX-16]] `[核心]` Resignation — 看清現實無力改變、放棄掙扎後的「灰暗平靜認命」，而非「辭職」或豁達「看開」 (Resignation: Quiet, Joyless Acceptance After Giving Up the Fight vs. Peaceful Letting Go)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
