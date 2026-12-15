@@ -3,7 +3,7 @@ id: MOC_00b_Lexicon
 title: "跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives) — MOC"
 cluster: 00b_Lexicon
 layer: upstream
-node_count: 20
+node_count: 29
 tags:
   - moc
   - lexicon
@@ -75,6 +75,8 @@ tags:
 - [[LEX-06]] `[核心]` Attachment — 健康的深層依附與病態的抓著不放，共用同一套心理黏著機制 (Attachment: How Healthy Bonding and Painful Clinging Share the Same Glue)
 - [[LEX-07]] `[核心]` Acedia — 對存在意義與生命張力的深度精神麻木，而非單純偷懶 (Acedia: Spiritual Numbness Toward Meaning vs. Mere Physical Laziness)
 - [[LEX-17]] `[核心]` Humility — 清醒看見自身有限性與運氣成分的「謙卑」，而非社交客氣或自我貶低 (Humility: Knowing Your True Limits and the Role of Luck vs. Acting Small or Polite)
+- [[LEX-27]] `[核心]` Indebted / Indebtedness — 看見自己承接自他人與機運的「受恩與虧欠意識」 (Indebtedness: Knowing What You Have Is Partly Owed to Others and Good Fortune)
+- [[LEX-28]] `[核心]` Self-made / Self-made Myth — 誇大個人獨立造就、抹除運氣與公共支撐的「白手起家神話」 (Self-made Myth: Believing You Built Your Success Entirely Alone, Owing Nothing to Others)
 
 ### 0B.2 人 vs. 他人與社群（Others, Community & Moral Claims）
 *探討個體與社群之間的邊界、歸責、應得感、權力反噬與展演互動。*
@@ -82,11 +84,17 @@ tags:
 - [[LEX-09]] `[核心]` Entitlement — 從制度上的「法定領取資格」，延伸到「理所當然覺得世界欠我」的心態 (Entitlement: Legal Right vs. Believing the World Owes You Special Treatment)
 - [[LEX-10]] `[核心]` Resentment vs. Ressentiment — 日常「積怨不甘」與哲學「弱者靠反轉善惡標準報復強者」的雙層對照 (Resentment vs. Ressentiment: Everyday Bitterness vs. Moral Revenge That Flips Good and Evil)
 - [[LEX-18]] `[核心]` Ethos — 一個群體、組織或時代骨子裡真正信奉並主導日常選擇的「底層精神氣質」 (Ethos: The Deep Shared Spirit and Unwritten Values Guiding a Group or Era)
+- [[LEX-20]] `[核心]` Solidarity — 基於命運共同體與互負責任的「團結與休戚與共」 (Solidarity: Standing Together Because We Share a Common Fate, Not Out of Pity)
+- [[LEX-21]] `[核心]` Common Good — 養護人與人之間關係品質的「共同善」 (Common Good: Caring for the Shared Bonds and Civic Life That No One Can Own Alone)
+- [[LEX-22]] `[核心]` Civic / Civic Virtue — 作為共同體成員參與並維護公共生活的「公民身份與公民德行」 (Civic & Civic Virtue: Stepping Out of the Consumer Role to Care for Shared Public Life)
+- [[LEX-24]] `[核心]` Desert / Moral Desert — 在道德上真正配得獎懲的「道德應得」 (Moral Desert: What a Person Truly Deserves Morally Beyond Legal Rules)
+- [[LEX-26]] `[核心]` Deliberation / Deliberate — 公民之間透過理性對話與傾聽來共同權衡的「深思熟慮與公共審議」 (Deliberation: Weighing Reasons Together Openly, Willing to Change Minds)
 
 ### 0B.3 人 vs. 系統、工具與市場（Systems, Institutions & Markets）
 *探討人造制度、規則、量化指標、金錢與演算法如何反過來塑造或異化人類。*
 - [[LEX-11]] `[核心]` Alienation — 人造系統反過來支配創造者的結構斷裂，以及「適度封裝」與「徹底失感」的邊界 (Alienation: When Human-Made Systems Turn Against Their Creators and Disconnect Us from Reality)
 - [[LEX-19]] `[核心]` Ideology — 規範資源與權力分配、落地為制度並替「理想與現實裂縫」進行正當化掩護的系統化觀念劇本 (Ideology: A System of Beliefs That Shapes Power, Runs Institutions, and Justifies the Gap Between Ideal and Reality)
+- [[LEX-25]] `[核心]` Arbitrary / Moral Arbitrariness — 在道德上毫無正當理由的「武斷與道德任意性」 (Moral Arbitrariness: Factors Based on Chance or Whim with No Fair Moral Reason)
 
 ### 0B.4 人 vs. 自然、時間與命運（Nature, Time, Tragedy & Fate）
 *探討面對不可控、有限性、受苦、死亡與超出人類尺度的力量時，不同文化的安頓與美學張力。*
@@ -95,7 +103,16 @@ tags:
 - [[LEX-14]] `[核心]` Pathos — 面對不可抗拒命運時的「受苦質地與悲愴重量」，而非廉價賣慘 (Pathos: The Deep Weight of Human Suffering and Vulnerability Before Fate)
 - [[LEX-15]] `[核心]` Irony — 命運、預期與現實之間的「結構性錯位悖論」，而非單純「嘲諷挖苦」 (Irony: A Sharp Twist Between Expectation, Effort, and Reality vs. Mere Sarcasm)
 - [[LEX-16]] `[核心]` Resignation — 看清現實無力改變、放棄掙扎後的「灰暗平靜認命」，而非「辭職」或豁達「看開」 (Resignation: Quiet, Joyless Acceptance After Giving Up the Fight vs. Peaceful Letting Go)
+- [[LEX-23]] `[核心]` Contingency / Contingent — 非必然、取決於機運與條件的「偶然性與非必然性」 (Contingency: The Fact That Things Could Have Turned Out Very Differently by Chance)
 
 ### 0B.5 湧現與待歸類觀察區（Emergent, Cross-Axis & Post-Human / AI Frontier）
 *保留給目前無法乾淨歸入上述四軸、跨軸融合、當代生活新詞，以及 AI／異質智能時代正在衝擊既有分類邊界的概念；待累積足夠節點後於盤點重構時昇華為獨立分區。*
 - *(待收錄)*
+
+## 六、日常使用與動態擴充方案（Podcast／文章逐字稿掃描）
+
+本詞庫不只在讀完一整本書時更新，更適合作為日常聽英文 Podcast、讀深度長文或看訪談時的「**實戰語感雷達**」。將逐字稿或原文貼給 AI 時，依以下三步驟運作：
+
+1. **舊詞實戰標記（語境複習）**：掃描逐字稿裡出現的既有 `LEX-` 詞彙，指出講者在真實口語或論辯裡怎麼使用這些字（扮演什麼語氣齒輪、針對哪種對象），透過真實輸入自然強化語感，無須死背單字表。
+2. **盧曼分支延伸（舊詞長出新維度）**：若講者把既有詞彙推向新領域或切出新視角（例如把政治哲學詞彙延伸到 AI、軟體工程或當代職場心理），不動父卡，另開 `LEX-XXa` 分支卡以 `extends` 串接。
+3. **新詞候選捕獲（增量擴充）**：篩出逐字稿裡反覆撐起論點的全新深刻概念，先以「一句話摘要＋出現情境」列成簡短候選清單，由使用者篩選後再決定升級成正式卡片。

@@ -90,6 +90,15 @@ tags:
 - [[LEX-17]] `[核心]` Humility — 清醒看見自身有限性與運氣成分的「謙卑」，而非社交客氣或自我貶低 (Humility: Knowing Your True Limits and the Role of Luck vs. Acting Small or Polite)
 - [[LEX-18]] `[核心]` Ethos — 一個群體、組織或時代骨子裡真正信奉並主導日常選擇的「底層精神氣質」 (Ethos: The Deep Shared Spirit and Unwritten Values Guiding a Group or Era)
 - [[LEX-19]] `[核心]` Ideology — 規範資源與權力分配、落地為制度並替「理想與現實裂縫」進行正當化掩護的系統化觀念劇本 (Ideology: A System of Beliefs That Shapes Power, Runs Institutions, and Justifies the Gap Between Ideal and Reality)
+- [[LEX-20]] `[核心]` Solidarity — 基於命運共同體與互負責任的「團結與休戚與共」 (Solidarity: Standing Together Because We Share a Common Fate, Not Out of Pity)
+- [[LEX-21]] `[核心]` Common Good — 養護人與人之間關係品質的「共同善」 (Common Good: Caring for the Shared Bonds and Civic Life That No One Can Own Alone)
+- [[LEX-22]] `[核心]` Civic / Civic Virtue — 作為共同體成員參與並維護公共生活的「公民身份與公民德行」 (Civic & Civic Virtue: Stepping Out of the Consumer Role to Care for Shared Public Life)
+- [[LEX-23]] `[核心]` Contingency / Contingent — 非必然、取決於機運與條件的「偶然性與非必然性」 (Contingency: The Fact That Things Could Have Turned Out Very Differently by Chance)
+- [[LEX-24]] `[核心]` Desert / Moral Desert — 在道德上真正配得獎懲的「道德應得」 (Moral Desert: What a Person Truly Deserves Morally Beyond Legal Rules)
+- [[LEX-25]] `[核心]` Arbitrary / Moral Arbitrariness — 在道德上毫無正當理由的「武斷與道德任意性」 (Moral Arbitrariness: Factors Based on Chance or Whim with No Fair Moral Reason)
+- [[LEX-26]] `[核心]` Deliberation / Deliberate — 公民之間透過理性對話與傾聽來共同權衡的「深思熟慮與公共審議」 (Deliberation: Weighing Reasons Together Openly, Willing to Change Minds)
+- [[LEX-27]] `[核心]` Indebted / Indebtedness — 看見自己承接自他人與機運的「受恩與虧欠意識」 (Indebtedness: Knowing What You Have Is Partly Owed to Others and Good Fortune)
+- [[LEX-28]] `[核心]` Self-made / Self-made Myth — 誇大個人獨立造就、抹除運氣與公共支撐的「白手起家神話」 (Self-made Myth: Believing You Built Your Success Entirely Alone, Owing Nothing to Others)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
