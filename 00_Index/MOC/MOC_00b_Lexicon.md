@@ -3,7 +3,7 @@ id: MOC_00b_Lexicon
 title: "跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives) — MOC"
 cluster: 00b_Lexicon
 layer: upstream
-node_count: 38
+node_count: 55
 tags:
   - moc
   - lexicon
@@ -80,6 +80,7 @@ tags:
 - [[LEX-29]] `[核心]` Autonomy vs. Heteronomy — 靠理性自我立法的「自律」vs. 受外力與慾望擺布的「他律」 (Autonomy vs. Heteronomy: Acting from Your Own Reasoned Law vs. Being Pushed by Desires or Pressure)
 - [[LEX-30]] `[核心]` Categorical vs. Hypothetical — 不講條件的「定言原則」vs. 交換手段的「假言規則」 (Categorical vs. Hypothetical: Unconditional Duties vs. Conditional Rules for a Wanted Result)
 - [[LEX-33]] `[核心]` Unencumbered vs. Encumbered — 想像中抽離一切羈絆的「無負荷自我」vs. 承載關係與歷史的「構成性自我」 (Unencumbered vs. Encumbered Self: A Fantasy Self Free of Unchosen Ties vs. a Real Person Shaped by History)
+- [[LEX-52]] `[核心]` Mastery / Drive to Mastery — 企圖把自然、生命與不確定性徹底納入掌控的「主宰欲」 (Drive to Mastery: The Relentless Urge to Control, Engineer, and Perfect Every Part of Life)
 
 ### 0B.2 人 vs. 他人與社群（Others, Community & Moral Claims）
 *探討個體與社群之間的邊界、歸責、應得感、權力反噬與展演互動。*
@@ -94,6 +95,11 @@ tags:
 - [[LEX-26]] `[核心]` Deliberation / Deliberate — 公民之間透過理性對話與傾聽來共同權衡的「深思熟慮與公共審議」 (Deliberation: Weighing Reasons Together Openly, Willing to Change Minds)
 - [[LEX-32]] `[核心]` Honorific — 透過分配資源或頭銜來公開表態「社會崇尚什麼價值」的榮譽性質 (Honorific: Giving a Role or Award That Also Declares What a Community Values)
 - [[LEX-35]] `[核心]` Reciprocity — 基於平等尊重與相稱回饋的「互惠」 (Reciprocity: Fair Exchange of Help and Respect Between People on Equal Footing)
+- [[LEX-43]] `[核心]` Expressive — 不只看實際效果、更用來公開傳遞社會態度的「表現性的／表態功能」 (Expressive: Declaring a Moral Attitude or Public Judgment, Not Just Aiming for a Practical Result)
+- [[LEX-45]] `[核心]` Humiliation — 公開無視並踐踏固有尊嚴、把人當成次等品對待的「屈辱與受辱感」 (Humiliation: The Painful Feeling of Having Your Inherent Dignity Trampled on and Being Treated as Inferior)
+- [[LEX-48]] `[核心]` Condescension / Condescending — 表面客氣、骨子裡居高臨下施捨耐心的「屈尊俯就」 (Condescension: Talking Down to Someone with a Polite Smile, as If You Are Much Smarter or Better)
+- [[LEX-50]] `[核心]` Valorize — 替某種特質或工作「抬高道德身價、賦予崇高光環」的價值拔高 (Valorize: To Praise and Elevate a Skill, Job, or Way of Life So Society Treats It as Deeply Admirable)
+- [[LEX-51]] `[核心]` Esteem / Social Esteem & Recognition — 渴望被平等他人看見貢獻與價值的「社會敬重與承認」 (Social Esteem & Recognition: Being Genuinely Respected by Your Community for Who You Are and What You Contribute)
 
 ### 0B.3 人 vs. 系統、工具與市場（Systems, Institutions & Markets）
 *探討人造制度、規則、量化指標、金錢與演算法如何反過來塑造或異化人類。*
@@ -103,6 +109,14 @@ tags:
 - [[LEX-34]] `[核心]` Coercion / Duress — 表面同意底下的「脅迫與結構性逼迫」 (Coercion & Duress: Pressuring Someone into a Choice So Their 'Yes' Is Not Truly Free)
 - [[LEX-36]] `[核心]` Paternalism — 以「為你好」之名替成年人做決定的「家長主義」 (Paternalism: Limiting People's Freedom 'for Their Own Good,' Like a Parent Deciding for a Child)
 - [[LEX-37]] `[核心]` Commensurable / Incommensurable — 能否換算成同一把尺來量度的「可通約性 vs. 不可通約性」 (Commensurable vs. Incommensurable: Whether Different Values Can Be Measured on One Single Scale)
+- [[LEX-38]] `[核心]` Corruption / Corrupt — 塞入錯誤評價尺度導致事物本質變質的「腐蝕與變質」 (Corruption: Changing and Spoiling the True Meaning of Something by Judging It with the Wrong Measure)
+- [[LEX-39]] `[核心]` Commodification / Commodify — 把原本不該交易的事物拉進市場定價的「商品化」 (Commodification: Turning Things Never Meant to Be Bought and Sold into Market Items)
+- [[LEX-40]] `[核心]` Degradation / Degrade / Demean — 把高階價值或人往低處踩、損害固有尊嚴的「貶損與降格」 (Degradation: Treating a Person or a Noble Value as Less Worthy Than It Really Is)
+- [[LEX-41]] `[核心]` Crowd out — 外在金錢或規則誘因反過來把內在善意趕走的「排擠效應」 (Crowd out: When Money or Material Rewards Push Away People's Inner Goodwill and Sense of Duty)
+- [[LEX-42]] `[核心]` Triumphalism / Market Triumphalism — 認為贏了就代表絕對真理、市場無所不能的「凱旋主義與市場勝利論」 (Triumphalism: The Proud Belief That One System Has Won History and Can Solve Everything)
+- [[LEX-44]] `[核心]` Merit / Meritocracy — 以才能與努力分配地位、卻容易演變成贏家暴政的「才德與才德至上制」 (Meritocracy: A System Rewarding Talent and Effort That Can Breed Arrogance in Winners and Shame in Losers)
+- [[LEX-46]] `[核心]` Technocracy / Technocratic — 把政治與價值問題通通偽裝成「專家算術題」的技術官僚治國 (Technocracy: Rule by Experts Who Treat Big Moral and Political Choices as Neutral Technical Problems)
+- [[LEX-47]] `[核心]` Credentialism — 把「學歷與證照」當成篩選人格與社會地位門票的文憑主義 (Credentialism: Judging People's Worth and Fitness for Respect Mainly by Their Degrees and Certificates)
 
 ### 0B.4 人 vs. 自然、時間與命運（Nature, Time, Tragedy & Fate）
 *探討面對不可控、有限性、受苦、死亡與超出人類尺度的力量時，不同文化的安頓與美學張力。*
@@ -113,6 +127,9 @@ tags:
 - [[LEX-16]] `[核心]` Resignation — 看清現實無力改變、放棄掙扎後的「灰暗平靜認命」，而非「辭職」或豁達「看開」 (Resignation: Quiet, Joyless Acceptance After Giving Up the Fight vs. Peaceful Letting Go)
 - [[LEX-23]] `[核心]` Contingency / Contingent — 非必然、取決於機運與條件的「偶然性與非必然性」 (Contingency: The Fact That Things Could Have Turned Out Very Differently by Chance)
 - [[LEX-31]] `[核心]` Telos / Teleological — 追問事物「本質上是為了什麼而存在」的目的論 (Telos: The Essential Purpose That Defines What a Thing or Practice Is Really For)
+- [[LEX-49]] `[核心]` Providential / Providentialism — 把人間成敗當成「老天或市場替善惡打分數」的宿命賞罰觀 (Providentialism: The Belief That Good Fortune Is a Cosmic Reward for Virtue and Misfortune Is Deserved)
+- [[LEX-53]] `[核心]` Giftedness / Sense of Giftedness — 體認生命與天賦「不是自己掙來的禮物」的恩賜意識 (Sense of Giftedness: Seeing Our Talents and Lives as Gifts We Received Freely, Not Products We Engineered)
+- [[LEX-54]] `[核心]` Unbidden / Openness to the Unbidden — 對「不請自來的意外與生命驚喜」保持敞開 (Openness to the Unbidden: Staying Welcoming to What Arrives Unexpectedly Without Trying to Pre-Order It)
 
 ### 0B.5 湧現與待歸類觀察區（Emergent, Cross-Axis & Post-Human / AI Frontier）
 *保留給目前無法乾淨歸入上述四軸、跨軸融合、當代生活新詞，以及 AI／異質智能時代正在衝擊既有分類邊界的概念；待累積足夠節點後於盤點重構時昇華為獨立分區。*
