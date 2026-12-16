@@ -3,7 +3,7 @@ id: MOC_00b_Lexicon
 title: "跨文化核心詞彙空缺與語感原語庫 (Cross-Cultural Lexical Gaps & Semantic Primitives) — MOC"
 cluster: 00b_Lexicon
 layer: upstream
-node_count: 29
+node_count: 38
 tags:
   - moc
   - lexicon
@@ -77,6 +77,9 @@ tags:
 - [[LEX-17]] `[核心]` Humility — 清醒看見自身有限性與運氣成分的「謙卑」，而非社交客氣或自我貶低 (Humility: Knowing Your True Limits and the Role of Luck vs. Acting Small or Polite)
 - [[LEX-27]] `[核心]` Indebted / Indebtedness — 看見自己承接自他人與機運的「受恩與虧欠意識」 (Indebtedness: Knowing What You Have Is Partly Owed to Others and Good Fortune)
 - [[LEX-28]] `[核心]` Self-made / Self-made Myth — 誇大個人獨立造就、抹除運氣與公共支撐的「白手起家神話」 (Self-made Myth: Believing You Built Your Success Entirely Alone, Owing Nothing to Others)
+- [[LEX-29]] `[核心]` Autonomy vs. Heteronomy — 靠理性自我立法的「自律」vs. 受外力與慾望擺布的「他律」 (Autonomy vs. Heteronomy: Acting from Your Own Reasoned Law vs. Being Pushed by Desires or Pressure)
+- [[LEX-30]] `[核心]` Categorical vs. Hypothetical — 不講條件的「定言原則」vs. 交換手段的「假言規則」 (Categorical vs. Hypothetical: Unconditional Duties vs. Conditional Rules for a Wanted Result)
+- [[LEX-33]] `[核心]` Unencumbered vs. Encumbered — 想像中抽離一切羈絆的「無負荷自我」vs. 承載關係與歷史的「構成性自我」 (Unencumbered vs. Encumbered Self: A Fantasy Self Free of Unchosen Ties vs. a Real Person Shaped by History)
 
 ### 0B.2 人 vs. 他人與社群（Others, Community & Moral Claims）
 *探討個體與社群之間的邊界、歸責、應得感、權力反噬與展演互動。*
@@ -89,12 +92,17 @@ tags:
 - [[LEX-22]] `[核心]` Civic / Civic Virtue — 作為共同體成員參與並維護公共生活的「公民身份與公民德行」 (Civic & Civic Virtue: Stepping Out of the Consumer Role to Care for Shared Public Life)
 - [[LEX-24]] `[核心]` Desert / Moral Desert — 在道德上真正配得獎懲的「道德應得」 (Moral Desert: What a Person Truly Deserves Morally Beyond Legal Rules)
 - [[LEX-26]] `[核心]` Deliberation / Deliberate — 公民之間透過理性對話與傾聽來共同權衡的「深思熟慮與公共審議」 (Deliberation: Weighing Reasons Together Openly, Willing to Change Minds)
+- [[LEX-32]] `[核心]` Honorific — 透過分配資源或頭銜來公開表態「社會崇尚什麼價值」的榮譽性質 (Honorific: Giving a Role or Award That Also Declares What a Community Values)
+- [[LEX-35]] `[核心]` Reciprocity — 基於平等尊重與相稱回饋的「互惠」 (Reciprocity: Fair Exchange of Help and Respect Between People on Equal Footing)
 
 ### 0B.3 人 vs. 系統、工具與市場（Systems, Institutions & Markets）
 *探討人造制度、規則、量化指標、金錢與演算法如何反過來塑造或異化人類。*
 - [[LEX-11]] `[核心]` Alienation — 人造系統反過來支配創造者的結構斷裂，以及「適度封裝」與「徹底失感」的邊界 (Alienation: When Human-Made Systems Turn Against Their Creators and Disconnect Us from Reality)
 - [[LEX-19]] `[核心]` Ideology — 規範資源與權力分配、落地為制度並替「理想與現實裂縫」進行正當化掩護的系統化觀念劇本 (Ideology: A System of Beliefs That Shapes Power, Runs Institutions, and Justifies the Gap Between Ideal and Reality)
 - [[LEX-25]] `[核心]` Arbitrary / Moral Arbitrariness — 在道德上毫無正當理由的「武斷與道德任意性」 (Moral Arbitrariness: Factors Based on Chance or Whim with No Fair Moral Reason)
+- [[LEX-34]] `[核心]` Coercion / Duress — 表面同意底下的「脅迫與結構性逼迫」 (Coercion & Duress: Pressuring Someone into a Choice So Their 'Yes' Is Not Truly Free)
+- [[LEX-36]] `[核心]` Paternalism — 以「為你好」之名替成年人做決定的「家長主義」 (Paternalism: Limiting People's Freedom 'for Their Own Good,' Like a Parent Deciding for a Child)
+- [[LEX-37]] `[核心]` Commensurable / Incommensurable — 能否換算成同一把尺來量度的「可通約性 vs. 不可通約性」 (Commensurable vs. Incommensurable: Whether Different Values Can Be Measured on One Single Scale)
 
 ### 0B.4 人 vs. 自然、時間與命運（Nature, Time, Tragedy & Fate）
 *探討面對不可控、有限性、受苦、死亡與超出人類尺度的力量時，不同文化的安頓與美學張力。*
@@ -104,6 +112,7 @@ tags:
 - [[LEX-15]] `[核心]` Irony — 命運、預期與現實之間的「結構性錯位悖論」，而非單純「嘲諷挖苦」 (Irony: A Sharp Twist Between Expectation, Effort, and Reality vs. Mere Sarcasm)
 - [[LEX-16]] `[核心]` Resignation — 看清現實無力改變、放棄掙扎後的「灰暗平靜認命」，而非「辭職」或豁達「看開」 (Resignation: Quiet, Joyless Acceptance After Giving Up the Fight vs. Peaceful Letting Go)
 - [[LEX-23]] `[核心]` Contingency / Contingent — 非必然、取決於機運與條件的「偶然性與非必然性」 (Contingency: The Fact That Things Could Have Turned Out Very Differently by Chance)
+- [[LEX-31]] `[核心]` Telos / Teleological — 追問事物「本質上是為了什麼而存在」的目的論 (Telos: The Essential Purpose That Defines What a Thing or Practice Is Really For)
 
 ### 0B.5 湧現與待歸類觀察區（Emergent, Cross-Axis & Post-Human / AI Frontier）
 *保留給目前無法乾淨歸入上述四軸、跨軸融合、當代生活新詞，以及 AI／異質智能時代正在衝擊既有分類邊界的概念；待累積足夠節點後於盤點重構時昇華為獨立分區。*

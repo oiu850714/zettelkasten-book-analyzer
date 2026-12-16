@@ -99,6 +99,15 @@ tags:
 - [[LEX-26]] `[核心]` Deliberation / Deliberate — 公民之間透過理性對話與傾聽來共同權衡的「深思熟慮與公共審議」 (Deliberation: Weighing Reasons Together Openly, Willing to Change Minds)
 - [[LEX-27]] `[核心]` Indebted / Indebtedness — 看見自己承接自他人與機運的「受恩與虧欠意識」 (Indebtedness: Knowing What You Have Is Partly Owed to Others and Good Fortune)
 - [[LEX-28]] `[核心]` Self-made / Self-made Myth — 誇大個人獨立造就、抹除運氣與公共支撐的「白手起家神話」 (Self-made Myth: Believing You Built Your Success Entirely Alone, Owing Nothing to Others)
+- [[LEX-29]] `[核心]` Autonomy vs. Heteronomy — 靠理性自我立法的「自律」vs. 受外力與慾望擺布的「他律」 (Autonomy vs. Heteronomy: Acting from Your Own Reasoned Law vs. Being Pushed by Desires or Pressure)
+- [[LEX-30]] `[核心]` Categorical vs. Hypothetical — 不講條件的「定言原則」vs. 交換手段的「假言規則」 (Categorical vs. Hypothetical: Unconditional Duties vs. Conditional Rules for a Wanted Result)
+- [[LEX-31]] `[核心]` Telos / Teleological — 追問事物「本質上是為了什麼而存在」的目的論 (Telos: The Essential Purpose That Defines What a Thing or Practice Is Really For)
+- [[LEX-32]] `[核心]` Honorific — 透過分配資源或頭銜來公開表態「社會崇尚什麼價值」的榮譽性質 (Honorific: Giving a Role or Award That Also Declares What a Community Values)
+- [[LEX-33]] `[核心]` Unencumbered vs. Encumbered — 想像中抽離一切羈絆的「無負荷自我」vs. 承載關係與歷史的「構成性自我」 (Unencumbered vs. Encumbered Self: A Fantasy Self Free of Unchosen Ties vs. a Real Person Shaped by History)
+- [[LEX-34]] `[核心]` Coercion / Duress — 表面同意底下的「脅迫與結構性逼迫」 (Coercion & Duress: Pressuring Someone into a Choice So Their 'Yes' Is Not Truly Free)
+- [[LEX-35]] `[核心]` Reciprocity — 基於平等尊重與相稱回饋的「互惠」 (Reciprocity: Fair Exchange of Help and Respect Between People on Equal Footing)
+- [[LEX-36]] `[核心]` Paternalism — 以「為你好」之名替成年人做決定的「家長主義」 (Paternalism: Limiting People's Freedom 'for Their Own Good,' Like a Parent Deciding for a Child)
+- [[LEX-37]] `[核心]` Commensurable / Incommensurable — 能否換算成同一把尺來量度的「可通約性 vs. 不可通約性」 (Commensurable vs. Incommensurable: Whether Different Values Can Be Measured on One Single Scale)
 
 ### 01. Michael Sandel 政治哲學與倫理學體系 ([[MOC_01_Sandel]] (`01_Cards/01_Sandel/`))
 * **1.0 上游源頭指標 (`Liberalism and the Limits of Justice`)**
