@@ -3,7 +3,7 @@ id: MOC_13_Kahneman
 title: "Daniel Kahneman《快思慢想》 — MOC"
 cluster: 13_Kahneman
 layer: base
-node_count: 74
+node_count: 77
 tags:
   - moc
   - cognitive-psychology
@@ -20,13 +20,13 @@ tags:
   - [x] **Part I（導論 & Ch. 1–9：雙系統 Two Systems）**：已完成節點建立（[[KAHNEMAN-01]] ~ [[KAHNEMAN-10]]）。
   - [x] **Part II（Ch. 10–18：捷思與偏誤 Heuristics and Biases）**：已完成四層零公式節點建立（[[KAHNEMAN-11]] ~ [[KAHNEMAN-45]]）。
   - [x] **Part III（Ch. 19–24：過度自信 Overconfidence）**：已完成四層重構與節點鎖定（[[KAHNEMAN-46]] ~ [[KAHNEMAN-68]]）。
-  - [/] **Part IV（Ch. 25–34：選擇 Choices）**：已推進至 Ch. 25–26（[[KAHNEMAN-69]] ~ [[KAHNEMAN-74]]），其餘章節待後續閱讀追加。
+  - [/] **Part IV（Ch. 25–34：選擇 Choices）**：已推進至 Ch. 25–27（[[KAHNEMAN-69]] ~ [[KAHNEMAN-77]]），其餘章節待後續閱讀追加。
   - [ ] **Part V（Ch. 35–38：兩個自我 Two Selves）**：待後續閱讀推進後追加節點。
 * **科學重現危機防雷備註（2026 Audit）**：本書出版於 2011 年心理學重現危機前夕。
   - **Part I 排雷**：凡書中提及之「小樣本社會促發（如讀老人詞彙走變慢、看到錢變自私）」、「模糊字體提升理性測驗分數」與「喝糖水補充意志力血糖」均已於大規模重現實驗中翻車；本卡片盒已剔除翻車假說，僅保留經跨文化與神經科學反覆驗證的穩固機制。
   - **Part II 排雷**：已剔除翻車小樣本「刻意皺眉抑制代表性偏誤」；標註「德國法官擲灌鉛骰子誇大」、「點頭／搖頭調節定錨重現失敗」與「寫五分鐘權力回憶作文促發脆弱」；並獨立設立實證校準卡收錄「籃球手感火熱 2018 數學翻案（[[KAHNEMAN-43]]）」與「旁觀者效應在真實街頭衝突有逾九成獲干預（[[KAHNEMAN-44]]）」。
   - **Part III 排雷**：核心基石實證（Tetlock 政治預測 20 年追蹤、Paul Meehl 臨床 vs. 統計公式統合分析、Kahneman-Klein 對立合作、杜克 CFO 區間過度精確追蹤）皆屬大樣本且重現度極高之穩固文獻；唯 Ch. 24 對「創業與資本主義樂觀偏誤」的泛化推論較易過度化約，卡片 [[KAHNEMAN-66]] 已明確區分「認知失真的盲目樂觀」與「面對逆境的韌性樂觀」及群體／個體層次差異。
-  - **Part IV 排雷（Ch. 25–26）**：展望理論核心效應重現度極高（Ruggeri et al. 2020 *Nature Human Behaviour* 跨 19 國 13 語、逾 4,000 人重現 16/17 項核心效應）；唯 Ch. 26 引用的「像交易員一樣思考（Think like a trader）」降溫實驗（Sokol-Hessner et al. 2009 *PNAS*）原始樣本僅約 30 人且採小額受試者內設計，雖有較大樣本追蹤（N=104、N=158）方向性支持，但 2020 *PNAS* 受試者間重現顯示其對操弄極度敏感、真實高利害場景效果大幅弱化，故不獨立成卡僅列此備查；另統合分析（Gal & Rucker 2018；Yechiam 2019）指出損失趨避在高利害與明確剝奪框架下穩健，但在極小額日常選擇中並非無條件普適。
+  - **Part IV 排雷（Ch. 25–27）**：展望理論核心效應重現度極高（Ruggeri et al. 2020 *Nature Human Behaviour* 跨 19 國 13 語、逾 4,000 人重現 16/17 項核心效應）；唯 Ch. 26 引用的「像交易員一樣思考（Think like a trader）」降溫實驗（Sokol-Hessner et al. 2009 *PNAS*）原始樣本僅約 30 人且採小額受試者內設計，2020 *PNAS* 受試者間重現顯示其對操弄極度敏感、真實高利害場景效果大幅弱化，故不獨立成卡僅列此備查；另統合分析（Gal & Rucker 2018；Yechiam 2019）指出損失趨避在高利害與明確剝奪框架下穩健，但在極小額日常選擇中並非無條件普適。Ch. 27 稟賦效應經 Plott & Zeiler (2005, 2007)、John List (2003) 與 Ericson & Fuster (2014) 實證校準後，確認真正驅動因子為「心理所有權與長期保有期待」而非單純物理持有，且章末英美馬克杯差異與部分通俗例句屬事後解釋或過度擴張（詳見 [[KAHNEMAN-76]] 與 `99_Sources/13_Kahneman/Endowment_Effect_Experiments_and_Audit.md`）。
 * **跨盒底層關聯**：[[MOC_00_Concepts]]（`arrogance` vs. `hubris` 上游原語辨析）、[[MOC_05_Munger]]（誤判心理學與能力圈邊界、激勵偏見與委託代理）、[[MOC_01_Sandel]]（功利主義單一量表通約、康德反物化尊嚴、優績主義盲點、反技術官僚與公民審議）、[[MOC_02_Harari]]（八卦敘事本能、互為主體虛構信念、官僚抽屜、演算法極化與制度自我修正）、[[MOC_09_Manson]]（斯多葛控制二分法、後設情緒正回饋、激進可錯論）、[[MOC_07a_Epp]]（逆命題謬誤、肯定前件律與充分條件）、[[MOC_08_AIMA]]（部分可觀測環境、目標導向行為、混沌與非平穩環境）。
 
 ---
@@ -136,6 +136,11 @@ tags:
 - [[KAHNEMAN-72]] `[核心]` 拉賓定理（Rabin's Theorem）歸謬證成：若平滑財富效用曲線連「50% 贏 110／輸 100」都拒絕，數學上將被迫拒絕「50% 贏 20,000／輸 200」 (Rabin's Theorem by Reductio ad Absurdum: A Smooth Concave Utility Curve That Rejects a 50/50 +110/-100 Bet Must Absurdly Reject a 50/50 +20,000/-200 Bet)
 - [[KAHNEMAN-73]] `[機制]` `[跨領域延伸]` 個體損失趨避如何湧現為總體經濟僵固與異象：房市下跌急凍、名目工資向下僵固與股權超額溢價之謎 (How Individual Loss Aversion Emerges into Macroeconomic Rigidities: Housing Market Freezes, Downward Wage Rigidity, and the Equity Premium Puzzle)
 - [[KAHNEMAN-74]] `[機制]` 經典展望理論的兩大情緒盲區（失望 vs. 後悔與 Kőszegi–Rabin 動態期待參照點補完）及科學建模的「複雜度成本」權衡 (Prospect Theory's Emotional Blind Spots—Disappointment vs. Regret & Kőszegi–Rabin Expectations-Based Reference Points—and the Complexity-Cost Trade-Off in Scientific Modeling)
+
+### 13.12 Ch. 27：稟賦效應（3 張，附實驗詳解文獻與尖角無異曲線圖）
+- [[KAHNEMAN-75]] `[核心]` 稟賦效應與二維「尖角無異曲線」：「為了使用」vs.「為了交換」的認知邊界如何讓交換變得不可逆 (The Endowment Effect and Kinked Indifference Curves: How the 'For Use' vs. 'For Exchange' Boundary Makes Trade Irreversible)
+- [[KAHNEMAN-76]] `[實證校準]` 稟賦效應的實證邊界與「單次人生困境」：重複多回合交易練習雖能消融實驗室偏誤，但低頻重大人生抉擇無法喚醒系統 1 交易員直覺 (Empirical Boundaries of the Endowment Effect and the One-Shot Life Dilemma: Why Lab Trading Experience Fails to Transfer to Rare, Novel Life Stakes)
+- [[KAHNEMAN-77]] `[機制]` 貧窮作為「長期停留在價值函數陡峭損失段」的結構性心理壓力：嚴格區分「基本生存匱乏」與「期待參照點過高的相對貧窮」 (Poverty as Permanent Residence on the Steep Loss Slope: Distinguishing Structural Subsistence Scarcity from Reference-Point Inflation)
 
 ## Part V：兩個自我 (Two Selves — Ch. 35–38) [預留區段，待後續閱讀更新]
 

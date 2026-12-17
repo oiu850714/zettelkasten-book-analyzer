@@ -1,0 +1,56 @@
+<svg viewBox="0 0 680 296" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'Google Sans Flex', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; stroke: none; }
+    .bg { fill: #181a1f; stroke: #343844; stroke-width: 1; }
+    .t-l1 { font-size: 15px; fill: #f3f4f6; }
+    .t-l4 { font-size: 13px; fill: #d1d5db; }
+    .t-acc { font-size: 13px; fill: #7cc4ff; }
+    .t-dan { font-size: 13px; fill: #ff7b72; }
+    .axis { fill: none; stroke: #a1a7b3; stroke-width: 1.4; stroke-linecap: round; }
+    .guide { fill: none; stroke: #4b5263; stroke-width: 1; stroke-dasharray: 3 4; }
+    .curve-ref { fill: none; stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 4 4; }
+    .curve-main { fill: none; stroke: #66b3ff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dot-r { fill: #66b3ff; stroke: #181a1f; stroke-width: 1.5; }
+    .dot-eq { fill: #e5e7eb; stroke: none; }
+    .dot-loss { fill: #ff7b72; stroke: #181a1f; stroke-width: 1.5; }
+  </style>
+
+  <rect class="bg" x="4" y="4" width="672" height="288" rx="16"/>
+
+  <text class="t-l1" x="174" y="28" text-anchor="middle">傳統無異曲線（平滑可逆）</text>
+  <text class="t-l1" x="514" y="28" text-anchor="middle">參照點無異曲線（現狀尖角）</text>
+
+  <path class="axis" d="M 64 54 L 64 240 L 284 240"/>
+  <text class="t-l4" x="58" y="46" text-anchor="start">月薪</text>
+  <text class="t-l4" x="174" y="272" text-anchor="middle">休假天數</text>
+
+  <path class="curve-main" d="M 96 70 C 118 110 144 126 174 150 C 204 174 232 192 264 204"/>
+  <circle class="dot-eq" cx="132" cy="116" r="4"/>
+  <circle class="dot-r" cx="174" cy="150" r="5.5"/>
+  <circle class="dot-eq" cx="218" cy="182" r="4"/>
+
+  <text class="t-acc" x="184" y="140" text-anchor="start">現狀 R</text>
+  <text class="t-l4" x="142" y="108" text-anchor="start">少假換加薪</text>
+  <text class="t-l4" x="224" y="176" text-anchor="start">降薪換休假</text>
+  <text class="t-l4" x="166" y="218" text-anchor="middle">沿線滑動，效用相同</text>
+
+  <path class="axis" d="M 396 54 L 396 240 L 628 240"/>
+  <text class="t-l4" x="390" y="46" text-anchor="start">月薪</text>
+  <text class="t-l4" x="514" y="272" text-anchor="middle">休假天數</text>
+
+  <line class="guide" x1="396" y1="150" x2="506" y2="150"/>
+  <line class="guide" x1="506" y1="150" x2="506" y2="240"/>
+
+  <path class="curve-ref" d="M 428 70 C 450 110 476 126 506 150 C 536 174 564 192 596 204"/>
+  <path class="curve-main" d="M 468 60 Q 486 108 506 150 Q 554 164 612 172"/>
+
+  <circle class="dot-r" cx="506" cy="150" r="5.5"/>
+  <circle class="dot-loss" cx="464" cy="116" r="5"/>
+  <circle class="dot-loss" cx="550" cy="182" r="5"/>
+
+  <text class="t-acc" x="496" y="166" text-anchor="end">參照點 R</text>
+  <text class="t-l4" x="488" y="78" text-anchor="start">少假痛 2 倍（極陡）</text>
+  <text class="t-l4" x="534" y="142" text-anchor="start">扣薪痛 2 倍（極平）</text>
+  <text class="t-dan" x="454" y="120" text-anchor="end">吃虧</text>
+  <text class="t-dan" x="550" y="214" text-anchor="middle">原公平交換點（皆落入吃虧區）</text>
+</svg>
