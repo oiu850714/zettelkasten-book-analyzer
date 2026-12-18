@@ -451,8 +451,8 @@ tags:
   - [[KAHNEMAN-72]] `[核心]` 拉賓定理（Rabin's Theorem）歸謬證成：若平滑財富效用曲線連「50% 贏 110／輸 100」都拒絕，數學上將被迫拒絕「50% 贏 20,000／輸 200」 (Rabin's Theorem by Reductio ad Absurdum: A Smooth Concave Utility Curve That Rejects a 50/50 +110/-100 Bet Must Absurdly Reject a 50/50 +20,000/-200 Bet)
   - [[KAHNEMAN-73]] `[機制]` `[跨領域延伸]` 個體損失趨避如何湧現為總體經濟僵固與異象：房市下跌急凍、名目工資向下僵固與股權超額溢價之謎 (How Individual Loss Aversion Emerges into Macroeconomic Rigidities: Housing Market Freezes, Downward Wage Rigidity, and the Equity Premium Puzzle)
   - [[KAHNEMAN-74]] `[機制]` 經典展望理論的兩大情緒盲區（失望 vs. 後悔與 Kőszegi–Rabin 動態期待參照點補完）及科學建模的「複雜度成本」權衡 (Prospect Theory's Emotional Blind Spots—Disappointment vs. Regret & Kőszegi–Rabin Expectations-Based Reference Points—and the Complexity-Cost Trade-Off in Scientific Modeling)
-  - [[KAHNEMAN-75]] `[核心]` 稟賦效應與二維「尖角無異曲線」：「為了使用」vs.「為了交換」的認知邊界如何讓交換變得不可逆 (The Endowment Effect and Kinked Indifference Curves: How the 'For Use' vs. 'For Exchange' Boundary Makes Trade Irreversible)
-  - [[KAHNEMAN-76]] `[實證校準]` 稟賦效應的實證邊界與「單次人生困境」：重複多回合交易練習雖能消融實驗室偏誤，但低頻重大人生抉擇無法喚醒系統 1 交易員直覺 (Empirical Boundaries of the Endowment Effect and the One-Shot Life Dilemma: Why Lab Trading Experience Fails to Transfer to Rare, Novel Life Stakes)
+  - [[KAHNEMAN-75]] `[核心]` 稟賦效應與二維「尖角無異曲線」：把物品當成「自己要用的東西」還是「拿來交換的籌碼」，會直接切換大腦的估值模式 (The Endowment Effect and Kinked Indifference Curves: Treating an Object as 'For Personal Use' vs. 'For Exchange' Switches Valuation Mode)
+  - [[KAHNEMAN-76]] `[實證校準]` 稟賦效應的實證邊界與「單次人生困境」：重複多回合交易練習雖能消融實驗室偏誤，但一次性重大人生抉擇無法喚醒系統 1 交易員直覺 (Empirical Boundaries of the Endowment Effect and the One-Shot Life Dilemma: Why Lab Trading Experience Fails to Transfer to Rare, Novel Life Stakes)
   - [[KAHNEMAN-77]] `[機制]` 貧窮作為「長期停留在價值函數陡峭損失段」的結構性心理壓力：嚴格區分「基本生存匱乏」與「期待參照點過高的相對貧窮」 (Poverty as Permanent Residence on the Steep Loss Slope: Distinguishing Structural Subsistence Scarcity from Reference-Point Inflation)
 * **Part V（Ch. 35–38）**：[預留區段，待後續閱讀推進後追加節點]
 
