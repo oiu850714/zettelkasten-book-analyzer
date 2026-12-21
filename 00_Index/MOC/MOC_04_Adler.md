@@ -3,7 +3,7 @@ id: MOC_04_Adler
 title: "Mortimer Adler《如何閱讀一本書》 — MOC"
 cluster: 04_Adler
 layer: meta
-node_count: 12
+node_count: 15
 tags:
   - moc
   - meta-methodology
@@ -22,9 +22,12 @@ tags:
 ---
 
 ## 原子節點目錄 (Atomic Cards)
-- [[ADLER-01]] 主動閱讀與理解梯度的跨越：資訊 vs. 理解 (Active Reading: Reading for Information vs. Reading for Understanding)
-- [[ADLER-02]] 主動閱讀者的四個基本義務提問 (The Four Basic Questions of a Demanding Reader)
-- [[ADLER-03]] 第一層次：基礎閱讀 (Elementary Reading) 與【AI 時代的語法降維協作】
+- [[ADLER-01]] 獲得更多資訊，與增進理解有什麼差別？（Reading for Information vs. Reading for Understanding）
+- [[ADLER-01a]] 主動閱讀：為什麼讀者更像棒球捕手？（Active Reading）
+- [[ADLER-01b]] AI 摘要原文時，也可能像捕手 framing 一樣影響讀者的判斷嗎？
+- [[ADLER-02]] 閱讀一本書時，應該試著回答哪四個問題？（The Four Basic Questions of a Demanding Reader）
+- [[ADLER-03]] 第一層次：基礎閱讀關心的是「這個句子說了什麼？」（Elementary Reading）
+- [[ADLER-03a]] 當我已經理解一個概念，卻因為翻譯而沒有認出它
 - [[ADLER-04]] 第二層次 A：檢視閱讀一——系統化略讀 (Inspectional Reading I: Systematic Skimming)
 - [[ADLER-05]] 第二層次 B：檢視閱讀二——粗淺閱讀 (Inspectional Reading II: Superficial Reading)
 - [[ADLER-06]] 【AI 時代對檢視閱讀的戰略調整：絕不拋棄，而是升級為「人機雙軌勘探」】
