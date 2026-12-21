@@ -3,7 +3,7 @@ id: MOC_04_Adler
 title: "Mortimer Adler《如何閱讀一本書》 — MOC"
 cluster: 04_Adler
 layer: meta
-node_count: 15
+node_count: 18
 tags:
   - moc
   - meta-methodology
@@ -28,9 +28,12 @@ tags:
 - [[ADLER-02]] 閱讀一本書時，應該試著回答哪四個問題？（The Four Basic Questions of a Demanding Reader）
 - [[ADLER-03]] 第一層次：基礎閱讀關心的是「這個句子說了什麼？」（Elementary Reading）
 - [[ADLER-03a]] 當我已經理解一個概念，卻因為翻譯而沒有認出它
-- [[ADLER-04]] 第二層次 A：檢視閱讀一——系統化略讀 (Inspectional Reading I: Systematic Skimming)
-- [[ADLER-05]] 第二層次 B：檢視閱讀二——粗淺閱讀 (Inspectional Reading II: Superficial Reading)
-- [[ADLER-06]] 【AI 時代對檢視閱讀的戰略調整：絕不拋棄，而是升級為「人機雙軌勘探」】
+- [[ADLER-04]] 系統化略讀：如何在有限的時間內，判斷一本書值得怎麼讀？（Systematic Skimming）
+- [[ADLER-04a]] 如果連完整目錄與索引都看不到，還能如何檢視一本書？
+- [[ADLER-05]] 粗淺閱讀：第一次讀困難的書時，為什麼應該暫時放過不懂的地方？（Superficial Reading）
+- [[ADLER-05a]] 當取得解釋的成本愈來愈低，我該如何決定何時停止追問？
+- [[ADLER-05b]] 閱讀速度應該隨閱讀目的與材料調整（Reading Speed）
+- [[ADLER-06]] 有了 AI，檢視閱讀還有哪些事情值得自己做？
 - [[ADLER-07]] 第三層次：分析閱讀第一階段——掌握結構大綱的四條規則 (Analytical Reading Stage 1: Finding What a Book is About)
 - [[ADLER-08]] 第三層次：分析閱讀第二階段——詮釋內容與邏輯鏈的四條規則 (Analytical Reading Stage 2: Interpreting the Book's Contents)
 - [[ADLER-09]] 第三層次：分析閱讀第三階段——公正評斷的智慧禮節與四個批評判準 (Analytical Reading Stage 3: Rules for Criticizing a Book)
