@@ -30,9 +30,9 @@ tags:
 - [[PENGUIN-UP02]] 1995 東京地鐵沙林毒氣事件與村上春樹《地下鐵事件》／《1Q84》(1995 Tokyo Subway Sarin Attack & Haruki Murakami's *Underground* / *1Q84*)
 
 ### 11.1 核心原子節點（去劇情化標題 API）
-- [[PENGUIN-01]] 優績篩選體制下的自我羞辱內化與「無用階級」的社會性抹除 (Internalized Meritocratic Humiliation & Social Erasure of the Useless Class)
-- [[PENGUIN-02]] 高壓育兒（Hyper-Parenting）與過度主宰欲對「無條件接納之愛」的吞噬 (Hyper-Parenting & Hyper-Agency Destroying Unconditional Accepting Love)
-- [[PENGUIN-03]] 教條劇本崇拜與自我修正機制的喪失：當「秩序神話」凌駕於「血肉現實」 (Infallible Script Worship & Loss of Self-Correction: Order Overriding Biological Reality)
+- [[PENGUIN-01]] 當一個孩子相信自己不值得被任何人選擇
+- [[PENGUIN-02]] 如果我不再優秀，父母還會愛我嗎？
+- [[PENGUIN-03]] 當劇本不容許出錯，錯的就只剩下現實
 - [[PENGUIN-04]] 跨世代歷史原罪的道德連帶悖論：在「原子化切割」與「部落式護短」之間 (The Paradox of Intergenerational Moral Liability: Between Atomistic Disavowal and Tribalism)
 - [[PENGUIN-05]] 救贖與生命延續的市場化腐蝕效應，以及贏家與輸家的「社會包廂化」 (Market Corruption of Redemption & Skyboxification of Class Space)
 - [[PENGUIN-06]] 解構虛構神話後的「負面效益主義」虛無死局：為何看穿一切的冷血理性會導向毀滅世界？ (Post-Deconstruction Nihilism & Negative Utilitarian World-Formatting)
@@ -53,3 +53,8 @@ tags:
   - [[PENGUIN-03]] 劇本執迷 $\longleftrightarrow$ [[HP-05]] 預言自我實現陷阱、[[MUNGER-P05]] / [[MUNGER-P11]] 承諾一致性與痛苦否認；
   - [[PENGUIN-04]] / [[PENGUIN-08]] 家族原罪承擔 $\longleftrightarrow$ [[MANSON-04]] 因果過錯（Fault）與存在責任（Responsibility）的解耦；
   - [[PENGUIN-06]] / [[PENGUIN-08]] 負面效益主義盲區 vs. 天蠍之火 $\longleftrightarrow$ [[HP-08]] 非工具性的愛與犧牲作為功利算計者的絕對盲區（詳見 [[SYN_Index]] 之 [[SYN-DIA-03]]）。
+
+## 閱讀參考
+
+- [[99_Sources/11_Ikuhara/迴轉企鵝罐.txt|《轉吧！企鵝罐》小說版（上、中、下卷）]]，用來對照情節與人物獨白。小說譯作「陽球」，卡片沿用「陽毬」。
+- [哲學視角下的迴轉企鵝罐（Gemini 對話）](https://share.gemini.google/FIAYlUd22An1)。當時我請 Gemini 用桑德爾與哈拉瑞的書來解讀這部作品，幫我把看動畫時說不清楚的感受寫成文字。
