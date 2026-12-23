@@ -33,9 +33,9 @@ tags:
 - [[PENGUIN-01]] 當一個孩子相信自己不值得被任何人選擇
 - [[PENGUIN-02]] 如果我不再優秀，父母還會愛我嗎？
 - [[PENGUIN-03]] 當劇本不容許出錯，錯的就只剩下現實
-- [[PENGUIN-04]] 跨世代歷史原罪的道德連帶悖論：在「原子化切割」與「部落式護短」之間 (The Paradox of Intergenerational Moral Liability: Between Atomistic Disavowal and Tribalism)
-- [[PENGUIN-05]] 救贖與生命延續的市場化腐蝕效應，以及贏家與輸家的「社會包廂化」 (Market Corruption of Redemption & Skyboxification of Class Space)
-- [[PENGUIN-06]] 解構虛構神話後的「負面效益主義」虛無死局：為何看穿一切的冷血理性會導向毀滅世界？ (Post-Deconstruction Nihilism & Negative Utilitarian World-Formatting)
+- [[PENGUIN-04]] 我可以繼承家庭給我的一切，卻不必承擔它留下的歷史嗎？
+- [[PENGUIN-05]] 為了讓家人活下去，我願意付出什麼代價？
+- [[PENGUIN-06]] 如果消除一切痛苦是唯一的目標，毀滅世界算不算一種解答？
 - [[PENGUIN-07]] 苦難的本體論真實性作為反擊虛無的支點：從解構舊神話到以血肉重寫互為主體敘事 (Ontological Realness of Suffering as the Fulcrum Against Nihilism: Rewriting Intersubjective Myth)
 - [[PENGUIN-08]] 道德任意性下的「休戚與共（Solidarity）」與跨世代自我犧牲贖罪 (Solidarity under Moral Arbitrariness & Intergenerational Atonement)
 
