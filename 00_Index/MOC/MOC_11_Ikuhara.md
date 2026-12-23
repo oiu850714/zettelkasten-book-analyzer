@@ -36,8 +36,8 @@ tags:
 - [[PENGUIN-04]] 我可以繼承家庭給我的一切，卻不必承擔它留下的歷史嗎？
 - [[PENGUIN-05]] 為了讓家人活下去，我願意付出什麼代價？
 - [[PENGUIN-06]] 如果消除一切痛苦是唯一的目標，毀滅世界算不算一種解答？
-- [[PENGUIN-07]] 苦難的本體論真實性作為反擊虛無的支點：從解構舊神話到以血肉重寫互為主體敘事 (Ontological Realness of Suffering as the Fulcrum Against Nihilism: Rewriting Intersubjective Myth)
-- [[PENGUIN-08]] 道德任意性下的「休戚與共（Solidarity）」與跨世代自我犧牲贖罪 (Solidarity under Moral Arbitrariness & Intergenerational Atonement)
+- [[PENGUIN-07]] 如果家人只是我們共同相信的故事，那麼彼此的感情也是假的嗎？
+- [[PENGUIN-08]] 在無法選擇的命運裡，與另一個人休戚與共
 
 ## 跨盒連結指標 (Cross-Cluster Hooks)
 * **與桑德爾四書的全景式同構映射**：
