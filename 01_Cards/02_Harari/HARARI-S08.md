@@ -1,14 +1,16 @@
 ---
 id: HARARI-S08
-title: "人類歷史的三大普世統合引擎 III：普世宗教與現代意識形態 (Universal Religions & Humanist Ideologies)"
+title: "宗教的定義：相信一套超越人為約定的秩序，並據此決定人應該如何生活"
 aliases:
   - "[HARARI-S08]"
-  - "人類歷史的三大普世統合引擎 III：普世宗教與現代意識形態"
-  - "Universal Religions & Humanist Ideologies"
+  - "宗教的定義"
+  - "Religion"
+  - "超人類秩序"
+  - "Superhuman Order"
 cluster: 02_Harari
 moc: "[[MOC_02_Harari]]"
-source: "Yuval Noah Harari 歷史與資訊網路系列"
-section: "2.1 底層基石書：《人類大歷史》(Sapiens)"
+source: "Yuval Noah Harari《人類大歷史》"
+section: "《人類大歷史》第12章"
 layer: base
 usage_policy: active
 tags:
@@ -17,6 +19,19 @@ tags:
   - harari
 ---
 
-# HARARI-S08 人類歷史的三大普世統合引擎 III：普世宗教與現代意識形態 (Universal Religions & Humanist Ideologies)
+# HARARI-S08 宗教的定義：相信一套超越人為約定的秩序，並據此決定人應該如何生活
 
-為脆弱的人為社會等級制度賦予「超人類的宇宙合法性（Superhuman Legitimacy）」。哈拉瑞指出，宗教的定義是「建立在超人類秩序信念上的人類規範與價值系統」，因此現代的自由主義、共產主義、資本主義與民族主義在結構上完全屬於「自然法則宗教（Natural-Law Religions）」，只是將崇拜核心從神（Theism）換成了人（Humanism）。
+足球有嚴格的規則、固定的儀式、狂熱的信徒，甚至有人願意為了自己支持的球隊與別人打架。
+
+為什麼足球通常不被視為宗教？
+
+因為大家都知道，足球規則是人訂的。國際足球總會可以決定把球門加大，也可以廢除越位規則。
+
+另一方面，一個人即使相信鬼魂存在，如果這個信念對他應當如何生活毫無影響，哈拉瑞也不會光憑這一點就認為他信奉了某種宗教。
+
+按照哈拉瑞的定義，宗教必須同時滿足兩個條件。
+
+1. 相信某種**超越人為約定的秩序（Superhuman Order）**。這個秩序的存在不取決於人類如何協商或立法。
+2. 以這套秩序為基礎，建立一套人們應當遵守的規範與價值。
+
+當一個社會相信自己的階級、法律與道德規範源自這樣的秩序，這些制度便獲得了遠比人為約定更難以挑戰的權威。

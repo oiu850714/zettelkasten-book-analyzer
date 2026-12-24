@@ -185,10 +185,14 @@ tags:
   - [[HARARI-S02]] 客觀、主觀與互為主體現實（Objective, Subjective and Intersubjective Reality）有什麼不同？
   - [[HARARI-S03]] 農業革命：為什麼演化上的成功，可能讓個體過得更糟？
   - [[HARARI-S04]] 奢侈品陷阱（The Luxury Trap）：為什麼一連串改善生活的決定，最後反而讓人更辛苦？
-  - [[HARARI-S05]] 文字的起源：大腦外部的官僚記帳系統 (Writing as an External Bureaucratic Data-Processing System)
-  - [[HARARI-S06]] 人類歷史的三大普世統合引擎 I：金錢 (Money as the Universal Medium of Trust)
-  - [[HARARI-S07]] 人類歷史的三大普世統合引擎 II：帝國主義的雙面性 (Imperial Visions)
-  - [[HARARI-S08]] 人類歷史的三大普世統合引擎 III：普世宗教與現代意識形態 (Natural-Law Religions & Humanism)
+  - [[HARARI-S05]] 文字與官僚制度：把資訊記下來之後，要怎麼找回來？
+  - [[HARARI-S05a]] （個人延伸）把東西記下來，跟日後有能力把它找回來，是兩種不同的發明
+  - [[HARARI-S06]] 金錢如何讓彼此不信任的陌生人合作？
+  - [[HARARI-S07]] 帝國如何改變被征服者，甚至改變他們記憶自己歷史的方式？
+  - [[HARARI-S07a]] 當被征服者開始要求帝國實踐它自己宣揚的普世價值
+  - [[HARARI-S08]] 宗教的定義：相信一套超越人為約定的秩序，並據此決定人應該如何生活
+  - [[HARARI-S08a]] 宗教一定要相信神嗎？從佛教到共產主義的自然法則宗教
+  - [[HARARI-S08b]] （個人延伸）如果人類具有不由自己決定的終極目的，目的論倫理學是否也符合宗教的定義？
   - [[HARARI-S09]] 科學革命的真正奇點：「承認無知 (Ignoramus)」
   - [[HARARI-S10]] 科學、帝國與資本主義的正回饋飛輪與「信貸 (Credit)」
 * **2.2 衍生演進書：《人類大命運》(Homo Deus) 與《21世紀的21堂課》(21 Lessons)**

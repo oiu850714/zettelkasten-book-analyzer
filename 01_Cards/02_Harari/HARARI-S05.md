@@ -1,14 +1,19 @@
 ---
 id: HARARI-S05
-title: "文字的起源：大腦外部的官僚記帳系統 (Writing as an External Bureaucratic Data-Processing System)"
+title: "文字與官僚制度：把資訊記下來之後，要怎麼找回來？"
 aliases:
   - "[HARARI-S05]"
-  - "文字的起源：大腦外部的官僚記帳系統"
-  - "Writing as an External Bureaucratic Data-Processing System"
+  - "部分文字"
+  - "Partial Script"
+  - "完整文字"
+  - "Full Script"
+  - "結繩記事"
+  - "Quipu"
+  - "資訊的儲存與檢索"
 cluster: 02_Harari
 moc: "[[MOC_02_Harari]]"
-source: "Yuval Noah Harari 歷史與資訊網路系列"
-section: "2.1 底層基石書：《人類大歷史》(Sapiens)"
+source: "Yuval Noah Harari《人類大歷史》"
+section: "《人類大歷史》第7章"
 layer: base
 usage_policy: active
 tags:
@@ -17,6 +22,28 @@ tags:
   - harari
 ---
 
-# HARARI-S05 文字的起源：大腦外部的官僚記帳系統 (Writing as an External Bureaucratic Data-Processing System)
+# HARARI-S05 文字與官僚制度：把資訊記下來之後，要怎麼找回來？
 
-人類大腦經過數百萬年演化，只擅長儲存植物、動物與八卦社交資訊，完全不擅長處理龐大的數字與稅收清冊。蘇美人的楔形文字與印加人的結繩語（Quipu）最初根本不是為了寫詩或記錄哲學，而是為了記錄「誰交了多少袋大麥」的**部分表意符號（Partial Script / 官僚記帳工具）**，從而讓大型王國的運作突破人腦生物記憶體限制。
+人類歷史上最早留下名字的人，可能是一名會計。
+
+一塊古老的蘇美泥板上記載著，大意是「37 個月內，共收到 29,086 單位的大麥。庫辛（Kushim）。」
+
+我們甚至不確定庫辛究竟是人名還是職稱。
+
+早期蘇美文字能夠記錄穀物數量、債務與財產，卻還無法用來寫情詩。哈拉瑞稱這類只能表達特定種類資訊的符號系統為**部分文字（Partial Script）**。數學符號、樂譜與印加人的結繩記錄（Quipu）也屬於這一類。
+
+有了文字，王國終於能夠保存遠超過任何一個人所能記住的資料。
+
+接著，另一個問題出現了。
+
+假設兩個人為了一塊麥田發生爭執。一方堅稱自己三十年前就買下了這塊田，另一方則說，當初只是租給他三十年，現在租約到期了。
+
+幸好，王室的檔案庫保存著當年的契約。
+
+官員打開庫房，裡面從地板到天花板堆滿了數以千計的泥板。
+
+那份契約在哪裡？
+
+哈拉瑞認為，發明有效的分類、編目與檢索方式，甚至比發明文字更加困難。蘇美、古埃及、古中國與印加等文明除了發展出記錄資訊的方法，還培養了專門負責整理、保存與查找這些資料的人員。
+
+文字讓資訊得以留存，官僚制度則讓一個王國能夠持續使用這些資訊。
