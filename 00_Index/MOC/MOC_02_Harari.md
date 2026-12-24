@@ -3,7 +3,7 @@ id: MOC_02_Harari
 title: "Yuval Noah Harari 歷史與資訊網路系列 — MOC"
 cluster: 02_Harari
 layer: base
-node_count: 35
+node_count: 37
 tags:
   - moc
   - history
@@ -65,6 +65,11 @@ tags:
 當一次成功的遠征帶回財富，投資者便更願意為下一次探索提供資金。帝國取得了新的資源，科學家也獲得了更多研究機會。
 
 哈拉瑞認為，近代科學之所以能夠如此迅速地發展，需要同時理解這三段歷史。
+
+#### 國家、市場與個人主義
+
+- [[HARARI-S12]] 個人主義的興起：國家與市場如何讓人有能力脫離家庭與地方共同體？
+- [[HARARI-S12a]] （個人延伸）當我不再需要依賴家人，家庭是否仍然構成了我是誰的一部分？
 
 ### 2.2 衍生演進書 A：《人類大命運》(Homo Deus) 與《21世紀的21堂課》(21 Lessons)
 - [[HARARI-H01]] 人文主義的三大教派分裂 (Three Sects of Humanism)
