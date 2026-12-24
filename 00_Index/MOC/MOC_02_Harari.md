@@ -26,10 +26,10 @@ tags:
 ## 原子節點目錄 (Atomic Cards)
 
 ### 2.1 底層基石書：《人類大歷史》(Sapiens)
-- [[HARARI-S01]] 認知革命與虛構語言的誕生 (The Cognitive Revolution & Fictive Language)
-- [[HARARI-S02]] 三重現實架構：客觀、主觀與互為主體現實 (Objective, Subjective, and Intersubjective Reality)
-- [[HARARI-S03]] 農業革命：歷史上最大的演化騙局 (The Agricultural Revolution as History's Biggest Fraud)
-- [[HARARI-S04]] 奢侈品陷阱與棘輪效應 (The Luxury Trap & Ratchet Effect)
+- [[HARARI-S01]] 認知革命：為什麼共同相信虛構的故事，能讓陌生人大規模合作？
+- [[HARARI-S02]] 客觀、主觀與互為主體現實（Objective, Subjective and Intersubjective Reality）有什麼不同？
+- [[HARARI-S03]] 農業革命：為什麼演化上的成功，可能讓個體過得更糟？
+- [[HARARI-S04]] 奢侈品陷阱（The Luxury Trap）：為什麼一連串改善生活的決定，最後反而讓人更辛苦？
 - [[HARARI-S05]] 文字的起源：大腦外部的官僚記帳系統 (Writing as an External Bureaucratic Data-Processing System)
 - [[HARARI-S06]] 人類歷史的三大普世統合引擎 I：金錢 (Money as the Universal Medium of Trust)
 - [[HARARI-S07]] 人類歷史的三大普世統合引擎 II：帝國主義的雙面性 (Imperial Visions: Conquest and Cultural Synthesis)
